@@ -25,7 +25,7 @@ Do these in Bitwig Studio 8-Track. Each one should take 5 to 10 minutes. Tick th
 1. In the same project, create four instrument tracks.
 2. Name them `Drums`, `Bass`, `Chords` and `Melody`.
 3. Delete the `Melody` track.
-4. Undo the delete from the **Edit** menu, so `Melody` comes back.
+4. Undo the delete with the **Undo** button or **Ctrl+Z**, so `Melody` comes back.
 5. Click each track header in turn and watch the Inspector change.
 
 **Done when:**
