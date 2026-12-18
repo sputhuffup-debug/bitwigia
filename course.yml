@@ -26,7 +26,7 @@ modules:
   - id: 04-notes-scales-chords
     title: Notes, Scales and Chords
     outcome: Enough theory to write a bassline and chord progression
-    status: planned
+    status: draft
   - id: 05-synthesis-basics
     title: Synthesis Basics
     outcome: Shape a sound with oscillator, filter and envelope

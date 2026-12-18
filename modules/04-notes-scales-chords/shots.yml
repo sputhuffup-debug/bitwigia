@@ -1,0 +1,10 @@
+module: 04-notes-scales-chords
+shots:
+  - file: 01-chords-piano-roll.png
+    status: todo
+    setup: >
+      Keys track with a Polymer Electric Piano preset. A four-bar clip with the triads
+      C (C3 E3 G3), Am (A2 C3 E3), F (F2 A2 C3) and G (G2 B2 D3), one bar each, open in the
+      Detail Editor with the note names visible on the keyboard at the left.
+    frame: Crop to the Detail Editor
+    annotate: Label each bar with its chord name

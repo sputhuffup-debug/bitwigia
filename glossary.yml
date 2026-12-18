@@ -356,11 +356,11 @@ terms:
     aliases: [root]
     definition: >
       The note a chord is named after and built on. The root of a C major chord is C.
-    module: 10-genre-tracks
+    module: 04-notes-scales-chords
   - term: Chord progression
     definition: >
       A short sequence of chords that repeats, often one chord per bar for four bars.
-    module: 10-genre-tracks
+    module: 04-notes-scales-chords
   - term: Pad
     definition: >
       A soft, sustained sound that holds chords for a long time and fills the background of
@@ -414,3 +414,112 @@ terms:
       A deep, booming bass sound named after the Roland TR-808 drum machine's long kick.
       Common in trap, where it plays long notes that start with the kick.
     module: 10-genre-tracks
+  - term: Note
+    aliases: [notes]
+    definition: >
+      One of the twelve pitches that repeat up the keyboard, named with the letters A to G
+      plus sharps and flats.
+    module: 04-notes-scales-chords
+  - term: Sharp and flat
+    aliases: [sharp, flat, C sharp, D flat]
+    definition: >
+      Names for the black keys. A sharp (#) is one key higher than the letter, a flat (b) one
+      key lower, so C# and Db are the same key.
+    module: 04-notes-scales-chords
+  - term: Semitone
+    aliases: [half step]
+    definition: >
+      The smallest step on the keyboard: from one key to the very next, black or white.
+    module: 04-notes-scales-chords
+  - term: Whole step
+    aliases: [tone]
+    definition: >
+      Two semitones, such as C to D.
+    module: 04-notes-scales-chords
+  - term: Scale
+    definition: >
+      A set of notes that sound good together, such as C major or A minor. Use only its notes
+      and a part will fit the song.
+    module: 04-notes-scales-chords
+  - term: Key
+    aliases: [musical key]
+    definition: >
+      The home note and scale of a song, such as A minor. Music in a key feels like it returns
+      home to that note.
+    module: 04-notes-scales-chords
+  - term: Pentatonic scale
+    aliases: [pentatonic]
+    definition: >
+      A five-note scale with the clashing notes left out. A minor pentatonic is A, C, D, E, G:
+      very hard to play a wrong note with.
+    module: 04-notes-scales-chords
+  - term: Chord
+    aliases: [chords]
+    definition: >
+      Three or more notes played at the same time.
+    module: 04-notes-scales-chords
+  - term: Triad
+    definition: >
+      A three-note chord made by stacking every other note of a scale: root, third and fifth.
+    module: 04-notes-scales-chords
+  - term: Third
+    definition: >
+      The middle note of a triad. Its distance from the root makes the chord major (bright) or
+      minor (moody).
+    module: 04-notes-scales-chords
+  - term: Fifth
+    definition: >
+      The top note of a triad, and the interval from C to G. It blends strongly with the root.
+    module: 04-notes-scales-chords
+  - term: Major chord
+    aliases: [major]
+    definition: >
+      A chord with a wide gap from root to third. It sounds bright, happy and settled. C major
+      is C, E, G.
+    module: 04-notes-scales-chords
+  - term: Minor chord
+    aliases: [minor]
+    definition: >
+      A chord with a narrow gap from root to third. It sounds soft, sad or moody. A minor is
+      A, C, E.
+    module: 04-notes-scales-chords
+  - term: Seventh chord
+    aliases: [seventh, 7th chord]
+    definition: >
+      A triad with one more stacked note on top, such as Am7 (A, C, E, G). Warm, jazzy and a
+      little wistful.
+    module: 04-notes-scales-chords
+  - term: Consonance
+    aliases: [consonant]
+    definition: >
+      Notes that blend when played together, such as an octave or a fifth. Feels smooth and
+      at rest.
+    module: 04-notes-scales-chords
+  - term: Dissonance
+    aliases: [dissonant]
+    definition: >
+      Notes that rub when played together, such as two neighbouring keys. Feels crunchy and
+      restless, and creates tension.
+    module: 04-notes-scales-chords
+  - term: Tritone
+    definition: >
+      Two notes six semitones apart, such as C and F#. One of the most restless, spooky
+      sounding pairs.
+    module: 04-notes-scales-chords
+  - term: Tension and release
+    aliases: [tension, release]
+    definition: >
+      The feeling that music needs to move on (tension), followed by the relief when it lands
+      (release). Dissonance resolving to consonance is the classic example.
+    module: 04-notes-scales-chords
+  - term: Melody
+    aliases: [melodies]
+    definition: >
+      A line of single notes you could hum: the tune of a song.
+    module: 04-notes-scales-chords
+  - term: Step and leap
+    aliases: [step, leap, steps, leaps]
+    definition: >
+      A step moves a melody to the next note of the scale (smooth); a leap jumps further
+      (dramatic).
+    module: 04-notes-scales-chords
