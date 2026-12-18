@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" role="img" aria-label="A map of where each part sits in a mix" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>A map of where each part sits in a mix</title>
+<rect width="900" height="400" rx="14" fill="#1d1f21"/>
+<text x="24.0" y="36.0" font-size="20" fill="#ececec" text-anchor="start" font-weight="700">Give every part its own spot</text>
+<text x="24.0" y="60.0" font-size="14" fill="#a3a9b0" text-anchor="start" font-weight="400">Left to right is panning; bottom to top is low to high</text>
+<rect x="120.0" y="84.0" width="660.0" height="270.0" rx="10" fill="#272a2e"/>
+<line x1="450.0" y1="92.0" x2="450.0" y2="346.0" stroke="#3b4046" stroke-width="1" stroke-dasharray="4 6"/>
+<text x="110.0" y="104.0" font-size="13" fill="#a3a9b0" text-anchor="end" font-weight="700">high</text>
+<text x="110.0" y="346.0" font-size="13" fill="#a3a9b0" text-anchor="end" font-weight="700">low</text>
+<text x="128.0" y="376.0" font-size="13" fill="#a3a9b0" text-anchor="start" font-weight="700">left</text>
+<text x="450.0" y="376.0" font-size="13" fill="#a3a9b0" text-anchor="middle" font-weight="700">centre</text>
+<text x="772.0" y="376.0" font-size="13" fill="#a3a9b0" text-anchor="end" font-weight="700">right</text>
+<circle cx="450.0" cy="321.6" r="26" fill="#ff8a1f"/>
+<text x="450.0" y="326.6" font-size="12" fill="#1d1f21" text-anchor="middle" font-weight="800">kick</text>
+<circle cx="450.0" cy="267.6" r="26" fill="#ff8a1f"/>
+<text x="450.0" y="272.6" font-size="12" fill="#1d1f21" text-anchor="middle" font-weight="800">bass</text>
+<circle cx="450.0" cy="213.6" r="22" fill="#ff8a1f"/>
+<text x="450.0" y="218.6" font-size="12" fill="#1d1f21" text-anchor="middle" font-weight="800">snare</text>
+<circle cx="450.0" cy="159.6" r="22" fill="#d65cff"/>
+<text x="450.0" y="164.6" font-size="12" fill="#1d1f21" text-anchor="middle" font-weight="800">lead</text>
+<circle cx="568.8" cy="121.8" r="20" fill="#2ec4b6"/>
+<text x="568.8" y="126.8" font-size="12" fill="#1d1f21" text-anchor="middle" font-weight="800">hats</text>
+<circle cx="318.0" cy="132.6" r="18" fill="#2ec4b6"/>
+<text x="318.0" y="137.6" font-size="12" fill="#1d1f21" text-anchor="middle" font-weight="800">shaker</text>
+<circle cx="212.4" cy="205.5" r="22" fill="#8f86ff"/>
+<text x="212.4" y="210.5" font-size="12" fill="#1d1f21" text-anchor="middle" font-weight="800">pad L</text>
+<circle cx="687.6" cy="205.5" r="22" fill="#8f86ff"/>
+<text x="687.6" y="210.5" font-size="12" fill="#1d1f21" text-anchor="middle" font-weight="800">pad R</text>
+<circle cx="337.8" cy="219.0" r="22" fill="#2ec4b6"/>
+<text x="337.8" y="224.0" font-size="12" fill="#1d1f21" text-anchor="middle" font-weight="800">keys</text>
+<circle cx="595.2" cy="181.2" r="20" fill="#d65cff"/>
+<text x="595.2" y="186.2" font-size="12" fill="#1d1f21" text-anchor="middle" font-weight="800">chops</text>
+</svg>

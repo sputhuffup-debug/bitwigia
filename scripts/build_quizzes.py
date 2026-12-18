@@ -9,6 +9,8 @@ writes Markdown into site/docs/ (generated, git-ignored):
     site/docs/modules/<id>/exercises.md
     site/docs/modules/<id>/quiz.md      interactive quiz built from quiz.yml
     site/docs/modules/<id>/images/      screenshots that exist
+    site/docs/modules/<id>/figures/     diagrams from scripts/make_figures.py
+    site/docs/assets/icons/             Bitwig UI icons (icons/), used by :bw-KEY:
     site/docs/glossary.md
     site/docs/flashcards.md             glossary terms + quiz questions as cards
     site/docs/assets/                   copied from site/assets/
@@ -40,6 +42,7 @@ FRONT_MATTER = re.compile(r"\A---\n(.*?)\n---\n(.*)\Z", re.S)
 IMAGE_LINE = re.compile(r"^(\s*)!\[([^\]]*)\]\(([^)\s]+)\)\s*$", re.M)
 BOLD = re.compile(r"\*\*([^*\n]+?)\*\*")
 VERIFY = re.compile(r"<!--\s*VERIFY:.*?-->", re.S)
+ICON = re.compile(r":bw-([a-z0-9-]+):")
 
 
 def load(path: Path):
@@ -94,6 +97,16 @@ def link_terms(body: str, glossary: dict[str, str], definitions: dict[str, str])
     return body[: m.start(1)] + concepts + body[m.end(1):]
 
 
+def render_icons(body: str, icons: dict[str, str]) -> str:
+    """Turn :bw-KEY: shortcodes into the Bitwig icon followed by its bold label."""
+
+    def repl(m: re.Match) -> str:
+        key = m.group(1)
+        return f"![](../../assets/icons/{key}.png){{.bw-icon}}**{icons[key]}**"
+
+    return ICON.sub(repl, body)
+
+
 def placeholder_images(body: str, mdir: Path) -> str:
     """Swap links to screenshots that do not exist yet for a visible placeholder."""
 
@@ -108,11 +121,11 @@ def placeholder_images(body: str, mdir: Path) -> str:
 
 
 def build_lesson(mod: dict, course_ids: dict[str, str], glossary: dict[str, str],
-                 definitions: dict[str, str], out: Path) -> None:
+                 definitions: dict[str, str], icons: dict[str, str], out: Path) -> None:
     mdir = ROOT / "modules" / mod["id"]
     front, body = split(mdir / "lesson.md")
     verify_count = len(VERIFY.findall(body))
-    body = placeholder_images(link_terms(body, glossary, definitions), mdir)
+    body = render_icons(placeholder_images(link_terms(body, glossary, definitions), mdir), icons)
 
     head = [f"# {front['title']}", ""]
     meta = [f"About {front['duration_minutes']} minutes", f"Bitwig Studio {front['bitwig_version']} ({front['edition']})"]
@@ -137,10 +150,10 @@ def build_lesson(mod: dict, course_ids: dict[str, str], glossary: dict[str, str]
     write(out / "index.md", "\n".join(head) + body.rstrip() + "\n" + "\n".join(tail))
 
 
-def build_exercises(mod: dict, out: Path) -> None:
+def build_exercises(mod: dict, icons: dict[str, str], out: Path) -> None:
     mdir = ROOT / "modules" / mod["id"]
     front, body = split(mdir / "exercises.md")
-    body = placeholder_images(body, mdir)
+    body = render_icons(placeholder_images(body, mdir), icons)
     tail = "\n---\n\n**Next:** [Quiz](quiz.md) · [Back to the lesson](index.md)\n"
     write(out / "exercises.md", f"# {front['title']}\n\n{body.strip()}\n{tail}")
 
@@ -289,17 +302,20 @@ def main() -> None:
     if DOCS.exists():
         shutil.rmtree(DOCS)
     shutil.copytree(SITE / "assets", DOCS / "assets")
+    shutil.copytree(ROOT / "icons", DOCS / "assets" / "icons", ignore=shutil.ignore_patterns("*.yml"))
+    icons = {i["key"]: i["label"] for i in load(ROOT / "icons" / "icons.yml")["icons"]}
 
     quizzes: dict[str, list[dict]] = {}
     for mod in active:
         out = DOCS / "modules" / mod["id"]
-        build_lesson(mod, titles, lookup, definitions, out)
-        build_exercises(mod, out)
+        build_lesson(mod, titles, lookup, definitions, icons, out)
+        build_exercises(mod, icons, out)
         quizzes[mod["id"]] = build_quiz(mod, out)
-        images = ROOT / "modules" / mod["id"] / "images"
-        for img in images.glob("*.png") if images.exists() else []:
-            (out / "images").mkdir(parents=True, exist_ok=True)
-            shutil.copy2(img, out / "images" / img.name)
+        for folder, pattern in (("images", "*.png"), ("figures", "*.svg")):
+            src = ROOT / "modules" / mod["id"] / folder
+            for img in src.glob(pattern) if src.exists() else []:
+                (out / folder).mkdir(parents=True, exist_ok=True)
+                shutil.copy2(img, out / folder / img.name)
 
     build_glossary(glossary_terms, titles, {m["id"] for m in active})
     build_flashcards(glossary_terms, quizzes, titles)

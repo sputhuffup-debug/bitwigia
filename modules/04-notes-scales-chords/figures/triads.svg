@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="C major and A minor chords on the keyboard" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>C major and A minor chords on the keyboard</title>
+<rect width="900" height="300" rx="14" fill="#1d1f21"/>
+<text x="24.0" y="36.0" font-size="20" fill="#ececec" text-anchor="start" font-weight="700">Stack every other white key and you get a chord</text>
+<text x="24.0" y="60.0" font-size="14" fill="#a3a9b0" text-anchor="start" font-weight="400">Root, third, fifth: the third decides happy or sad</text>
+<rect x="24.0" y="84.0" width="27.0" height="120.0" rx="4" fill="#ff8a1f" stroke="#111" stroke-width="1"/>
+<text x="37.5" y="192.0" font-size="13" fill="#1d1f21" text-anchor="middle" font-weight="700">C</text>
+<text x="37.5" y="226.0" font-size="13" fill="#ececec" text-anchor="middle" font-weight="600">root</text>
+<rect x="53.0" y="84.0" width="27.0" height="120.0" rx="4" fill="#f4f4f4" stroke="#111" stroke-width="1"/>
+<text x="66.5" y="192.0" font-size="13" fill="#1d1f21" text-anchor="middle" font-weight="400">D</text>
+<rect x="82.0" y="84.0" width="27.0" height="120.0" rx="4" fill="#ff8a1f" stroke="#111" stroke-width="1"/>
+<text x="95.5" y="192.0" font-size="13" fill="#1d1f21" text-anchor="middle" font-weight="700">E</text>
+<text x="95.5" y="226.0" font-size="13" fill="#ececec" text-anchor="middle" font-weight="600">3rd</text>
+<rect x="111.0" y="84.0" width="27.0" height="120.0" rx="4" fill="#f4f4f4" stroke="#111" stroke-width="1"/>
+<text x="124.5" y="192.0" font-size="13" fill="#1d1f21" text-anchor="middle" font-weight="400">F</text>
+<rect x="140.0" y="84.0" width="27.0" height="120.0" rx="4" fill="#ff8a1f" stroke="#111" stroke-width="1"/>
+<text x="153.5" y="192.0" font-size="13" fill="#1d1f21" text-anchor="middle" font-weight="700">G</text>
+<text x="153.5" y="226.0" font-size="13" fill="#ececec" text-anchor="middle" font-weight="600">5th</text>
+<rect x="169.0" y="84.0" width="27.0" height="120.0" rx="4" fill="#f4f4f4" stroke="#111" stroke-width="1"/>
+<text x="182.5" y="192.0" font-size="13" fill="#1d1f21" text-anchor="middle" font-weight="400">A</text>
+<rect x="198.0" y="84.0" width="27.0" height="120.0" rx="4" fill="#f4f4f4" stroke="#111" stroke-width="1"/>
+<text x="211.5" y="192.0" font-size="13" fill="#1d1f21" text-anchor="middle" font-weight="400">B</text>
+<rect x="227.0" y="84.0" width="27.0" height="120.0" rx="4" fill="#f4f4f4" stroke="#111" stroke-width="1"/>
+<text x="240.5" y="192.0" font-size="13" fill="#1d1f21" text-anchor="middle" font-weight="400">C</text>
+<rect x="256.0" y="84.0" width="27.0" height="120.0" rx="4" fill="#f4f4f4" stroke="#111" stroke-width="1"/>
+<text x="269.5" y="192.0" font-size="13" fill="#1d1f21" text-anchor="middle" font-weight="400">D</text>
+<rect x="285.0" y="84.0" width="27.0" height="120.0" rx="4" fill="#f4f4f4" stroke="#111" stroke-width="1"/>
+<text x="298.5" y="192.0" font-size="13" fill="#1d1f21" text-anchor="middle" font-weight="400">E</text>
+<rect x="314.0" y="84.0" width="27.0" height="120.0" rx="4" fill="#f4f4f4" stroke="#111" stroke-width="1"/>
+<text x="327.5" y="192.0" font-size="13" fill="#1d1f21" text-anchor="middle" font-weight="400">F</text>
+<rect x="343.0" y="84.0" width="27.0" height="120.0" rx="4" fill="#f4f4f4" stroke="#111" stroke-width="1"/>
+<text x="356.5" y="192.0" font-size="13" fill="#1d1f21" text-anchor="middle" font-weight="400">G</text>
+<rect x="372.0" y="84.0" width="27.0" height="120.0" rx="4" fill="#f4f4f4" stroke="#111" stroke-width="1"/>
+<text x="385.5" y="192.0" font-size="13" fill="#1d1f21" text-anchor="middle" font-weight="400">A</text>
+<rect x="401.0" y="84.0" width="27.0" height="120.0" rx="4" fill="#f4f4f4" stroke="#111" stroke-width="1"/>
+<text x="414.5" y="192.0" font-size="13" fill="#1d1f21" text-anchor="middle" font-weight="400">B</text>
+<rect x="43.0" y="84.0" width="18.0" height="72.0" rx="3" fill="#1a1a1a" stroke="#000" stroke-width="1"/>
+<rect x="72.0" y="84.0" width="18.0" height="72.0" rx="3" fill="#1a1a1a" stroke="#000" stroke-width="1"/>
+<rect x="130.0" y="84.0" width="18.0" height="72.0" rx="3" fill="#1a1a1a" stroke="#000" stroke-width="1"/>
+<rect x="159.0" y="84.0" width="18.0" height="72.0" rx="3" fill="#1a1a1a" stroke="#000" stroke-width="1"/>
+<rect x="188.0" y="84.0" width="18.0" height="72.0" rx="3" fill="#1a1a1a" stroke="#000" stroke-width="1"/>
+<rect x="246.0" y="84.0" width="18.0" height="72.0" rx="3" fill="#1a1a1a" stroke="#000" stroke-width="1"/>
+<rect x="275.0" y="84.0" width="18.0" height="72.0" rx="3" fill="#1a1a1a" stroke="#000" stroke-width="1"/>
+<rect x="333.0" y="84.0" width="18.0" height="72.0" rx="3" fill="#1a1a1a" stroke="#000" stroke-width="1"/>
+<rect x="362.0" y="84.0" width="18.0" height="72.0" rx="3" fill="#1a1a1a" stroke="#000" stroke-width="1"/>
+<rect x="391.0" y="84.0" width="18.0" height="72.0" rx="3" fill="#1a1a1a" stroke="#000" stroke-width="1"/>
+<text x="227.0" y="270.0" font-size="15" fill="#ff8a1f" text-anchor="middle" font-weight="700">C major: bright, happy, settled</text>
+<rect x="470.0" y="84.0" width="27.0" height="120.0" rx="4" fill="#f4f4f4" stroke="#111" stroke-width="1"/>
+<text x="483.5" y="192.0" font-size="13" fill="#1d1f21" text-anchor="middle" font-weight="400">C</text>
+<rect x="499.0" y="84.0" width="27.0" height="120.0" rx="4" fill="#f4f4f4" stroke="#111" stroke-width="1"/>
+<text x="512.5" y="192.0" font-size="13" fill="#1d1f21" text-anchor="middle" font-weight="400">D</text>
+<rect x="528.0" y="84.0" width="27.0" height="120.0" rx="4" fill="#f4f4f4" stroke="#111" stroke-width="1"/>
+<text x="541.5" y="192.0" font-size="13" fill="#1d1f21" text-anchor="middle" font-weight="400">E</text>
+<rect x="557.0" y="84.0" width="27.0" height="120.0" rx="4" fill="#f4f4f4" stroke="#111" stroke-width="1"/>
+<text x="570.5" y="192.0" font-size="13" fill="#1d1f21" text-anchor="middle" font-weight="400">F</text>
+<rect x="586.0" y="84.0" width="27.0" height="120.0" rx="4" fill="#f4f4f4" stroke="#111" stroke-width="1"/>
+<text x="599.5" y="192.0" font-size="13" fill="#1d1f21" text-anchor="middle" font-weight="400">G</text>
+<rect x="615.0" y="84.0" width="27.0" height="120.0" rx="4" fill="#2ec4b6" stroke="#111" stroke-width="1"/>
+<text x="628.5" y="192.0" font-size="13" fill="#1d1f21" text-anchor="middle" font-weight="700">A</text>
+<text x="628.5" y="226.0" font-size="13" fill="#ececec" text-anchor="middle" font-weight="600">root</text>
+<rect x="644.0" y="84.0" width="27.0" height="120.0" rx="4" fill="#f4f4f4" stroke="#111" stroke-width="1"/>
+<text x="657.5" y="192.0" font-size="13" fill="#1d1f21" text-anchor="middle" font-weight="400">B</text>
+<rect x="673.0" y="84.0" width="27.0" height="120.0" rx="4" fill="#2ec4b6" stroke="#111" stroke-width="1"/>
+<text x="686.5" y="192.0" font-size="13" fill="#1d1f21" text-anchor="middle" font-weight="700">C</text>
+<text x="686.5" y="226.0" font-size="13" fill="#ececec" text-anchor="middle" font-weight="600">3rd</text>
+<rect x="702.0" y="84.0" width="27.0" height="120.0" rx="4" fill="#f4f4f4" stroke="#111" stroke-width="1"/>
+<text x="715.5" y="192.0" font-size="13" fill="#1d1f21" text-anchor="middle" font-weight="400">D</text>
+<rect x="731.0" y="84.0" width="27.0" height="120.0" rx="4" fill="#2ec4b6" stroke="#111" stroke-width="1"/>
+<text x="744.5" y="192.0" font-size="13" fill="#1d1f21" text-anchor="middle" font-weight="700">E</text>
+<text x="744.5" y="226.0" font-size="13" fill="#ececec" text-anchor="middle" font-weight="600">5th</text>
+<rect x="760.0" y="84.0" width="27.0" height="120.0" rx="4" fill="#f4f4f4" stroke="#111" stroke-width="1"/>
+<text x="773.5" y="192.0" font-size="13" fill="#1d1f21" text-anchor="middle" font-weight="400">F</text>
+<rect x="789.0" y="84.0" width="27.0" height="120.0" rx="4" fill="#f4f4f4" stroke="#111" stroke-width="1"/>
+<text x="802.5" y="192.0" font-size="13" fill="#1d1f21" text-anchor="middle" font-weight="400">G</text>
+<rect x="818.0" y="84.0" width="27.0" height="120.0" rx="4" fill="#f4f4f4" stroke="#111" stroke-width="1"/>
+<text x="831.5" y="192.0" font-size="13" fill="#1d1f21" text-anchor="middle" font-weight="400">A</text>
+<rect x="847.0" y="84.0" width="27.0" height="120.0" rx="4" fill="#f4f4f4" stroke="#111" stroke-width="1"/>
+<text x="860.5" y="192.0" font-size="13" fill="#1d1f21" text-anchor="middle" font-weight="400">B</text>
+<rect x="489.0" y="84.0" width="18.0" height="72.0" rx="3" fill="#1a1a1a" stroke="#000" stroke-width="1"/>
+<rect x="518.0" y="84.0" width="18.0" height="72.0" rx="3" fill="#1a1a1a" stroke="#000" stroke-width="1"/>
+<rect x="576.0" y="84.0" width="18.0" height="72.0" rx="3" fill="#1a1a1a" stroke="#000" stroke-width="1"/>
+<rect x="605.0" y="84.0" width="18.0" height="72.0" rx="3" fill="#1a1a1a" stroke="#000" stroke-width="1"/>
+<rect x="634.0" y="84.0" width="18.0" height="72.0" rx="3" fill="#1a1a1a" stroke="#000" stroke-width="1"/>
+<rect x="692.0" y="84.0" width="18.0" height="72.0" rx="3" fill="#1a1a1a" stroke="#000" stroke-width="1"/>
+<rect x="721.0" y="84.0" width="18.0" height="72.0" rx="3" fill="#1a1a1a" stroke="#000" stroke-width="1"/>
+<rect x="779.0" y="84.0" width="18.0" height="72.0" rx="3" fill="#1a1a1a" stroke="#000" stroke-width="1"/>
+<rect x="808.0" y="84.0" width="18.0" height="72.0" rx="3" fill="#1a1a1a" stroke="#000" stroke-width="1"/>
+<rect x="837.0" y="84.0" width="18.0" height="72.0" rx="3" fill="#1a1a1a" stroke="#000" stroke-width="1"/>
+<text x="673.0" y="270.0" font-size="15" fill="#2ec4b6" text-anchor="middle" font-weight="700">A minor: soft, sad, moody</text>
+</svg>

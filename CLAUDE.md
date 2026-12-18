@@ -8,7 +8,10 @@ These rules come from the course seed (section 8) and apply to every session.
   `<!-- VERIFY: ... -->`.
 - Every lesson ends with hands-on exercises; every module has a quiz and a shot list.
 - Run `scripts/validate.py` before every commit; do not commit if it fails.
-- Keep v6-only content in module 11.
+- Keep v6-only content in module 11 (on the back burner; the learner stays on 5.2.7).
+- Teach by feel, not science: say what a move does to the sound (snap, boom, warmth, air).
+  Each lesson gets `!!! flavor` and `!!! play` boxes, `:bw-KEY:` icons for UI controls and
+  figures from `scripts/make_figures.py` where a picture helps.
 - Commit one module at a time with a clear message, e.g. `Add module 03: rhythm and drums`.
 
 # Repo notes

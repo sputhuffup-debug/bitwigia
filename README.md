@@ -44,6 +44,9 @@ modules/NN-name/
   quiz.yml                  5 to 8 quiz questions
   shots.yml                 screenshot shot list
   images/                   screenshots for this module
+  figures/                  generated diagrams (scripts/make_figures.py)
+icons/                      Bitwig UI icons used inline as :bw-KEY:
+scripts/make_figures.py     draws the SVG diagrams
 scripts/validate.py         checks everything below; fails the build on any error
 scripts/build_quizzes.py    generates site/docs/ (lessons, quiz pages, flashcards, glossary)
 site/mkdocs.yml             MkDocs Material config (site/docs and site/public are generated)
@@ -80,6 +83,25 @@ with its definition, so the reader stays in the lesson.
 Facts that have not been checked against the 5.2 user guide get a comment:
 `<!-- VERIFY: what to check -->`. The site shows a "draft" notice on lessons that still
 have any.
+
+Every lesson should also have at least one `!!! flavor "..."` box (what a move does to the
+sound: more snap, more boom, more air) and one `!!! play "..."` box (things to tweak and
+listen to). The validator warns when either is missing. Write by feel: describe what a
+control does to the sound rather than the science behind it.
+
+### Bitwig UI icons (`icons/`)
+
+Write `:bw-KEY:` in a lesson or exercise, e.g. `Click :bw-metronome: to hear the click`. The
+site shows the Bitwig icon followed by its name in bold. Each icon is listed in
+`icons/icons.yml` (`key`, `label`, `where`) and cropped at native size to `icons/KEY.png`.
+Labels are the names Bitwig shows in the footer when you hover the control.
+
+### Figures (`figures/`)
+
+Diagrams (waveforms, keyboards, piano rolls, sound shapes) are drawn by
+`scripts/make_figures.py` into `modules/NN-name/figures/*.svg`. Link them like images:
+`![Alt text](figures/name.svg)`. They need no shot entry, but the file must exist. Re-run the
+script after editing it.
 
 ### Exercises (`exercises.md`)
 

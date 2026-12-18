@@ -1,0 +1,33 @@
+# Bitwig UI icons shown inline in lessons. Write :bw-KEY: in a lesson or exercise and the
+# site shows the icon followed by its label. Icons are cropped from Bitwig Studio 8-Track
+# 5.2.7 (default theme) at native size and saved as icons/KEY.png. Labels are the names
+# Bitwig shows in the footer when you hover the control.
+icons:
+  - {key: play, label: Play, where: "Transport bar at the top"}
+  - {key: stop, label: Stop, where: "Transport bar at the top"}
+  - {key: record, label: Record, where: "Transport bar at the top"}
+  - {key: automation-write, label: Write Arranger Automation, where: "Transport bar, right of Record"}
+  - {key: metronome, label: Metronome, where: "Transport bar, lower button right of the position display"}
+  - {key: loop, label: Transport Loop, where: "Transport bar, right of the metronome"}
+  - {key: undo, label: Undo, where: "Top bar, right of EDIT"}
+  - {key: redo, label: Redo, where: "Top bar, right of Undo"}
+  - {key: inspector, label: Inspector, where: "Footer, far left"}
+  - {key: detail-editor, label: Detail Editor, where: "Footer, right of ARRANGE MIX EDIT"}
+  - {key: automation-editor, label: Automation Editor, where: "Footer, panel buttons"}
+  - {key: device-panel, label: Device panel, where: "Footer, panel buttons"}
+  - {key: mixer-panel, label: Mixer panel, where: "Footer, panel buttons"}
+  - {key: browser-panel, label: Browser, where: "Footer, right side"}
+  - {key: keyboard, label: On-screen Keyboard, where: "Footer, far right"}
+  - {key: clip-launcher, label: Clip Launcher, where: "Above the track headers, left"}
+  - {key: arranger, label: Arranger Timeline, where: "Above the track headers, left"}
+  - {key: pointer, label: Pointer tool, where: "Above the track headers; click the arrow for other tools"}
+  - {key: time-selection-tool, label: Time Selection tool, where: "Tool menu (shortcut 2)"}
+  - {key: pen-tool, label: Pen tool, where: "Tool menu (shortcut 3)"}
+  - {key: eraser-tool, label: Eraser tool, where: "Tool menu (shortcut 4)"}
+  - {key: knife-tool, label: Knife tool, where: "Tool menu (shortcut 5)"}
+  - {key: arm, label: Record arm, where: "Track header"}
+  - {key: solo, label: Solo, where: "Track header"}
+  - {key: mute, label: Mute, where: "Track header"}
+  - {key: automation-lanes, label: Show Automation Lanes, where: "Track header, under Mute"}
+  - {key: add-track, label: Insert content (+), where: "Below the last track header"}
+  - {key: add-device, label: Insert device (+), where: "Device panel"}

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="A suspended chord resolving to a major chord" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>A suspended chord resolving to a major chord</title>
+<rect width="900" height="300" rx="14" fill="#1d1f21"/>
+<text x="24.0" y="36.0" font-size="20" fill="#ececec" text-anchor="start" font-weight="700">Tension, then release</text>
+<text x="24.0" y="60.0" font-size="14" fill="#a3a9b0" text-anchor="start" font-weight="400">Csus4 holds an F that leans on the E. Let it fall and the chord sighs home</text>
+<rect x="120.0" y="84.0" width="660.0" height="140.0" rx="6" fill="#272a2e"/>
+<rect x="164.0" y="84.0" width="616.0" height="28.0" rx="0" fill="#272a2e"/>
+<line x1="164.0" y1="84.0" x2="780.0" y2="84.0" stroke="#3b4046" stroke-width="0.6"/>
+<text x="156.0" y="103.6" font-size="12" fill="#a3a9b0" text-anchor="end" font-weight="400">G</text>
+<rect x="164.0" y="112.0" width="616.0" height="28.0" rx="0" fill="#272a2e"/>
+<line x1="164.0" y1="112.0" x2="780.0" y2="112.0" stroke="#3b4046" stroke-width="0.6"/>
+<text x="156.0" y="131.6" font-size="12" fill="#a3a9b0" text-anchor="end" font-weight="400">F</text>
+<rect x="164.0" y="140.0" width="616.0" height="28.0" rx="0" fill="#272a2e"/>
+<line x1="164.0" y1="140.0" x2="780.0" y2="140.0" stroke="#3b4046" stroke-width="0.6"/>
+<text x="156.0" y="159.6" font-size="12" fill="#a3a9b0" text-anchor="end" font-weight="400">E</text>
+<rect x="164.0" y="168.0" width="616.0" height="28.0" rx="0" fill="#272a2e"/>
+<line x1="164.0" y1="168.0" x2="780.0" y2="168.0" stroke="#3b4046" stroke-width="0.6"/>
+<text x="156.0" y="187.6" font-size="12" fill="#a3a9b0" text-anchor="end" font-weight="400">D</text>
+<rect x="164.0" y="196.0" width="616.0" height="28.0" rx="0" fill="#272a2e"/>
+<line x1="164.0" y1="196.0" x2="780.0" y2="196.0" stroke="#3b4046" stroke-width="0.6"/>
+<text x="156.0" y="215.6" font-size="12" fill="#a3a9b0" text-anchor="end" font-weight="400">C</text>
+<line x1="164.0" y1="84.0" x2="164.0" y2="224.0" stroke="#59606a" stroke-width="1.4"/>
+<line x1="183.2" y1="84.0" x2="183.2" y2="224.0" stroke="#30343a" stroke-width="0.6"/>
+<line x1="202.5" y1="84.0" x2="202.5" y2="224.0" stroke="#30343a" stroke-width="0.6"/>
+<line x1="221.8" y1="84.0" x2="221.8" y2="224.0" stroke="#30343a" stroke-width="0.6"/>
+<line x1="241.0" y1="84.0" x2="241.0" y2="224.0" stroke="#3b4046" stroke-width="0.6"/>
+<line x1="260.2" y1="84.0" x2="260.2" y2="224.0" stroke="#30343a" stroke-width="0.6"/>
+<line x1="279.5" y1="84.0" x2="279.5" y2="224.0" stroke="#30343a" stroke-width="0.6"/>
+<line x1="298.8" y1="84.0" x2="298.8" y2="224.0" stroke="#30343a" stroke-width="0.6"/>
+<line x1="318.0" y1="84.0" x2="318.0" y2="224.0" stroke="#3b4046" stroke-width="0.6"/>
+<line x1="337.2" y1="84.0" x2="337.2" y2="224.0" stroke="#30343a" stroke-width="0.6"/>
+<line x1="356.5" y1="84.0" x2="356.5" y2="224.0" stroke="#30343a" stroke-width="0.6"/>
+<line x1="375.8" y1="84.0" x2="375.8" y2="224.0" stroke="#30343a" stroke-width="0.6"/>
+<line x1="395.0" y1="84.0" x2="395.0" y2="224.0" stroke="#3b4046" stroke-width="0.6"/>
+<line x1="414.2" y1="84.0" x2="414.2" y2="224.0" stroke="#30343a" stroke-width="0.6"/>
+<line x1="433.5" y1="84.0" x2="433.5" y2="224.0" stroke="#30343a" stroke-width="0.6"/>
+<line x1="452.8" y1="84.0" x2="452.8" y2="224.0" stroke="#30343a" stroke-width="0.6"/>
+<line x1="472.0" y1="84.0" x2="472.0" y2="224.0" stroke="#59606a" stroke-width="1.4"/>
+<line x1="491.2" y1="84.0" x2="491.2" y2="224.0" stroke="#30343a" stroke-width="0.6"/>
+<line x1="510.5" y1="84.0" x2="510.5" y2="224.0" stroke="#30343a" stroke-width="0.6"/>
+<line x1="529.8" y1="84.0" x2="529.8" y2="224.0" stroke="#30343a" stroke-width="0.6"/>
+<line x1="549.0" y1="84.0" x2="549.0" y2="224.0" stroke="#3b4046" stroke-width="0.6"/>
+<line x1="568.2" y1="84.0" x2="568.2" y2="224.0" stroke="#30343a" stroke-width="0.6"/>
+<line x1="587.5" y1="84.0" x2="587.5" y2="224.0" stroke="#30343a" stroke-width="0.6"/>
+<line x1="606.8" y1="84.0" x2="606.8" y2="224.0" stroke="#30343a" stroke-width="0.6"/>
+<line x1="626.0" y1="84.0" x2="626.0" y2="224.0" stroke="#3b4046" stroke-width="0.6"/>
+<line x1="645.2" y1="84.0" x2="645.2" y2="224.0" stroke="#30343a" stroke-width="0.6"/>
+<line x1="664.5" y1="84.0" x2="664.5" y2="224.0" stroke="#30343a" stroke-width="0.6"/>
+<line x1="683.8" y1="84.0" x2="683.8" y2="224.0" stroke="#30343a" stroke-width="0.6"/>
+<line x1="703.0" y1="84.0" x2="703.0" y2="224.0" stroke="#3b4046" stroke-width="0.6"/>
+<line x1="722.2" y1="84.0" x2="722.2" y2="224.0" stroke="#30343a" stroke-width="0.6"/>
+<line x1="741.5" y1="84.0" x2="741.5" y2="224.0" stroke="#30343a" stroke-width="0.6"/>
+<line x1="760.8" y1="84.0" x2="760.8" y2="224.0" stroke="#30343a" stroke-width="0.6"/>
+<line x1="780.0" y1="84.0" x2="780.0" y2="224.0" stroke="#59606a" stroke-width="1.4"/>
+<rect x="165.0" y="86.0" width="306.0" height="24.0" rx="3" fill="#ff8a1f"/>
+<rect x="165.0" y="114.0" width="306.0" height="24.0" rx="3" fill="#d65cff"/>
+<rect x="165.0" y="198.0" width="306.0" height="24.0" rx="3" fill="#ff8a1f"/>
+<rect x="473.0" y="86.0" width="306.0" height="24.0" rx="3" fill="#ff8a1f"/>
+<rect x="473.0" y="142.0" width="306.0" height="24.0" rx="3" fill="#2ec4b6"/>
+<rect x="473.0" y="198.0" width="306.0" height="24.0" rx="3" fill="#ff8a1f"/>
+<text x="318.0" y="250.0" font-size="15" fill="#d65cff" text-anchor="middle" font-weight="700">Csus4: hanging, unfinished</text>
+<text x="626.0" y="250.0" font-size="15" fill="#2ec4b6" text-anchor="middle" font-weight="700">C: landed, relaxed</text>
+</svg>
