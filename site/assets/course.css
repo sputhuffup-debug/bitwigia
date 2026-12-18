@@ -51,11 +51,24 @@
 .fc-progress { font-size: .75rem; color: var(--md-default-fg-color--light); }
 
 /* Glossary term popups (course.js) */
+/* A solid underline renders evenly at any zoom; a 1px dotted border did not
+   (some terms looked like red spell-check squiggles, others faded to grey). */
 button.term {
-  font: inherit; color: inherit; background: none; border: 0; padding: 0; margin: 0; cursor: help;
-  border-bottom: 1px dotted var(--md-accent-fg-color);
+  display: inline; font: inherit; line-height: inherit; color: var(--md-typeset-color);
+  background: none; border: 0; border-radius: 2px; padding: 0; margin: 0; cursor: pointer;
+  text-decoration-line: underline;
+  text-decoration-style: solid;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+  text-decoration-color: color-mix(in srgb, var(--md-accent-fg-color) 55%, transparent);
+  transition: color .15s, text-decoration-color .15s, background-color .15s;
 }
-button.term:hover, button.term[aria-expanded="true"] { color: var(--md-accent-fg-color); }
+button.term strong { color: inherit; font-weight: 700; }
+button.term:hover, button.term[aria-expanded="true"] {
+  color: var(--md-accent-fg-color);
+  text-decoration-color: var(--md-accent-fg-color);
+}
+button.term[aria-expanded="true"] { background-color: color-mix(in srgb, var(--md-accent-fg-color) 12%, transparent); }
 button.term:focus-visible { outline: 2px solid var(--md-accent-fg-color); outline-offset: 2px; }
 .term-pop {
   position: absolute; z-index: 10; max-width: min(22rem, calc(100vw - 16px)); padding: .7rem .9rem;
@@ -70,3 +83,5 @@ button.term:focus-visible { outline: 2px solid var(--md-accent-fg-color); outlin
 .term-pop.above::before { top: auto; bottom: -6px; transform: rotate(225deg); }
 .term-pop-title { font-weight: 700; color: var(--md-accent-fg-color); }
 .term-pop p { margin: .3rem 0 .4rem; }
+.term-pop a { color: var(--md-accent-fg-color); font-weight: 600; text-decoration: none; }
+.term-pop a:hover, .term-pop a:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
