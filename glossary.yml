@@ -765,3 +765,87 @@ terms:
       Cutting a recording into short pieces and playing them in a new order or at new
       pitches.
     module: 07-audio-and-sampling
+  - term: Audio effect
+    aliases: [effect, effects, audio effects]
+    definition: >
+      A device that changes a sound that is already there, such as EQ, compression, reverb,
+      delay or distortion.
+    module: 08-effects-and-modulation
+  - term: Device chain
+    aliases: [signal chain, chain]
+    definition: >
+      The row of devices on a track in the Device panel. Sound flows through them left to
+      right, so their order matters.
+    module: 08-effects-and-modulation
+  - term: Dry/wet
+    aliases: [dry, wet, mix knob]
+    definition: >
+      The balance between the original sound (dry) and the effect (wet), often set with a
+      Mix knob.
+    module: 08-effects-and-modulation
+  - term: EQ
+    aliases: [equalizer, equaliser]
+    definition: >
+      An effect that turns up or down parts of a sound from low to high, to add boom, remove
+      mud, add bite or add air.
+    module: 08-effects-and-modulation
+  - term: Band
+    aliases: [EQ band, bands]
+    definition: >
+      One adjustable part of an EQ, centred on one area from low to high.
+    module: 08-effects-and-modulation
+  - term: Compressor
+    aliases: [compression]
+    definition: >
+      An effect that turns down the loud moments so loud and quiet parts sit closer
+      together, making a sound denser, steadier and often punchier.
+    module: 08-effects-and-modulation
+  - term: Threshold
+    definition: >
+      How loud a sound must get before a compressor starts turning it down. Lower threshold =
+      more compression.
+    module: 08-effects-and-modulation
+  - term: Ratio
+    definition: >
+      How hard a compressor pushes down sounds above the threshold. 2:1 is gentle, 8:1 is
+      strong.
+    module: 08-effects-and-modulation
+  - term: Reverb
+    definition: >
+      An effect that adds the sound of a room: a soft tail of reflections, from a small room
+      to a huge hall.
+    module: 08-effects-and-modulation
+  - term: Delay
+    aliases: [echo, echoes]
+    definition: >
+      An effect that repeats a sound as echoes, each one quieter, often timed to the beat.
+    module: 08-effects-and-modulation
+  - term: FX track
+    aliases: [effect track, return track]
+    definition: >
+      A track that holds a shared effect, such as one reverb used by many tracks through their
+      sends. New projects include one called FX 1.
+    module: 08-effects-and-modulation
+  - term: Send
+    aliases: [sends]
+    definition: >
+      A knob on a track that sends some of its sound to an FX track.
+    module: 08-effects-and-modulation
+  - term: Distortion
+    aliases: [drive, saturation]
+    definition: >
+      An effect that squashes a wave's shape, adding grit and harmonics: warm when gentle,
+      fuzzy and aggressive when pushed.
+    module: 08-effects-and-modulation
+  - term: Bit crushing
+    aliases: [bitcrushing, bit crush, bitcrusher]
+    definition: >
+      Lowering the digital quality of a sound on purpose for lo-fi, retro grit. Bitwig's
+      Bit-8 does this.
+    module: 08-effects-and-modulation
+  - term: Sidechain
+    aliases: [sidechaining, ducking, pump]
+    definition: >
+      Letting one sound control an effect on another, most often the kick briefly turning
+      down the bass or pads so they duck and swell: the dance-music pump.
+    module: 08-effects-and-modulation

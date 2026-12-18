@@ -1,0 +1,111 @@
+module: 08-effects-and-modulation
+questions:
+  - id: q1
+    type: true_false
+    objective: 1
+    question: Changing the order of effects in a device chain can change the sound.
+    answer: true
+    explanation: >
+      Sound flows through the chain left to right, so each effect works on what the one
+      before it produced. Distortion before reverb sounds very different from reverb before
+      distortion.
+    difficulty: easy
+  - id: q2
+    type: multiple_choice
+    objective: 2
+    question: Your kick sounds thin and you want more boom. Where do you boost with EQ?
+    options:
+      - The low end
+      - The very top
+      - The upper middle only
+      - Nowhere, use reverb instead
+    answer: 0
+    explanation: >
+      The boom lives in the low end. Boosting there gives a kick or bass more weight, while the
+      top adds air and the upper middle adds snap and bite.
+    difficulty: easy
+  - id: q3
+    type: multiple_choice
+    objective: 2
+    question: A pad sounds boxy and muddy and crowds the bass. What is a good first move?
+    options:
+      - Cut some of the pad's lows and low middle with EQ
+      - Boost every band of the pad's EQ
+      - Add more reverb to the bass
+      - Turn up the master fader
+    answer: 0
+    explanation: >
+      Mud lives in the lows and low middle. Cutting there on the pad clears room for the bass.
+      Cutting what is wrong usually sounds better than boosting everything else.
+    difficulty: medium
+  - id: q4
+    type: multiple_choice
+    objective: 3
+    question: What does a compressor do?
+    options:
+      - Turns down the loud moments so loud and quiet parts sit closer together
+      - Repeats the sound as echoes
+      - Adds the sound of a room
+      - Changes the pitch of the sound
+    answer: 0
+    explanation: >
+      A compressor reduces the level of sounds above its threshold, evening out the
+      dynamics. With makeup gain the result sounds denser, steadier and often punchier.
+    difficulty: easy
+  - id: q5
+    type: multiple_choice
+    objective: 3
+    question: You want drums to keep their snap while still being compressed. Which attack setting helps?
+    options:
+      - A slower attack, so the front of each hit gets through
+      - The fastest possible attack
+      - A very low threshold and the highest ratio
+      - Attack does not affect snap
+    answer: 0
+    explanation: >
+      With a slower attack the compressor waits a moment before grabbing the sound, so the
+      sharp start of each hit passes untouched. That keeps the snap while the rest is evened
+      out.
+    difficulty: hard
+  - id: q6
+    type: multiple_choice
+    objective: 4
+    question: Why use one reverb on an FX track with sends instead of a reverb on every track?
+    options:
+      - Many tracks share one room, which sounds cohesive and is easy to adjust
+      - Sends make tracks louder
+      - Reverb only works on FX tracks
+      - It changes the project's tempo
+    answer: 0
+    explanation: >
+      An FX track holds one shared effect. Each track's send sets how much it feeds in, so
+      everything sits in the same space, and changing that one reverb changes them all.
+    difficulty: medium
+  - id: q7
+    type: multiple_choice
+    objective: 5
+    question: What is sidechain ducking most often used for in dance music?
+    options:
+      - Letting the kick briefly turn down the bass or pads so they pump
+      - Making the reverb longer
+      - Tuning the bass to the kick
+      - Recording two tracks at once
+    answer: 0
+    explanation: >
+      With sidechain, the kick controls the level of another sound. The bass or pads dip each
+      time the kick hits and swell back, clearing space and creating the famous pump.
+    difficulty: medium
+  - id: q8
+    type: multiple_choice
+    objective: 5
+    question: You want a bass to cut through on small speakers without getting much louder. Which effect is a good choice?
+    options:
+      - A little distortion with the Mix turned down
+      - A long hall reverb
+      - A delay with lots of feedback
+      - A very slow LFO on the pan
+    answer: 0
+    explanation: >
+      Gentle distortion adds harmonics higher up, which small speakers can play. Keeping the
+      Mix low adds warmth and presence while the clean low end stays solid.
+    difficulty: hard

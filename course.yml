@@ -42,7 +42,7 @@ modules:
   - id: 08-effects-and-modulation
     title: Effects and Modulation
     outcome: Use EQ, compression, reverb, delay and Bitwig modulators
-    status: planned
+    status: draft
   - id: 09-mixing-and-export
     title: Mixing and Export
     outcome: Balance a mix within 8 tracks and export a finished track

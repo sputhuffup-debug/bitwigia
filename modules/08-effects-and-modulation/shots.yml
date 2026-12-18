@@ -1,0 +1,23 @@
+module: 08-effects-and-modulation
+shots:
+  - file: 01-effects-chain.png
+    status: captured
+    setup: >
+      Instrument track with Polymer followed by EQ-5, Compressor, Distortion, Delay+ and
+      Reverb, each added by double-clicking it in the Browser panel.
+    frame: Crop to the Device panel
+    annotate: Number the devices 1 to 5 in chain order
+  - file: 04-modulator-browser.png
+    status: captured
+    setup: >
+      Polymer on an instrument track, the + in an empty modulator slot clicked so the
+      Modulators browser is open.
+    frame: Crop to the Modulators browser
+    annotate: Highlight LFO and Audio Sidechain
+  - file: 05-lfo-mapping.png
+    status: captured
+    setup: >
+      An LFO modulator added to Polymer and mapped to the filter's Cutoff Frequency, with
+      the modulation ring visible around the knob.
+    frame: Crop to Polymer's modulator column and filter section
+    annotate: Arrow from the LFO's mapping arrow to the cutoff knob's ring
