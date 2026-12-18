@@ -74,6 +74,21 @@ Hi-hat: x . x . x . x . x . x . x . x .
 - [ ] Your two-bar beat loops for eight bars and still sounds good to you.
 - [ ] You saved the project as `Module 03 Beats`.
 
+## Exercise 6: Genre swap
+
+Use the step charts in the lesson's "Drum patterns in different genres" section.
+
+1. Program the drum and bass beat at 172 BPM in a new one-bar clip.
+2. In a new one-bar clip, program the reggaeton beat. Set the tempo to 95 BPM.
+3. In another new clip, program the trap beat at 140 BPM. For the roll on steps 15 and 16,
+   set the grid to 1/32 and add two hits in each step.
+4. Play each one and say out loud what makes it sound like its genre.
+
+**Done when:**
+
+- [ ] You have three clips that sound like three different genres.
+- [ ] You can point to the kick or snare change that makes each one different.
+
 ## Challenge (optional)
 
 Open the **Play** menu in the transport and find the **Groove** section. Raise the

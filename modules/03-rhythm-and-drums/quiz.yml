@@ -16,15 +16,23 @@ questions:
       on a 1/16 grid.
     difficulty: easy
   - id: q2
-    type: true_false
-    objective: 1
-    question: The time signature 4/4 means there are four beats in each bar.
-    answer: true
+    type: multiple_choice
+    objective: 6
+    question: >
+      A beat at 140 BPM has its only snare on beat 3 of each bar, with fast hi-hats and
+      short hi-hat rolls. Which genre is it most like?
+    options:
+      - Trap
+      - House
+      - Rock
+      - Reggaeton
+    answer: 0
     explanation: >
-      The top number of a time signature is the number of beats in each bar. In 4/4 you
-      count "1, 2, 3, 4" and start again, which is the most common pattern in popular
-      music.
-    difficulty: easy
+      A single snare on beat 3 makes the beat feel half as fast as the tempo. That
+      half-time feel, with busy sixteenth hi-hats and rolls, is the signature of trap.
+      House and rock keep the snare or clap on 2 and 4, and reggaeton uses the syncopated
+      dembow snare over four on the floor.
+    difficulty: medium
   - id: q3
     type: multiple_choice
     objective: 2

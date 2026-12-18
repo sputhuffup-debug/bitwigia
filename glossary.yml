@@ -318,3 +318,26 @@ terms:
     definition: >
       How hard a note is played, stored with every note. On drums, higher velocity usually means a louder hit.
     module: 03-rhythm-and-drums
+  - term: Syncopation
+    aliases: [syncopated]
+    definition: >
+      Putting hits or notes between the beats, where the ear does not expect them. It
+      makes a rhythm feel bouncy instead of square.
+    module: 03-rhythm-and-drums
+  - term: Swing
+    aliases: [shuffle]
+    definition: >
+      A feel where every second eighth or sixteenth note is pushed slightly late, so the
+      groove lilts instead of marching. Bitwig calls it Shuffle.
+    module: 03-rhythm-and-drums
+  - term: Half-time
+    definition: >
+      A beat that feels half as fast as its tempo, usually because the snare plays only on
+      beat 3 of each bar instead of on 2 and 4. Common in trap.
+    module: 03-rhythm-and-drums
+  - term: Breakbeat
+    aliases: [break]
+    definition: >
+      A drum pattern built around a syncopated kick and snare instead of four on the
+      floor. Originally sampled from funk drum breaks; the basis of drum and bass.
+    module: 03-rhythm-and-drums
