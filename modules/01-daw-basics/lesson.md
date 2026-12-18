@@ -114,7 +114,17 @@ The **metronome** is a click that sounds on every beat. It helps you hear the te
 
 ## Walkthrough
 
+**What you will build:** an empty project with one named track, a tempo you chose and a saved
+file you can reopen. No music yet: this is about getting comfortable enough that the window
+stops feeling like an aeroplane cockpit.
+
+Take it slowly. Every later module assumes you can find these panels without thinking, so it
+is worth doing this tour twice if the first time feels shaky.
+
 ### 1. Open a new project
+
+The Dashboard is the lobby of Bitwig. Everything starts here: new songs, recent songs and the
+settings that make sound come out of your speakers.
 
 1. Start Bitwig Studio. The **Dashboard** opens. It is Bitwig's start screen.
 2. Click **New Project...** on the left of the Dashboard.
@@ -124,6 +134,9 @@ The **metronome** is a click that sounds on every beat. It helps you hear the te
 3. An empty project opens. It already has a few tracks: an instrument track, an audio
    track, an FX track and the master track.
 
+*You should see:* a big grey area in the middle (the Arranger) with a few rows on the left.
+Nothing plays yet, and that is fine.
+
 You can return to the Dashboard at any time by clicking the Bitwig logo in the middle of the
 very top of the window.
 
@@ -131,13 +144,17 @@ very top of the window.
 
 ### 2. Find each area of the window
 
+Think of the window as a kitchen. The Arranger is the counter where the food is laid out, the
+transport is the oven controls, and the panels are cupboards you open when you need them.
+Closing cupboards you are not using keeps the counter clear.
+
 1. Find the **Arranger** in the middle. Look for the bar numbers along its top edge.
 2. Find the **transport** near the top: the play, stop and record buttons. To their right
    are the tempo and the metronome button.
 3. Find the **footer** at the very bottom. Hover over each small icon. The footer tells you
    what it is.
-4. Click :bw-inspector: (the **i** icon) in the footer to show or hide the Inspector. You can also press
-   **I**.
+4. Click :bw-inspector: (the **i** icon) in the footer to show or hide the Inspector. You can
+   also press **I**.
 5. Click :bw-browser-panel: (the magnifying glass at the right end of the footer) to show
    or hide the Browser.
 6. Click :bw-device-panel: (a rounded box) to show the Device panel. You can also
@@ -147,10 +164,19 @@ very top of the window.
 
 ![The transport controls near the top of the window](images/02-transport.png)
 
+*You should see:* each click makes a panel slide in or out. The Arranger shrinks or grows to
+make room.
+
+*Why it matters:* most "where did that go?" moments in Bitwig are just a hidden panel. Now you
+know the footer is where you bring them back.
+
 Lost? Hover the mouse over anything. The footer describes it and lists what you can do with
-it.
+it. This is the single most useful habit in Bitwig: hover first, then click.
 
 ### 3. Create a track
+
+A track is a lane for one part of your song. Drums get one, bass gets one, the melody gets
+one. Instrument tracks play notes; you will fill this one with a drum kit in module 03.
 
 1. Click the **Add** button in the transport row, just left of the **Edit** button.
 2. Choose **Add Instrument Track**.
@@ -162,7 +188,13 @@ You can also right-click the empty space below the track headers and choose
 
 ![The menu for adding a track](images/03-add-track-menu.png)
 
+*You should see:* a new row under the existing tracks, with a small piano-keys icon in its
+header.
+
 ### 4. Name the track
+
+Names feel like a chore now, but by the time you have eight tracks called "Instrument 1" to
+"Instrument 8" you will wish you had named them. Name every track the moment you make it.
 
 1. Right-click the new track's header.
 2. Choose **Rename**.
@@ -175,7 +207,13 @@ You can also right-click the empty space below the track headers and choose
 
 ![A track named Drums, selected, with the Inspector open](images/04-named-track.png)
 
+*Why it matters:* the Inspector and the Device panel always show whatever is *selected*.
+Clicking a header before you change anything is how you make sure you change the right track.
+
 ### 5. Delete a track
+
+The 8-Track edition allows eight instrument and audio tracks. Deleting empty ones is how you
+keep room for the parts that matter.
 
 1. Add a second instrument track, as in step 3.
 2. Click its header to select it.
@@ -185,7 +223,13 @@ You can also right-click the empty space below the track headers and choose
    button at the top of the window. Or press **Ctrl+Z**. To redo, press **Ctrl+Shift+Z**.
    <!-- VERIFY: macOS equivalents of Ctrl+Z / Ctrl+Shift+Z (only checked on Windows) -->
 
+*Try it:* delete the track, undo, redo. Undo is your safety net for everything in this
+course, so get used to reaching for it.
+
 ### 6. Play and stop
+
+The metronome is your practice partner. With it on, you can hear the tempo even in an empty
+project, which makes the transport easy to learn.
 
 1. Turn on :bw-metronome: in the transport: the small metronome icon to the
    right of the time display. When it is on, the icon lights up blue.
@@ -200,15 +244,27 @@ You can also right-click the empty space below the track headers and choose
 
 ![The Play Start Marker moved to bar 5 in the Beat Ruler](images/09-play-start-marker.png)
 
+*You should hear:* a click on every beat, with the first beat of each bar slightly different
+so you can count "ONE two three four".
+
+*If you hear nothing:* check that the metronome icon is blue, then check your audio device in
+the Dashboard (see Common mistakes).
+
 Careful: click and *drag* in the Beat Ruler zooms in and out instead. If that happens, it is
 harmless. Let go and try a single click.
 
 ### 7. Change the tempo
 
+Tempo is the heartbeat of a song. The same notes at 85 BPM and at 128 BPM feel like two
+different genres, so it is one of the first choices you make.
+
 1. Find the tempo value in the transport.
 2. Click it and drag up or down. Or double-click it, type a new number such as `90` and
    press Enter.
 3. Play again. The metronome clicks more slowly.
+
+*Listen for:* how your body reacts. At 90 you nod your head; at 128 you want to tap your foot
+on every beat. That gut feeling is what you will use to pick tempos later.
 
 !!! play "Play around"
     - *Tap along.* Play the metronome at 90, then 120, then 170 BPM and nod your head.
@@ -221,6 +277,9 @@ harmless. Let go and try a single click.
       permanent.
 
 ### 8. Save and reopen
+
+Bitwig does not save for you. Saving often, and checking you can reopen your work, is the
+habit that saves you from losing an evening of ideas.
 
 1. Open the **File** menu at the top left and choose **Save**. The shortcut is **Ctrl+S**.
    <!-- VERIFY: macOS equivalent of Ctrl+S (only checked on Windows) -->
@@ -235,6 +294,10 @@ harmless. Let go and try a single click.
 5. In the Dashboard, open **Recent Projects** and double-click `Module 01 Tour`.
 
 ![The project saved and reopened](images/05-saved-project.png)
+
+**Checkpoint:** your `Drums` track and your tempo are still there after reopening. If they
+are, you have everything you need for module 02. Get into the habit of pressing Ctrl+S every
+time you finish a step that you would be sad to lose.
 
 ## Common mistakes
 
