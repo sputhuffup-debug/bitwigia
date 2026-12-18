@@ -1,0 +1,51 @@
+/* Screenshot placeholders */
+.shot-placeholder {
+  border: 2px dashed var(--md-default-fg-color--lighter);
+  border-radius: 6px;
+  padding: 1.5rem 1rem;
+  margin: 1em 0;
+  text-align: center;
+  color: var(--md-default-fg-color--light);
+  font-style: italic;
+}
+
+/* Quiz */
+.quiz-q {
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 8px;
+  padding: 1rem 1.2rem;
+  margin: 1.2rem 0;
+}
+.quiz-q h3 { margin-top: 0; }
+.quiz-meta { font-size: .7rem; color: var(--md-default-fg-color--light); text-transform: uppercase; letter-spacing: .05em; }
+.quiz-opt { display: block; margin: .35rem 0; cursor: pointer; }
+.quiz-opt input { margin-right: .5rem; }
+.quiz-order { list-style: none; padding: 0; margin: .5rem 0; }
+.quiz-order li { display: flex; align-items: center; gap: .5rem; margin: .3rem 0; padding: .35rem .6rem;
+  border: 1px solid var(--md-default-fg-color--lightest); border-radius: 6px; }
+.quiz-order li span { flex: 1; }
+.quiz button, .flashcards button {
+  font: inherit; font-size: .75rem; cursor: pointer; padding: .3rem .8rem; margin: .4rem .4rem 0 0;
+  border-radius: 4px; border: 1px solid var(--md-accent-fg-color); background: transparent;
+  color: var(--md-accent-fg-color);
+}
+.quiz button.primary, .flashcards button.primary { background: var(--md-accent-fg-color); color: var(--md-accent-bg-color); }
+.quiz button:disabled { opacity: .4; cursor: default; }
+.quiz-order li button { margin: 0; padding: .1rem .5rem; }
+.quiz-feedback { margin-top: .8rem; padding: .6rem .8rem; border-radius: 6px; }
+.quiz-feedback.right { background: rgba(0, 160, 80, .12); }
+.quiz-feedback.wrong { background: rgba(220, 40, 40, .12); }
+.quiz-score { font-weight: 700; font-size: 1rem; margin-top: 1rem; }
+
+/* Flashcards */
+.fc-controls { margin-bottom: 1rem; display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+.fc-controls select { font: inherit; font-size: .75rem; padding: .2rem; }
+.fc-card {
+  min-height: 12rem; border: 1px solid var(--md-default-fg-color--lightest); border-radius: 10px;
+  padding: 1.5rem; display: flex; flex-direction: column; justify-content: center; text-align: center;
+  cursor: pointer; user-select: none; box-shadow: var(--md-shadow-z1);
+}
+.fc-side { font-size: .65rem; text-transform: uppercase; letter-spacing: .08em; color: var(--md-default-fg-color--light); }
+.fc-main { font-size: 1.1rem; margin: .8rem 0; }
+.fc-note { font-size: .8rem; color: var(--md-default-fg-color--light); }
+.fc-progress { font-size: .75rem; color: var(--md-default-fg-color--light); }

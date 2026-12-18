@@ -1,0 +1,50 @@
+# Base MkDocs config. scripts/build_quizzes.py generates docs/ and mkdocs.gen.yml
+# (which inherits this file and adds the nav). Build with:
+#   python scripts/build_quizzes.py && mkdocs build --strict -f site/mkdocs.gen.yml
+site_name: Music Production with Bitwig Studio
+site_description: A beginner course in music production with Bitwig Studio 5.2.7 (8-Track)
+docs_dir: docs
+site_dir: public
+repo_url: https://github.com/sputhuffup-debug/bitwigia
+edit_uri: ""
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.footer
+    - navigation.top
+    - search.highlight
+    - content.tooltips
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: deep orange
+      accent: deep orange
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: deep orange
+      accent: deep orange
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+extra_css:
+  - assets/course.css
+extra_javascript:
+  - assets/course.js
