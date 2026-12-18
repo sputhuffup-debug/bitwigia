@@ -228,6 +228,14 @@ answer, then the whole four bars again.
 
 ## Walkthrough
 
+**What you will build:** three short finished tracks, one each of house, lo-fi hip hop and
+synthwave, plus vocal chops made from your own voice. Each one is a recipe you can reuse:
+once you know what makes a genre tick, you can start any new track in that style in minutes.
+
+Work like the pros do: get the drums and bass grooving first, then add harmony, then the hook,
+and only then arrange. If the first two parts do not make you nod your head, more parts will
+not fix it.
+
 !!! note "Before you start"
     This module uses skills from every earlier module. If a step mentions something you do not
     know yet, the earlier module named in brackets explains it. Each track is 32 bars long:
@@ -237,6 +245,11 @@ All three tracks use the key of A minor and only the white keys of the keyboard,
 not need to worry about wrong notes.
 
 ### 1. House track (124 BPM)
+
+House lives on its four-on-the-floor kick and its off-beat bass. The kick says "dance", and
+the bass in the gaps between kicks makes the groove bounce. Get those two right and the track
+already works.
+
 
 Plan: five tracks. Drums, Bass, Stabs, Lead and Vocal chops.
 
@@ -277,7 +290,17 @@ Plan: five tracks. Drums, Bass, Stabs, Lead and Vocal chops.
 
 ![The house track arranged over 32 bars](images/01-house-arrangement.png)
 
+*Listen for:* after step 4, solo Drums and Bass. The bass should land between the kicks, never
+on top of them: kick, bass, kick, bass. That push and pull is the house bounce. When the stabs
+come in at bar 17, the track should feel like it lifts.
+
+**Checkpoint:** 32 bars that build from drums alone to the full track.
+
 ### 2. Lo-fi hip hop track (85 BPM)
+
+Lo-fi is about mood, not perfection. Lazy swing, jazzy chords and a worn, dusty sound make it
+feel like an old record playing in the next room. Here the "mistakes" are the point.
+
 
 Plan: four tracks. Drums, Bass, Keys and Vocal chops.
 
@@ -309,7 +332,18 @@ Plan: four tracks. Drums, Bass, Keys and Vocal chops.
 
 ![The lo-fi keys track with Filter and Bit-8 after the instrument](images/02-lofi-keys-chain.png)
 
+*Listen for:* with Shuffle up, the hi-hats lean back and the beat sways instead of marching.
+With the Filter and Bit-8 on the keys, they should sound warm and a little far away, never
+harsh. If they sound broken, turn Bit-8 down until you only just notice it.
+
+**Checkpoint:** a 32-bar loop that you would happily leave playing in the background.
+
 ### 3. Synthwave track (100 BPM)
+
+Synthwave borrows from 1980s film soundtracks: driving octave bass, big roomy snares,
+shimmering pads and arpeggios that never stop moving. Bright synths over a steady pulse give
+it that night-drive feeling.
+
 
 Plan: five tracks. Drums, Bass, Pad, Arp and Lead.
 
@@ -337,7 +371,18 @@ Plan: five tracks. Drums, Bass, Pad, Arp and Lead.
 
 ![The Arp track with Arpeggiator in front of Polymer](images/03-synthwave-arp-chain.png)
 
+*Listen for:* the arp and the octave bass both run in steady notes, so together they make a
+constant forward pulse. The reverb on the drums should make the snare sound like it was hit
+in a big hall.
+
+**Checkpoint:** 32 bars that build from pad and arp to the full track with a lead on top.
+
 ### 4. Vocal chops
+
+Vocal chops add a human touch without lyrics. Short slices of "ooh" and "ah" turn into a new
+instrument that sounds like a voice but plays like a synth, which is why chops are all over
+house and lo-fi.
+
 
 You need a microphone for this section. A headset or laptop microphone is fine. If you have
 none, use one of Bitwig's **Vocal Drum-Percussion** samples instead: search for `vocal` in the
@@ -367,6 +412,12 @@ Browser and skip to step 4.
 ![A vocal chop loaded in Sampler on an instrument track](images/04-vocal-chop-sampler.png)
 
 ![The Pitch buttons for a single audio event in the Inspector](images/05-event-pitch.png)
+
+*Listen for:* the best chops are short, steady and in tune. A piece with a click at the start
+or a breath at the end will stand out; cut it tighter or pick another piece.
+
+**Checkpoint:** a Chops track playing in at least one of your three projects. Save each
+project again. You now have three finished sketches in three genres, all made from scratch.
 
 !!! play "Play around"
     - *Genre swap.* Take the house project, drop the tempo to 85 and swap in the boom bap
