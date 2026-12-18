@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" role="img" aria-label="A map of the frequency range with feel words" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>A map of the frequency range with feel words</title>
+<rect width="900" height="320" rx="14" fill="#1d1f21"/>
+<text x="24.0" y="36.0" font-size="20" fill="#ececec" text-anchor="start" font-weight="700">The EQ map: where the feelings live</text>
+<text x="24.0" y="60.0" font-size="14" fill="#a3a9b0" text-anchor="start" font-weight="400">Left is low, right is high. Boost to bring a feeling out, cut to calm it down</text>
+<rect x="40.0" y="90.0" width="820.0" height="150.0" rx="8" fill="#272a2e"/>
+<rect x="42.0" y="96.0" width="78.0" height="138.0" rx="6" fill="#5b4bff" opacity="0.25"/>
+<text x="81.0" y="130.0" font-size="18" fill="#ececec" text-anchor="middle" font-weight="800">sub</text>
+<text x="81.0" y="264.0" font-size="12" fill="#a3a9b0" text-anchor="middle" font-weight="400" font-style="italic">felt more than heard</text>
+<rect x="124.0" y="96.0" width="110.8" height="138.0" rx="6" fill="#d65cff" opacity="0.25"/>
+<text x="179.4" y="130.0" font-size="18" fill="#ececec" text-anchor="middle" font-weight="800">boom</text>
+<text x="179.4" y="264.0" font-size="12" fill="#a3a9b0" text-anchor="middle" font-weight="400" font-style="italic">kick and bass weight</text>
+<rect x="238.8" y="96.0" width="143.6" height="138.0" rx="6" fill="#8d7b68" opacity="0.25"/>
+<text x="310.6" y="130.0" font-size="18" fill="#ececec" text-anchor="middle" font-weight="800">mud</text>
+<text x="310.6" y="264.0" font-size="12" fill="#a3a9b0" text-anchor="middle" font-weight="400" font-style="italic">boxy when too much</text>
+<rect x="386.4" y="96.0" width="110.8" height="138.0" rx="6" fill="#ff8a1f" opacity="0.25"/>
+<text x="441.8" y="130.0" font-size="18" fill="#ececec" text-anchor="middle" font-weight="800">body</text>
+<text x="441.8" y="264.0" font-size="12" fill="#a3a9b0" text-anchor="middle" font-weight="400" font-style="italic">warmth of voices, keys</text>
+<rect x="501.2" y="96.0" width="176.4" height="138.0" rx="6" fill="#ff5252" opacity="0.25"/>
+<text x="589.4" y="130.0" font-size="18" fill="#ececec" text-anchor="middle" font-weight="800">bite</text>
+<text x="589.4" y="264.0" font-size="12" fill="#a3a9b0" text-anchor="middle" font-weight="400" font-style="italic">snap, presence, edge</text>
+<rect x="681.6" y="96.0" width="176.4" height="138.0" rx="6" fill="#2ec4b6" opacity="0.25"/>
+<text x="769.8" y="130.0" font-size="18" fill="#ececec" text-anchor="middle" font-weight="800">air</text>
+<text x="769.8" y="264.0" font-size="12" fill="#a3a9b0" text-anchor="middle" font-weight="400" font-style="italic">sparkle, shimmer</text>
+<text x="40.0" y="296.0" font-size="13" fill="#a3a9b0" text-anchor="start" font-weight="700">low</text>
+<text x="860.0" y="296.0" font-size="13" fill="#a3a9b0" text-anchor="end" font-weight="700">high</text>
+</svg>

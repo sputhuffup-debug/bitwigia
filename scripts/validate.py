@@ -162,6 +162,27 @@ SHOTS_SCHEMA = {
     },
 }
 
+ICONS_SCHEMA = {
+    "type": "object",
+    "required": ["icons"],
+    "additionalProperties": False,
+    "properties": {
+        "icons": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "required": ["key", "label", "where"],
+                "additionalProperties": False,
+                "properties": {
+                    "key": {"type": "string", "pattern": r"^[a-z0-9]+(-[a-z0-9]+)*$"},
+                    "label": NONEMPTY,
+                    "where": NONEMPTY,
+                },
+            },
+        }
+    },
+}
+
 # --------------------------------------------------------------------------
 # Helpers
 # --------------------------------------------------------------------------
@@ -171,6 +192,8 @@ IMAGE_LINK = re.compile(r"!\[[^\]]*\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)")
 BOLD = re.compile(r"\*\*([^*\n]+?)\*\*")
 VERIFY = re.compile(r"<!--\s*VERIFY:(.*?)-->", re.S)
 H2 = re.compile(r"^## +(.+?)\s*$", re.M)
+ICON = re.compile(r":bw-([a-z0-9-]+):")
+CALLOUTS = {"play": "a '!!! play' box with things to try", "flavor": "a '!!! flavor' box on how a move changes the sound"}
 FILLER = {"correct", "correct.", "wrong", "wrong.", "yes", "no", "true", "false"}
 
 
@@ -284,6 +307,20 @@ def check_glossary(course, report: Report) -> dict[str, str]:
     return lookup
 
 
+def check_icons(report: Report) -> set[str]:
+    """Return the known icon keys; every icon needs icons/KEY.png."""
+    data = load_yaml(ROOT / "icons" / "icons.yml", report)
+    if data is None or not check_schema(data, ICONS_SCHEMA, "icons/icons.yml", report):
+        return set()
+    keys = [i["key"] for i in data["icons"]]
+    for dup in {k for k in keys if keys.count(k) > 1}:
+        report.error("icons/icons.yml", f"duplicate icon key {dup}")
+    for key in keys:
+        if not (ROOT / "icons" / f"{key}.png").exists():
+            report.error("icons/icons.yml", f"icon '{key}' has no file icons/{key}.png")
+    return set(keys)
+
+
 def check_lesson(mod: dict, course, glossary: dict[str, str], report: Report):
     mdir = MODULES_DIR / mod["id"]
     path = mdir / "lesson.md"
@@ -343,10 +380,14 @@ def check_lesson(mod: dict, course, glossary: dict[str, str], report: Report):
         if not 3 <= len(bullets) <= 5:
             report.error(where, f"Recap must have 3 to 5 bullets (found {len(bullets)})")
 
+    for kind, what in CALLOUTS.items():
+        if not re.search(rf"^\s*!!! {kind}\b", body, re.M):
+            report.warn(where, f"needs at least one {what}")
+
     return front
 
 
-def check_images(mod_id: str, shots, report: Report) -> None:
+def check_images(mod_id: str, shots, icons: set[str], report: Report) -> None:
     mdir = MODULES_DIR / mod_id
     shot_files = {s["file"]: s for s in (shots or {}).get("shots", [])} if shots else {}
     linked: set[str] = set()
@@ -354,11 +395,18 @@ def check_images(mod_id: str, shots, report: Report) -> None:
         path = mdir / name
         if not path.exists():
             continue
-        for target in IMAGE_LINK.findall(strip_comments(path.read_text(encoding="utf-8"))):
+        text = strip_comments(path.read_text(encoding="utf-8"))
+        for key in sorted(set(ICON.findall(text)) - icons):
+            report.error(rel(path), f"unknown icon ':bw-{key}:' (add it to icons/icons.yml)")
+        for target in IMAGE_LINK.findall(text):
             if re.match(r"^[a-z]+://", target):
                 continue
+            if target.startswith("figures/"):
+                if not (mdir / target).exists():
+                    report.error(rel(path), f"figure '{target}' is missing; run scripts/make_figures.py")
+                continue
             if not target.startswith("images/"):
-                report.error(rel(path), f"image '{target}' must live in the module's images/ folder")
+                report.error(rel(path), f"image '{target}' must live in images/ (screenshots) or figures/ (diagrams)")
                 continue
             fname = target[len("images/"):]
             linked.add(fname)
@@ -480,6 +528,7 @@ def main() -> int:
         print("\n".join(f"ERROR   {e}" for e in report.errors))
         return 1
     glossary = check_glossary(course, report)
+    icons = check_icons(report)
 
     active = [m for m in course["modules"] if m["status"] != "planned"]
     for mod in active:
@@ -494,7 +543,7 @@ def main() -> int:
         check_exercises(mod["id"], report)
         check_quiz(mod["id"], objectives, report)
         shots = check_shots(mod["id"], report)
-        check_images(mod["id"], shots, report)
+        check_images(mod["id"], shots, icons, report)
         if mod["status"] == "done":
             if any(v.startswith(f"modules/{mod['id']}/") for v in report.verify):
                 report.error(mod["id"], "status is 'done' but VERIFY markers remain")
