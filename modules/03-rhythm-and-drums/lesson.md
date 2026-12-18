@@ -136,8 +136,9 @@ example making off-beat hi-hats softer, makes a programmed beat feel more human.
    this clip. (Press **E** to show or hide it later.)
 2. Click the drum pads icon to switch to the drum-style editor. Now each row is named after
    a drum in your kit.
-3. Set the grid to sixteenth notes. Click the grid value at the bottom right of the editor,
-   turn off **Adaptive**, and choose **1/16**. With Adaptive off, you can also press
+3. Set the grid to sixteenth notes. Click the grid value at the bottom right of the editor
+   and turn off **Adaptive**. Then drag the value below it up or down until it reads
+   **1/16**. With Adaptive off, you can also press
    **,** and **.** to step the grid down and up.
 
 ![The Detail Editor in drum mode with a 1/16 grid](images/02-detail-editor-drums.png)
