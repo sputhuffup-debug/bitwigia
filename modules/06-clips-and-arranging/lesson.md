@@ -19,7 +19,11 @@ edition: 8-Track
      Arranger Timeline" button at the end of each track row, the arranger clip right-click
      buttons CUT / COPY / PASTE / DUPL. / DELETE, Split (Ctrl+E), Insert Silence
      (Ctrl+Shift+P) and Loop Selected Region (Ctrl+L), and the track header's Show
-     Automation Lanes button. -->
+     Automation Lanes button. Also: double-clicking an empty Launcher slot makes a clip,
+     a scene is renamed in the Inspector's Scene Name field (its right-click menu has no
+     rename), dragging a Launcher clip onto the Arranger copies it there, the automation
+     lane chooser path Polymer > Modules > Low-pass MG > Cutoff Frequency, double-click adds
+     an automation point, and Launch Quantization defaults to 1 bar. -->
 
 ## Why this matters
 
@@ -107,37 +111,67 @@ knob's value over time, and you draw or drag its points.
 
 ## Walkthrough
 
+**What you will build:** a 64-bar song with an intro, verse, build-up, drop, breakdown and
+outro, starting from a few loops. You will jam the loops in the Clip Launcher first, then lay
+them out on the timeline, then add the transitions and the filter sweep that make the drop
+land.
+
+This is the module where loops turn into songs. Take your time on step 2: deciding *what
+changes between sections* is the real skill, and the clicking is the easy part.
+
 ### 1. Sketch in the Clip Launcher
+
+The Launcher is a jam space. Nothing is fixed in time, so you can try ideas in any order
+without committing to a song structure yet.
 
 1. Create a new project at 120 BPM. Make three instrument tracks: `Drums` (Drum Machine),
    `Bass` and `Chords` (Polymer presets). You can use parts from earlier modules.
-2. Click :bw-clip-launcher: above the track headers if the Launcher is hidden.
+2. Click :bw-clip-launcher: above the track headers if the Launcher is hidden. A new project
+   already has three empty scenes (rows).
 3. Double-click an empty slot on the Drums track to make a clip there, and program a simple
    beat. Do the same for Bass and Chords in the same row.
-   <!-- VERIFY: double-clicking an empty Clip Launcher slot creates a new clip -->
 4. Click the triangle on a clip to launch it. Click the square on the track row to stop it.
 5. Click the triangle on the scene's name at the top of the row to launch the whole row.
 
+*You should hear:* clips start on the next bar, not the instant you click, so they always
+stay in time with each other. That short wait is on purpose.
+
 ### 2. Make a few scenes
+
+Each scene is a version of your song with a different energy. Making three contrasting
+scenes now gives you the raw material for every section later.
 
 1. In the next row, copy the drum clip and make a busier version (add hi-hats or a fill).
 2. In a third row, keep only the chords, maybe as a long pad.
-3. Name the scenes `Verse`, `Drop` and `Break`.
-   <!-- VERIFY: how to rename a scene (double-click its name, or the Inspector) -->
+3. Name the scenes `Verse`, `Drop` and `Break`: click a scene's name, then type in the
+   **Scene Name** field at the top of :bw-inspector:.
 4. Launch the scenes one after another and listen to the song taking shape.
 
 ![Three scenes in the Clip Launcher](images/01-launcher-scenes.png)
 
+*Listen for:* each scene should feel clearly bigger or smaller than the others. If Verse and
+Drop feel the same, make the difference bigger: add a part, remove a part, or make the drums
+busier.
+
 ### 3. Move it to the Arranger
 
+The Arranger fixes your ideas in time. Once clips are on the timeline, the song plays the
+same way every time, start to finish, which is what you need for a finished track.
+
 1. Click :bw-arranger: to show the Arranger Timeline.
-2. Drag each clip from the Launcher into the Arranger at the bar where you want it.
-   <!-- VERIFY: dragging a Launcher clip onto the Arranger Timeline copies it there -->
+2. Drag each clip from the Launcher into the Arranger at the bar where you want it. The
+   Launcher keeps its own copy, so you can keep jamming.
 3. If a track keeps playing its Launcher clip instead of the Arranger, click the **Switch
    playback to Arranger Timeline** button at the right end of that track's row. Launching a
    scene takes over every track, even ones with an empty slot in that row, so check them all.
 
+*If a track is silent or greyed out in the Arranger:* it is still following the Launcher.
+That is the switch-back button's job.
+
 ### 4. Lay out the song
+
+Use the energy curve from Concepts as your map. Every 8 or 16 bars, something should change,
+so the listener always feels the song moving.
 
 Aim for this 64-bar layout. Use the right-click menu's **DUPL.** to repeat clips, or copy and
 paste them.
@@ -151,7 +185,14 @@ paste them.
 | 49 to 56 | Breakdown | Chords and lead only |
 | 57 to 64 | Outro | Drums and bass, then fade |
 
+*Listen for:* play from bar 1 to the end without stopping. Notice where you get bored; that
+is where something needs to change. Notice where you lean in; that is where the energy is
+working.
+
 ### 5. Add transitions
+
+Transitions are the signposts between sections. Without them, the drop just *starts*; with
+them, the listener feels it coming and the arrival hits harder.
 
 1. At the end of the build, cut the kick for the last bar: select the kick notes in that bar
    and delete them, or **Split** the clip (**Ctrl+E**) and delete the end.
@@ -159,7 +200,13 @@ paste them.
 3. Need more room before a section? Select a range and use **Insert Silence**
    (**Ctrl+Shift+P**) to push everything after it later.
 
+*Listen for:* the bar without a kick feels like holding your breath. When the kick comes back
+on the first beat of the drop, it feels twice as heavy as before.
+
 ### 6. Automate a filter sweep
+
+Automation is a knob that moves by itself on the timeline. A cutoff rising across the build
+is the classic way to raise tension: the chords get brighter and brighter until the drop.
 
 1. On the Chords track, click :bw-automation-lanes: in its header.
 2. An automation lane opens under the track, showing *Mixer Volume*. Click that name and
@@ -169,6 +216,12 @@ paste them.
 4. Play from bar 21 and listen to the build lift into the drop.
 
 ![A finished 64-bar arrangement with a filter sweep](images/02-arrangement.png)
+
+*Listen for:* the chords start muffled and gradually open up, as if a door is slowly swinging
+open, until they are fully bright on the first beat of the drop.
+
+**Checkpoint:** a 64-bar song that plays start to finish on its own, with a build that lifts
+into the drop. Save it as `Module 06 Song`; you will mix this one in module 09.
 
 !!! play "Play around"
     - **Subtract, don't add.** Copy your drop, then make a breakdown from it by muting
