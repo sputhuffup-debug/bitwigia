@@ -1,0 +1,189 @@
+---
+id: 07-audio-and-sampling
+title: Audio and Sampling
+duration_minutes: 75
+prerequisites: [02-sound-fundamentals, 04-notes-scales-chords, 06-clips-and-arranging]
+objectives:
+  - Record your voice or an instrument onto an audio track
+  - Bring in samples from Bitwig's Browser
+  - Cut, move and fade audio events cleanly
+  - Change an event's pitch and gain, and keep audio in time with the project
+  - Play a sample from the keyboard with Sampler, as a one-shot or as chops
+bitwig_version: "5.2.7"
+edition: 8-Track
+---
+
+<!-- Checked in Bitwig Studio 8-Track 5.2.7: Record arm in the track header, the audio
+     track's input (Stereo In) at the bottom of the Inspector, the Browser search finding
+     audio samples, dragging a Browser sample onto an audio track to make an audio clip, the
+     Knife tool (key 5) and Split (Ctrl+E), Auto-Fade (Ctrl+F) and Reset Fades (Ctrl+Alt+F)
+     in the Detail Editor's right-click menu, the Inspector's AUDIO EVENT section (Length,
+     Muted, Mode: Stretch, Grain size, Transients, Rate) and EXPRESSIONS (Gain -6/-1/+1/+6,
+     Pitch -12/-1/+1/+12), and dragging audio into an empty Device panel to make a Sampler
+     (ROOT C3, Repitch, LOOP, AHDSR, Glide). -->
+
+## Why this matters
+
+Synths make sounds from scratch, but some of the best sounds in music are recordings: a voice,
+a guitar, a kitchen pan, a snippet of an old record. Sampling lets you capture any sound and
+turn it into an instrument. It is one of the most creative tools you have.
+
+## Concepts
+
+### Audio clips and events
+
+An audio clip holds recorded sound instead of notes. Inside it, each separate piece of
+recording is an **audio event**. When you cut a recording in two, you get two events.
+
+Each event has its own settings in the Inspector: its gain (volume), its pitch, and how it
+keeps in time with the project.
+
+### Recording
+
+To record, a track needs to know two things: what to listen to and when to record.
+
+- The **input** is where the sound comes from, such as your audio interface or microphone.
+  An audio track's input is shown at the bottom of the Inspector.
+- **Record arm** gets a track ready to record. Armed tracks show a red button in the header.
+
+Then press the transport's Record button. Bitwig records onto every armed track.
+
+!!! flavor "Getting a good recording"
+    - *Close beats loud.* A quiet room and a mic close to the source sound fuller and more
+      intimate than a loud room far away.
+    - *Leave headroom.* Aim for the meter to dance around the middle while you perform. You
+      can always turn up later; you can never un-clip a clipped recording.
+    - *Weird is good.* Tapping a mug, clicking a pen, a breath, a whispered "tss": record it.
+      Tiny everyday sounds make great percussion.
+
+### Samples
+
+A *sample* in a beat-making sense is a short recording you reuse: a single drum hit, a
+vocal "hey", a two-bar drum loop. (This is different from the tiny digital measurements of
+module 02. Same word, two meanings.)
+
+- A **one-shot** is a single hit that plays once: a kick, a clap, a "hey".
+- A **loop** is a recording that repeats seamlessly, usually a whole number of bars.
+
+### Cutting and fading
+
+Cutting audio in the wrong place can make a sharp *click*. It happens when the wave is cut
+mid-swing instead of at a quiet point.
+
+A **fade** is a tiny volume ramp at the start or end of an event. A fade-in of a few
+milliseconds removes the click. A long fade-out makes a sound drift away.
+
+![A chop with a click and a chop with short fades](figures/fades.svg)
+
+### Keeping audio in time
+
+Audio recorded at one tempo can be bent to fit another. **Time-stretching** changes the
+length of audio without changing its pitch, so a drum loop can follow your project's tempo.
+Bitwig does this for you when an event's mode is set to stretch.
+
+The sharp starts of sounds, such as the hit of a drum, are called **transients**. Bitwig
+finds them so it can stretch the audio between them and keep the hits tight.
+
+### Sampler: audio you play from the keyboard
+
+**Sampler** turns a piece of audio into an instrument. Load a sound into it and every key
+plays it back. One key (the **root key**, C3 by default) plays the sound exactly as recorded.
+
+In **Repitch** mode Sampler works like a tape machine: higher keys play the sound faster and
+higher, lower keys play it slower and lower.
+
+![The same chop at three pitches](figures/repitch.svg)
+
+### Chopping
+
+**Chopping** means cutting a recording into short pieces and playing them in a new order or
+at new pitches. A **vocal chop** is a chop of a singing voice. Chopping turns one take into a
+whole new instrument.
+
+![One take, many chops](figures/slices.svg)
+
+!!! flavor "What chops add"
+    - *Pitched chops:* short vocal "ah"s played as a melody. Human, catchy, very modern.
+    - *Rhythmic chops:* tiny slices on the off-beats. Bouncy and percussive.
+    - *Down an octave:* monster voices, dark textures.
+    - *Up an octave:* chipmunk sparkle, cute and playful.
+
+## Walkthrough
+
+### 1. Bring in a sample
+
+1. Create a new project. Show :bw-browser-panel:.
+2. Type `kick` in the Browser search. Click a result to hear it.
+3. Drag a kick sample onto the audio track in the Arranger. An audio clip appears.
+4. Try `vocal` and `loop` too. Drag a loop in and play it.
+
+### 2. Record your own sound
+
+1. Select the audio track. In :bw-inspector:, check its input near the bottom (it starts on
+   **Stereo In**). Make sure it is the input your mic or instrument is connected to.
+2. Click :bw-arm: in the track header to arm it. Make a sound: the meter should move.
+3. Press :bw-record: in the transport. Record a few bars: clap, tap, hum, say "ah".
+4. Press :bw-stop:. Your recording appears as an audio clip.
+
+### 3. Cut and fade
+
+1. Double-click the recording to open it in :bw-detail-editor:.
+2. Press **5** for :bw-knife-tool:. Click at the start of each sound to cut it into pieces.
+   Press **1** for :bw-pointer: when you are done.
+3. Select all the events, right-click and choose **Auto-Fade** (**Ctrl+F**). Bitwig adds a
+   short fade to each edge. **Reset Fades** (**Ctrl+Alt+F**) removes them.
+4. Drag events left and right to rearrange them. Delete the ones you do not like.
+
+### 4. Change pitch and volume per event
+
+1. Select one event. In the Inspector, find **EXPRESSIONS**.
+2. Click **+1** or **-1** next to **Pitch** to move it a semitone, **+12** or **-12** for an
+   octave.
+3. Click **+1** or **-1** next to **Gain** for small volume changes, **+6** or **-6** for big
+   ones.
+4. In the **AUDIO EVENT** section above it, **Mode** says **Stretch**: the event follows the
+   project tempo. Change the project tempo and play a drum loop to hear it stay in time.
+
+![Audio event settings and expressions in the Inspector](images/01-event-inspector.png)
+
+### 5. Make a Sampler instrument
+
+1. Add an instrument track. Show :bw-device-panel:.
+2. Drag one of your cut pieces from the Arranger into the empty Device panel. Bitwig creates
+   a **Sampler** with it.
+3. Make a note clip and draw notes. **C3** plays the piece as recorded. Higher notes play it
+   higher and faster, lower notes lower and slower.
+4. Write a short melody with it using notes from A minor (module 04).
+
+![A chop loaded into Sampler](images/02-sampler.png)
+
+!!! play "Play around"
+    - **Kitchen kit.** Record a mug tap, a pen click and a cupboard thud. Load each into its
+      own Sampler and program a beat with them.
+    - **Octave stack.** Play the same chop at C3 and C2 together. Instant thick, eerie voice.
+    - **Rhythm from noise.** Record a long "shhhh", chop it into sixteenth notes and pan them
+      left and right.
+    - **Reverse the order.** Rearrange the events of a drum loop so the snare lands on beat 1.
+      Same sounds, new groove.
+    - **Tempo bend.** Drop a loop in, then change the project tempo from 90 to 140. Hear how
+      far stretch can go before it gets weird. Sometimes weird is the point.
+
+## Common mistakes
+
+- **Recording too loud.** A clipped recording cannot be fixed. Keep the meter well below the
+  top.
+- **Forgetting to arm.** Nothing records on a track that is not armed.
+- **Clicks at cut points.** Add short fades, or cut at a quiet moment just before a sound.
+- **Wrong input.** If the meter does not move when you make a sound, check the track's input
+  in the Inspector.
+- **Chops out of key.** Pitch them to notes in your song's scale, and nudge one semitone if
+  it clashes.
+
+## Recap
+
+- Audio clips hold recordings, and each piece inside is an audio event with its own gain,
+  pitch and stretch settings.
+- To record: set the input, arm the track, press Record.
+- Cut with the Knife, add short fades to avoid clicks, and rearrange events freely.
+- Sampler turns any audio into an instrument; chopping turns one recording into many new
+  sounds.

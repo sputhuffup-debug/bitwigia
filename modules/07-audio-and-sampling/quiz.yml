@@ -1,0 +1,95 @@
+module: 07-audio-and-sampling
+questions:
+  - id: q1
+    type: ordering
+    objective: 1
+    question: Put the steps for recording onto an audio track in order.
+    options:
+      - Press the transport's Record button
+      - Check the track's input in the Inspector
+      - Arm the track
+      - Press Stop
+    answer: [1, 2, 0, 3]
+    explanation: >
+      First make sure the track listens to the right input, then arm it so it is ready, then
+      press Record to start capturing and Stop when you are done.
+    difficulty: easy
+  - id: q2
+    type: multiple_choice
+    objective: 2
+    question: How do you put a sample from Bitwig's Browser into your song?
+    options:
+      - Drag it from the Browser onto an audio track in the Arranger
+      - Type its name into the tempo field
+      - Double-click the master track
+      - Press the metronome button
+    answer: 0
+    explanation: >
+      Search the Browser, click a result to preview it, then drag it onto an audio track.
+      Bitwig creates an audio clip holding the sample at the spot where you drop it.
+    difficulty: easy
+  - id: q3
+    type: multiple_choice
+    objective: 3
+    question: You cut a recording and hear a sharp click where the pieces join. What fixes it?
+    options:
+      - Add short fades to the edges of the events
+      - Raise the project tempo
+      - Arm the track again
+      - Turn up the master fader
+    answer: 0
+    explanation: >
+      A click happens when a wave is cut off mid-swing. A fade of a few milliseconds ramps the
+      volume to zero at the edge, so the cut becomes silent. Auto-Fade adds them for you.
+    difficulty: medium
+  - id: q4
+    type: multiple_choice
+    objective: 4
+    question: Which Inspector buttons move a single audio event up by one octave?
+    options:
+      - The +12 button next to Pitch
+      - The +6 button next to Gain
+      - The +1 button next to Pitch
+      - The Mode menu
+    answer: 0
+    explanation: >
+      An octave is twelve semitones, so +12 next to Pitch raises the event by one octave. +1
+      moves it by one semitone, and the Gain buttons change volume rather than pitch.
+    difficulty: medium
+  - id: q5
+    type: true_false
+    objective: 4
+    question: Time-stretching changes how long audio lasts without changing its pitch.
+    answer: true
+    explanation: >
+      Time-stretching speeds audio up or slows it down while keeping the pitch the same. That
+      is how a drum loop can follow your project's tempo without sounding higher or lower.
+    difficulty: easy
+  - id: q6
+    type: multiple_choice
+    objective: 5
+    question: In Sampler's Repitch mode, what happens when you play a note one octave above the root key?
+    options:
+      - The sound plays twice as fast and one octave higher
+      - The sound plays at the same speed but louder
+      - The sound plays backwards
+      - Nothing, only the root key makes sound
+    answer: 0
+    explanation: >
+      Repitch works like a tape machine: pitch and speed move together. An octave up plays
+      the sample twice as fast and higher; an octave down plays it slower and deeper.
+    difficulty: medium
+  - id: q7
+    type: multiple_choice
+    objective: 5
+    question: What is the quickest way to turn a piece of audio in the Arranger into a playable instrument?
+    options:
+      - Drag it into an instrument track's empty Device panel to create a Sampler
+      - Rename the audio track
+      - Copy it into the Clip Launcher
+      - Turn on the track's record arm
+    answer: 0
+    explanation: >
+      Dropping audio into an empty Device panel makes a Sampler loaded with that sound. Notes
+      in a clip then play it, with the root key (C3) at its original pitch.
+    difficulty: easy

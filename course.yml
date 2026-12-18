@@ -38,7 +38,7 @@ modules:
   - id: 07-audio-and-sampling
     title: Audio and Sampling
     outcome: Record or import audio, edit it, and use Sampler
-    status: planned
+    status: draft
   - id: 08-effects-and-modulation
     title: Effects and Modulation
     outcome: Use EQ, compression, reverb, delay and Bitwig modulators

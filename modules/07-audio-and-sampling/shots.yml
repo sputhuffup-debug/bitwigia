@@ -1,0 +1,16 @@
+module: 07-audio-and-sampling
+shots:
+  - file: 01-event-inspector.png
+    status: captured
+    setup: >
+      A short audio event selected in the Arranger, so the Inspector shows its AUDIO EVENT
+      settings and the EXPRESSIONS section.
+    frame: Crop to the Inspector's Audio Event and Expressions sections
+    annotate: Highlight Mode (Stretch) and the Pitch and Gain buttons
+  - file: 02-sampler.png
+    status: captured
+    setup: >
+      Instrument track with a Sampler created by dragging a cut audio piece into its empty
+      Device panel. A Vocal Drum-Percussion sample stands in for a recording.
+    frame: Crop to the Device panel with the Sampler
+    annotate: Highlight the sample name, ROOT C3 and Repitch

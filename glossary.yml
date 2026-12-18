@@ -402,12 +402,12 @@ terms:
     definition: >
       A short slice of a recorded voice, replayed at new pitches and rhythms like an
       instrument. Adds a human sound without lyrics.
-    module: 10-genre-tracks
+    module: 07-audio-and-sampling
   - term: Sampler
     definition: >
       A Bitwig instrument that plays back a piece of audio from the keyboard. In 8-Track,
       dragging audio onto an instrument track's empty Device panel creates one.
-    module: 10-genre-tracks
+    module: 07-audio-and-sampling
   - term: "808"
     aliases: [808 bass]
     definition: >
@@ -705,3 +705,63 @@ terms:
       A knob's movement recorded on the timeline, so it moves by itself every time the song
       plays. Shown in a track's automation lanes.
     module: 06-clips-and-arranging
+  - term: Audio event
+    aliases: [audio events, event, events]
+    definition: >
+      One separate piece of recording inside an audio clip. Each event has its own gain,
+      pitch, fades and stretch settings.
+    module: 07-audio-and-sampling
+  - term: Input
+    aliases: [audio input]
+    definition: >
+      Where a track's sound comes from when recording, such as a microphone on your audio
+      interface. Shown at the bottom of the Inspector for audio tracks.
+    module: 07-audio-and-sampling
+  - term: Record arm
+    aliases: [arm, armed]
+    definition: >
+      The button in a track header that gets the track ready to record. Armed tracks record
+      when you press the transport's Record button.
+    module: 07-audio-and-sampling
+  - term: One-shot
+    aliases: [one-shots]
+    definition: >
+      A sample that plays once, such as a single drum hit or a vocal "hey".
+    module: 07-audio-and-sampling
+  - term: Loop
+    aliases: [loops]
+    definition: >
+      A recording, usually a whole number of bars long, that repeats seamlessly.
+    module: 07-audio-and-sampling
+  - term: Fade
+    aliases: [fades, fade-in, fade-out]
+    definition: >
+      A volume ramp at the start or end of an audio event. Short fades remove clicks; long
+      ones make a sound drift in or away.
+    module: 07-audio-and-sampling
+  - term: Time-stretching
+    aliases: [stretch, stretching]
+    definition: >
+      Changing the length of audio without changing its pitch, so it follows the project
+      tempo.
+    module: 07-audio-and-sampling
+  - term: Transient
+    aliases: [transients]
+    definition: >
+      The sharp start of a sound, such as the hit of a drum. It gives a sound its snap.
+    module: 07-audio-and-sampling
+  - term: Root key
+    definition: >
+      The key that plays a sample exactly as recorded in Sampler. C3 by default.
+    module: 07-audio-and-sampling
+  - term: Repitch
+    definition: >
+      Sampler's tape-style mode: higher keys play the sound faster and higher, lower keys
+      slower and lower.
+    module: 07-audio-and-sampling
+  - term: Chopping
+    aliases: [chop]
+    definition: >
+      Cutting a recording into short pieces and playing them in a new order or at new
+      pitches.
+    module: 07-audio-and-sampling
