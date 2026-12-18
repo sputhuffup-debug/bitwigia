@@ -181,7 +181,6 @@ the kick and creates the famous dance-music "pump".
 1. On the bass, add **Distortion**. Raise **Drive** until it growls, then pull **Mix** down
    until it is just warm.
 2. On the drums, try **Bit-8** and listen to the lo-fi crunch.
-   <!-- VERIFY: Bit-8 is included in 8-Track 5.2.7 -->
 
 ### 6. Move it with modulators
 
