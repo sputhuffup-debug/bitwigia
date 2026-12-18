@@ -1,26 +1,26 @@
 module: 02-sound-fundamentals
 shots:
   - file: 01-audio-settings.png
-    status: todo
+    status: captured
     setup: >
       Dashboard open on the Settings tab, Audio page. An audio device selected.
       Hide or blur any device names that identify personal hardware if needed.
     frame: Dashboard window
     annotate: Highlight the Device setting and the Sample rate setting
   - file: 02-test-tone.png
-    status: todo
+    status: captured
     setup: >
       New project. Default audio track selected, renamed "Tone". Device panel open
       showing one Test Tone device, shape Sine, frequency 440 Hz, gain turned down.
     frame: Full Bitwig window
     annotate: Highlight the Add Device (+) button, the shape selector, frequency and gain
   - file: 03-mixer-pan.png
-    status: todo
+    status: captured
     setup: >
       Same project, Mix view. "Tone" track panned fully left, playback running so the
       meter shows signal.
     frame: Mixer panel, "Tone" channel strip and the master channel strip
-    annotate: Highlight the pan knob on the "Tone" channel
+    annotate: Highlight the pan slider on the "Tone" channel
   - file: 04-master-meter.png
     status: todo
     setup: >

@@ -6,7 +6,7 @@ prerequisites: [01-daw-basics]
 objectives:
   - Explain what sound is and how loudness is measured in decibels
   - Explain frequency and pitch, and how they relate to low and high sounds
-  - Place a sound in the stereo field with the pan knob
+  - Place a sound in the stereo field with the pan slider
   - Explain sample rate and bit depth, and find Bitwig's sample rate setting
   - Read a level meter and avoid clipping
 bitwig_version: "5.2.7"
@@ -176,11 +176,11 @@ with it. You will choose a sample rate and bit depth again when you export in mo
 ### 6. Hear stereo
 
 1. Switch to the Mix view: click **MIX** at the left of the footer.
-2. Find the audio track's **pan** knob in its channel strip.
-3. Turn it fully left, then fully right. The tone moves between your speakers.
-4. Double-click the knob to return it to the centre.
+2. Find the audio track's **pan** slider in its channel strip.
+3. Drag it fully left, then fully right. The tone moves between your speakers.
+4. Double-click the slider to return it to the centre.
 
-![The Mixer panel with the pan knob highlighted](images/03-mixer-pan.png)
+![The Mixer panel with the pan slider highlighted](images/03-mixer-pan.png)
 
 ### 7. Watch the meters and avoid clipping
 
@@ -211,7 +211,7 @@ with it. You will choose a sample rate and bit depth again when you export in mo
 - Sound is vibration. Bigger waves are louder, and loudness changes are measured in decibels.
 - Frequency is vibrations per second (Hz). Low frequencies sound deep, high ones bright, and
   doubling a frequency raises it one octave.
-- The pan knob moves a track between the left and right speakers.
+- The pan slider moves a track between the left and right speakers.
 - Sample rate is samples per second (44.1 or 48 kHz is fine). Bit depth is the precision of
   each sample. You find the sample rate in Dashboard > Settings > Audio.
 - Keep the master meter below the top to avoid clipping, and leave some headroom.

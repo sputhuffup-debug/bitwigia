@@ -60,13 +60,13 @@ questions:
     objective: 3
     question: You want the guitar to sound as if it comes from the left speaker. Which control do you use?
     options:
-      - The track's pan knob
+      - The track's pan slider
       - The track's volume fader
       - The Test Tone's frequency
       - The project sample rate
     answer: 0
     explanation: >
-      The pan knob places a track between the left and right speakers. The fader changes
+      The pan slider places a track between the left and right speakers. The fader changes
       how loud the track is but not where it sits. Frequency changes pitch, and sample
       rate is a quality setting for the whole project.
     difficulty: easy
@@ -107,7 +107,7 @@ questions:
     options:
       - The mix is clipping; turn the loudest tracks down to leave some headroom
       - The sample rate is too low; change it to 96 kHz
-      - The pan knobs are too wide; set every track to the centre
+      - The pan sliders are too wide; set every track to the centre
       - The meter is broken; ignore it and trust your ears
     answer: 0
     explanation: >

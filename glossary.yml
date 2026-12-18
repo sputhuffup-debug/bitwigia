@@ -208,7 +208,7 @@ terms:
   - term: Panning
     aliases: [pan]
     definition: >
-      Moving a sound to the left or right in the stereo field, using a track's pan knob.
+      Moving a sound to the left or right in the stereo field, using a track's pan slider.
     module: 02-sound-fundamentals
   - term: Sample
     definition: >
