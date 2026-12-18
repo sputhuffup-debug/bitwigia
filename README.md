@@ -1,2 +1,137 @@
-# bitwigia
-Learn Music Production for fun shenanigans
+# bitwigia: Music Production with Bitwig Studio
+
+A beginner-to-intermediate music production course for one learner with no prior
+production knowledge. By the end you can write, arrange, mix and export a complete track.
+
+- **Software:** Bitwig Studio **5.2.7**, **8-Track** edition. Every core lesson fits inside
+  8-Track's limits. Bitwig 6 material lives only in the optional module 10.
+- **Format:** plain Markdown and YAML in this repo, published as a static site
+  (MkDocs Material) with interactive quizzes and flashcards generated from the YAML.
+
+The master outline and each module's status are in [`course.yml`](course.yml).
+
+## Run the site locally
+
+You need Python 3.10 or newer.
+
+```bash
+python -m venv .venv && source .venv/bin/activate
+```
+
+```bash
+pip install -r requirements.txt
+```
+
+```bash
+python scripts/validate.py && python scripts/build_quizzes.py
+```
+
+```bash
+mkdocs serve -f site/mkdocs.gen.yml
+```
+
+Then open <http://127.0.0.1:8000>. Re-run `build_quizzes.py` after editing course files;
+`mkdocs serve` only watches the generated `site/docs/` folder.
+
+## How the repo is laid out
+
+```
+course.yml                  master outline: module order, titles, status
+glossary.yml                every defined term (lessons link to it)
+modules/NN-name/
+  lesson.md                 the lesson (front matter + 5 fixed sections)
+  exercises.md              hands-on tasks in Bitwig
+  quiz.yml                  5 to 8 quiz questions
+  shots.yml                 screenshot shot list
+  images/                   screenshots for this module
+scripts/validate.py         checks everything below; fails the build on any error
+scripts/build_quizzes.py    generates site/docs/ (lessons, quiz pages, flashcards, glossary)
+site/mkdocs.yml             MkDocs Material config (site/docs and site/public are generated)
+site/assets/                quiz/flashcard JavaScript and CSS
+.github/workflows/publish.yml   validate, build and deploy to GitHub Pages on push to main
+```
+
+## Publishing
+
+Pushing to `main` runs the workflow: validate, build, deploy. Pull requests run validate and
+build only. One-time setup: in the GitHub repo, go to **Settings > Pages** and set
+**Source** to **GitHub Actions**.
+
+## Formats
+
+All rules below are enforced by `scripts/validate.py`.
+
+### Module status (`course.yml`)
+
+`planned` (no files yet; skipped) → `draft` → `review` → `done`. A module cannot be `done`
+while it still has `VERIFY` markers or `todo` shots.
+
+### Lessons (`lesson.md`)
+
+Front matter: `id` (matches the folder), `title`, `duration_minutes`, `prerequisites`
+(earlier module ids), `objectives`, `bitwig_version: "5.2.7"`, `edition: 8-Track`.
+
+Body: exactly these `##` sections, in order: **Why this matters** (2 to 4 sentences),
+**Concepts**, **Walkthrough**, **Common mistakes**, **Recap** (3 to 5 bullets). Use `###`
+for sub-sections. Every term written in **bold** inside Concepts must be in
+`glossary.yml` (as a term or alias); the site links it to the glossary.
+
+Facts that have not been checked against the 5.2 user guide get a comment:
+`<!-- VERIFY: what to check -->`. The site shows a "draft" notice on lessons that still
+have any.
+
+### Exercises (`exercises.md`)
+
+Front matter `module` and `title`, then one or more `## Exercise N: ...` sections, each with
+a "Done when" checklist.
+
+### Quizzes (`quiz.yml`)
+
+```yaml
+module: 01-daw-basics
+questions:
+  - id: q1
+    type: multiple_choice      # multiple_choice | true_false | ordering
+    objective: 1               # 1-based index into the lesson's objectives
+    question: ...
+    options: [..., ..., ...]   # not used by true_false
+    answer: 0                  # see below
+    explanation: >             # at least 12 words; teach, don't just confirm
+      ...
+    difficulty: easy           # easy | medium | hard
+```
+
+- `multiple_choice`: 3+ distinct options, `answer` is a 0-based index. No "all/none of the
+  above".
+- `true_false`: no options, `answer` is `true` or `false`.
+- `ordering`: options listed scrambled; `answer` is the list of option indexes in the
+  correct order, e.g. `[1, 3, 2, 0]`.
+- 5 to 8 questions per module, every objective covered at least once.
+
+### Screenshots (`shots.yml`)
+
+```yaml
+module: 01-daw-basics
+shots:
+  - file: 01-window-overview.png   # NN-short-description.png
+    status: todo                   # todo | captured | approved
+    setup: What to set up in Bitwig before capturing
+    frame: What to capture (full window, or a crop)
+    annotate: What to highlight (optional)
+```
+
+Lessons are written first with image links to files that do not exist yet; the site shows a
+dashed "Screenshot coming" box instead. Every image linked from a lesson must have a shot
+entry. The validator lists every `todo` shot and every missing image.
+
+**Capture conventions:**
+
+- Window size **1600 x 1000** pixels, saved as PNG to the module's `images/` folder.
+- Default Bitwig theme, **Single Display (Large)** display profile, Arrange view unless the
+  shot says otherwise.
+- No personal plug-ins, user names or file paths visible.
+- After capturing, set the shot's `status` to `captured`; after review, `approved`.
+
+## Licence
+
+BSD 3-Clause; see [LICENSE](LICENSE).

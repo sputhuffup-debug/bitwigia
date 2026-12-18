@@ -1,0 +1,6 @@
+# Every term defined in the course. Lessons write new terms in **bold** inside
+# their "Concepts" section; scripts/validate.py checks each one appears here
+# (as a term or an alias), and the site links it to the glossary page.
+#
+# Fields: term, definition, module (where it is first defined), aliases (optional)
+terms: []
