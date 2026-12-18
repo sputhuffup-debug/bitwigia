@@ -18,7 +18,7 @@ modules:
   - id: 02-sound-fundamentals
     title: Sound and Audio Fundamentals
     outcome: Understand volume, frequency, stereo and sample rate in plain terms
-    status: planned
+    status: draft
   - id: 03-rhythm-and-drums
     title: Rhythm and Drums
     outcome: Program a drum pattern with the Drum Machine and piano roll

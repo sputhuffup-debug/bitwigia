@@ -129,3 +129,99 @@ terms:
       The strip along the top of the Arranger that shows bar numbers. Single-click
       it to move the Play Start Marker; click and drag it to zoom.
     module: 01-daw-basics
+  - term: Sound
+    definition: >
+      A vibration that travels through the air and is picked up by your ears as tiny
+      pressure changes.
+    module: 02-sound-fundamentals
+  - term: Waveform
+    definition: >
+      A drawing of sound as a line moving up and down over time. Up is air pushed,
+      down is air pulled.
+    module: 02-sound-fundamentals
+  - term: Amplitude
+    definition: >
+      How far a wave swings up and down. A bigger amplitude sounds louder.
+    module: 02-sound-fundamentals
+  - term: Decibel
+    aliases: [decibels, dB]
+    definition: >
+      The unit used to compare loudness levels. About 1 dB is barely noticeable, 6 dB
+      is clear, and 10 dB sounds roughly twice as loud. On a fader, 0 dB means no change.
+    module: 02-sound-fundamentals
+  - term: Level meter
+    aliases: [meter]
+    definition: >
+      The moving bar beside a track that shows how loud its signal is right now.
+    module: 02-sound-fundamentals
+  - term: Clipping
+    definition: >
+      Distortion that happens when a digital signal tries to go above the loudest
+      level the computer can represent. The tops of the waves are cut flat, which
+      sounds harsh.
+    module: 02-sound-fundamentals
+  - term: Headroom
+    definition: >
+      The gap between the loudest moments of your audio and the digital ceiling. A few
+      dB of headroom keeps a mix clean.
+    module: 02-sound-fundamentals
+  - term: Frequency
+    definition: >
+      How many times a wave vibrates each second, measured in hertz (Hz). You hear it
+      as pitch.
+    module: 02-sound-fundamentals
+  - term: Hertz
+    aliases: [Hz, kHz, kilohertz]
+    definition: >
+      The unit of frequency: vibrations per second. 1 kHz (kilohertz) is 1,000 Hz.
+    module: 02-sound-fundamentals
+  - term: Pitch
+    definition: >
+      How high or low a sound seems. Higher frequency means higher pitch.
+    module: 02-sound-fundamentals
+  - term: Octave
+    definition: >
+      The distance between a frequency and double that frequency. It sounds like the
+      same note, higher or lower.
+    module: 02-sound-fundamentals
+  - term: Sine wave
+    aliases: [sine]
+    definition: >
+      The simplest sound: a single frequency with no harmonics. It sounds smooth and
+      plain.
+    module: 02-sound-fundamentals
+  - term: Harmonics
+    aliases: [harmonic]
+    definition: >
+      Quieter, higher frequencies that sound along with a note's main frequency. Their
+      mix gives each instrument its character.
+    module: 02-sound-fundamentals
+  - term: Mono
+    definition: >
+      Sound carried on a single channel.
+    module: 02-sound-fundamentals
+  - term: Stereo
+    definition: >
+      Sound carried on two channels, left and right, so sounds can appear to come from
+      different places between the speakers.
+    module: 02-sound-fundamentals
+  - term: Panning
+    aliases: [pan]
+    definition: >
+      Moving a sound to the left or right in the stereo field, using a track's pan knob.
+    module: 02-sound-fundamentals
+  - term: Sample
+    definition: >
+      One measurement of a sound wave's height, taken by the computer when it records
+      or plays digital audio. (Later in the course, "sample" also means a short
+      recording used as an instrument.)
+    module: 02-sound-fundamentals
+  - term: Sample rate
+    definition: >
+      How many samples are taken each second, such as 44.1 kHz or 48 kHz.
+    module: 02-sound-fundamentals
+  - term: Bit depth
+    definition: >
+      How precisely each sample's height is stored, such as 16-bit or 24-bit. More bits
+      means finer steps and less hiss.
+    module: 02-sound-fundamentals
