@@ -146,11 +146,19 @@ with it. You will choose a sample rate and bit depth again when you export in mo
 
 ## Walkthrough
 
+**What you will build:** a test bench. One track with a Test Tone on it that you can bend,
+move and push into the red, so every idea from Concepts becomes something you have heard with
+your own ears. Keep this project: it is handy whenever you want to check your speakers or
+headphones.
+
 !!! warning "Protect your ears"
     Test tones can be loud and tiring. Turn your speakers or headphones down before you
     start, then raise them slowly. If a tone hurts, stop.
 
 ### 1. Check your audio settings
+
+Before anything else, Bitwig needs to know which device to send sound to. If this is wrong,
+nothing else in the course will make a sound, so it is worth checking once now.
 
 1. Open the Dashboard (click the Bitwig logo at the top centre of the window).
 2. Go to the **Settings** tab, then the **Audio** page.
@@ -162,7 +170,13 @@ with it. You will choose a sample rate and bit depth again when you export in mo
 
 ![The Audio page of the Dashboard settings](images/01-audio-settings.png)
 
+*Why it matters:* the sample rate you see here is the one your projects will use. You do not
+need to change it, just know where it lives.
+
 ### 2. Add a Test Tone
+
+A Test Tone is the simplest possible sound: one steady note with nothing else going on. That
+makes it perfect for learning, because any change you hear comes from the one knob you moved.
 
 1. Create a new project. Select the audio track that comes with it by clicking its header.
 2. Show the Device panel: press **D** or click :bw-device-panel: in the footer.
@@ -180,7 +194,15 @@ with it. You will choose a sample rate and bit depth again when you export in mo
 
 ![A Test Tone device on an audio track](images/02-test-tone.png)
 
+*You should hear:* a thin, steady beep. That is a 1000 Hz sine wave: one pure frequency.
+
+*If you hear nothing:* check that the right track is selected and that the device's power
+button is on, then check the audio device from step 1.
+
 ### 3. Hear volume
+
+Volume is the first thing everyone reaches for, and the easiest to misjudge. This step
+teaches your ears what a small change and a big change actually sound like.
 
 1. Listen. You should hear a steady tone and see the track's meter move. You do not need to
    press play: Test Tone sounds all the time while it is switched on.
@@ -188,7 +210,13 @@ with it. You will choose a sample rate and bit depth again when you export in mo
 3. Double-click the fader to reset it to its default.
 4. Move the fader down by about 6 dB, then by about 1 dB. Notice which change you can hear.
 
+*Listen for:* the 6 dB drop is obvious; the 1 dB drop is barely there. Remember this when you
+mix: tiny fader moves are subtle, and that is fine.
+
 ### 4. Hear frequency
+
+Frequency is where the boom, the body and the sparkle of every sound live. Sweeping a pure
+tone is the fastest way to learn the map.
 
 1. Set the Test Tone's shape to **Sine**.
 2. Set its frequency to about 110 Hz. It sounds low.
@@ -197,7 +225,17 @@ with it. You will choose a sample rate and bit depth again when you export in mo
 5. To type an exact value such as `440`, Ctrl-click the control (Cmd-click on macOS). If the
    control shows a number instead of a knob, double-click it instead.
 
+*Listen for:* the low tone feels round and warm, the middle tones feel present and "in your
+face", and the high tones feel thin and piercing. The octave jump sounds like the same note,
+just higher, which is why octaves are so useful in music.
+
+*Tip:* on laptop speakers, 110 Hz may be very quiet or missing. That is the speakers, not
+you. Try headphones.
+
 ### 5. Hear harmonics
+
+Two instruments can play the same note and still sound different. Harmonics are why. This
+step lets you hear them switch on and off.
 
 1. Keep the frequency at 220 Hz.
 2. Switch the shape from **Sine** to **Saw Up**. Same pitch, but a buzzier, brighter sound.
@@ -209,7 +247,14 @@ the list.
 
 ![The Test Tone's Waveform list](images/06-waveform-list.png)
 
+*Listen for:* the note does not change, but the colour does. Saw is bright and buzzy, square
+is hollow, triangle is soft, sine is plain. You will meet exactly these shapes again inside
+Polymer in module 05.
+
 ### 6. Hear stereo
+
+Panning gives each sound its own spot between your speakers. It is one of the cheapest ways
+to make a busy song feel less crowded.
 
 1. Switch to the Mix view: click **MIX** at the left of the footer.
 2. Find the audio track's **pan** slider in its channel strip.
@@ -218,7 +263,14 @@ the list.
 
 ![The Mixer panel with the pan slider highlighted](images/03-mixer-pan.png)
 
+*Listen for:* in the centre, the tone seems to come from between the speakers. Fully left, it
+sits in one ear. Halfway feels like "a little to the side", which is where most panned parts
+in a mix end up.
+
 ### 7. Watch the meters and avoid clipping
+
+The meter is your early warning system. Clipping can sneak in without you noticing, especially
+on small speakers, so learn to read the meter before you trust your ears.
 
 1. Stay in the Mix view. Look at the master track's meter.
 2. Raise the audio track's fader until the master meter nears the top. Listen for harshness.
@@ -228,6 +280,12 @@ the list.
 5. Stop playback.
 
 ![Master meter close to clipping, with the peak hold readout](images/04-master-meter.png)
+
+*Listen for:* on a pure sine, clipping adds a gritty, buzzy edge. On a full song it sounds
+like crackles and a flat, squashed punch.
+
+**Checkpoint:** you can find the audio settings, add a device from the Pop-up Browser, and
+read the master meter. Save the project as `Module 02 Test Bench`.
 
 !!! play "Play around"
     - *Find your range.* Sweep a sine from 20 Hz up to 20 kHz. Where does it disappear
