@@ -125,8 +125,8 @@ very top of the window.
    what it is.
 4. Click the **i** icon in the footer to show or hide the **Inspector**. You can also press
    **I**.
-5. Click the folder icon in the footer to show or hide the **Browser**. You can also press
-   **Alt+B**.
+5. Click the magnifying glass icon at the right end of the footer to show or hide the
+   **Browser**.
 6. Click the Device panel icon (a rounded box) to show the **Device panel**. You can also
    press **D**.
 
@@ -137,7 +137,7 @@ it.
 
 ### 3. Create a track
 
-1. Click the **Add** menu, near the top right of the window.
+1. Click the **Add** button in the transport row, just left of the **Edit** button.
 2. Choose **Add Instrument Track**.
 3. A new track appears. Its name is shown at the left end of its row, in the
    **track header**.
@@ -169,7 +169,8 @@ You can also right-click the empty space below the track headers and choose
 
 ### 6. Play and stop
 
-1. Turn on the metronome with its button in the transport. An active button turns orange.
+1. Turn on the metronome with its button in the transport: the small metronome icon to the
+   right of the time display. When it is on, the icon lights up blue.
 2. Press the **Space bar**. Playback starts, the playhead moves right and you hear the click.
 3. Press the **Space bar** again to stop.
 4. Click the play button and then the stop button in the transport. They do the same thing
@@ -212,7 +213,7 @@ harmless. Let go and try a single click.
 - **Running out of tracks.** The 8-Track edition caps the track count. Delete tracks you are
   not using instead of leaving empty ones around.
 - **Not saving.** Watch for the `*` on the project tab. If you see it, save.
-- **No sound from the metronome.** Check that the metronome button is orange. Then open the
+- **No sound from the metronome.** Check that the metronome icon is lit blue. Then open the
   Dashboard, go to the **Settings** tab and the **Audio** page, and make sure a
   **Device** is selected. Bitwig makes no sound without one.
 
