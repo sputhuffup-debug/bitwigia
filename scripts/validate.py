@@ -382,7 +382,7 @@ def check_lesson(mod: dict, course, glossary: dict[str, str], report: Report):
 
     for kind, what in CALLOUTS.items():
         if not re.search(rf"^\s*!!! {kind}\b", body, re.M):
-            report.warn(where, f"needs at least one {what}")
+            report.error(where, f"needs at least one {what}")
 
     return front
 
