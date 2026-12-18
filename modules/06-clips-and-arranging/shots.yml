@@ -1,0 +1,18 @@
+module: 06-clips-and-arranging
+shots:
+  - file: 01-launcher-scenes.png
+    status: todo
+    setup: >
+      Project at 120 BPM with Drums, Bass and Chords tracks. Clip Launcher showing three
+      scenes named Verse, Drop and Break, with clips in each row (Break has only Chords).
+      One scene playing.
+    frame: Crop to the track headers and Clip Launcher
+    annotate: Highlight a scene's Launch scene triangle, a clip's launch triangle and a Stop clip square
+  - file: 02-arrangement.png
+    status: todo
+    setup: >
+      The same project laid out over 64 bars in the Arranger as in the lesson's table, with
+      the Chords track's automation lane open showing the filter cutoff rising from bar 25
+      to bar 33.
+    frame: Full Bitwig window, Arranger zoomed to show all 64 bars
+    annotate: Label the six sections and the filter sweep

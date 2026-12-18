@@ -34,7 +34,7 @@ modules:
   - id: 06-clips-and-arranging
     title: Clip Launcher and Arranging
     outcome: Sketch in clips, then arrange into a full song structure
-    status: planned
+    status: draft
   - id: 07-audio-and-sampling
     title: Audio and Sampling
     outcome: Record or import audio, edit it, and use Sampler

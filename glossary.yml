@@ -625,3 +625,83 @@ terms:
     definition: >
       A slide in pitch from one note to the next instead of a jump.
     module: 05-synthesis-basics
+  - term: Scene
+    aliases: [scenes]
+    definition: >
+      A row of Clip Launcher slots across all tracks. Launching a scene starts every clip in
+      the row at once, like one section of a song.
+    module: 06-clips-and-arranging
+  - term: Song structure
+    aliases: [structure, arrangement]
+    definition: >
+      The order of the sections in a track, such as intro, verse, build-up, drop, breakdown
+      and outro.
+    module: 06-clips-and-arranging
+  - term: Intro
+    definition: >
+      The opening section. It sets the mood with only a few parts.
+    module: 06-clips-and-arranging
+  - term: Verse
+    definition: >
+      A medium-energy section that tells the story and leaves room to breathe.
+    module: 06-clips-and-arranging
+  - term: Build-up
+    aliases: [build]
+    definition: >
+      A section that raises tension before the big moment, with rising sounds and busier
+      drums.
+    module: 06-clips-and-arranging
+  - term: Chorus
+    definition: >
+      The payoff section of a song, with the main hook and everything playing. Dance music
+      calls it the drop.
+    module: 06-clips-and-arranging
+  - term: Drop
+    definition: >
+      In dance music, the high-energy section that the build-up leads to.
+    module: 06-clips-and-arranging
+  - term: Breakdown
+    definition: >
+      A lower-energy section where most parts drop away, often just pads and melody: a
+      breather before the next build.
+    module: 06-clips-and-arranging
+  - term: Outro
+    definition: >
+      The closing section, where parts are removed until the track ends.
+    module: 06-clips-and-arranging
+  - term: Energy
+    aliases: [energy curve]
+    definition: >
+      How intense a section feels. A good arrangement rises and falls in energy like a hill
+      walk.
+    module: 06-clips-and-arranging
+  - term: Transition
+    aliases: [transitions]
+    definition: >
+      A short move that joins two sections and signals that something new is coming, such as
+      a fill or a riser.
+    module: 06-clips-and-arranging
+  - term: Fill
+    aliases: [drum fill]
+    definition: >
+      A short burst of extra drum hits at the end of a section, such as a snare roll.
+    module: 06-clips-and-arranging
+  - term: Drop-out
+    definition: >
+      Removing the drums, or everything, for a beat or a bar before a new section, so its
+      return hits harder.
+    module: 06-clips-and-arranging
+  - term: Riser
+    definition: >
+      A sound that climbs in pitch, volume or brightness to build tension before a new
+      section.
+    module: 06-clips-and-arranging
+  - term: Filter sweep
+    definition: >
+      Slowly opening or closing a filter on a part, often across the bars of a build-up.
+    module: 06-clips-and-arranging
+  - term: Automation
+    definition: >
+      A knob's movement recorded on the timeline, so it moves by itself every time the song
+      plays. Shown in a track's automation lanes.
+    module: 06-clips-and-arranging
