@@ -201,7 +201,62 @@
     pick();
   }
 
+  /* ---------------- Glossary term popups ---------------- */
+
+  var pop = null, popFor = null;
+
+  function closeTerm(returnFocus) {
+    if (!pop) return;
+    pop.remove();
+    if (popFor) {
+      popFor.setAttribute("aria-expanded", "false");
+      if (returnFocus) popFor.focus();
+    }
+    pop = null; popFor = null;
+  }
+
+  function placeTerm() {
+    if (!pop || !popFor) return;
+    var r = popFor.getBoundingClientRect();
+    var w = pop.offsetWidth, h = pop.offsetHeight, gap = 8;
+    var left = Math.min(Math.max(8, r.left + r.width / 2 - w / 2), document.documentElement.clientWidth - w - 8);
+    var below = r.bottom + gap + h <= window.innerHeight || r.top - gap - h < 0;
+    pop.classList.toggle("above", !below);
+    pop.style.left = (left + window.scrollX) + "px";
+    pop.style.top = ((below ? r.bottom + gap : r.top - gap - h) + window.scrollY) + "px";
+    pop.style.setProperty("--arrow-x", (r.left + r.width / 2 - left) + "px");
+  }
+
+  function openTerm(btn) {
+    closeTerm(false);
+    var id = "term-pop";
+    pop = el("div", { class: "term-pop", id: id, role: "dialog", "aria-label": btn.dataset.term }, [
+      el("div", { class: "term-pop-title", text: btn.dataset.term }),
+      el("p", { text: btn.dataset.def }),
+      el("a", { href: btn.dataset.href, text: "Open in the glossary" }),
+    ]);
+    document.body.appendChild(pop);
+    popFor = btn;
+    btn.setAttribute("aria-expanded", "true");
+    btn.setAttribute("aria-controls", id);
+    placeTerm();
+  }
+
+  document.addEventListener("click", function (e) {
+    var btn = e.target.closest && e.target.closest("button.term");
+    if (btn) {
+      if (btn === popFor) closeTerm(false); else openTerm(btn);
+      return;
+    }
+    if (pop && !pop.contains(e.target)) closeTerm(false);
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && pop) closeTerm(true);
+  });
+  window.addEventListener("resize", placeTerm);
+
   function init() {
+    closeTerm(false);
     document.querySelectorAll(".quiz").forEach(initQuiz);
     document.querySelectorAll(".flashcards").forEach(initFlashcards);
   }

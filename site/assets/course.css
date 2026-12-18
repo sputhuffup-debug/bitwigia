@@ -49,3 +49,24 @@
 .fc-main { font-size: 1.1rem; margin: .8rem 0; }
 .fc-note { font-size: .8rem; color: var(--md-default-fg-color--light); }
 .fc-progress { font-size: .75rem; color: var(--md-default-fg-color--light); }
+
+/* Glossary term popups (course.js) */
+button.term {
+  font: inherit; color: inherit; background: none; border: 0; padding: 0; margin: 0; cursor: help;
+  border-bottom: 1px dotted var(--md-accent-fg-color);
+}
+button.term:hover, button.term[aria-expanded="true"] { color: var(--md-accent-fg-color); }
+button.term:focus-visible { outline: 2px solid var(--md-accent-fg-color); outline-offset: 2px; }
+.term-pop {
+  position: absolute; z-index: 10; max-width: min(22rem, calc(100vw - 16px)); padding: .7rem .9rem;
+  background: var(--md-default-bg-color); color: var(--md-default-fg-color);
+  border: 1px solid var(--md-default-fg-color--lightest); border-radius: 8px;
+  box-shadow: var(--md-shadow-z2); font-size: .75rem; line-height: 1.5;
+}
+.term-pop::before {
+  content: ""; position: absolute; top: -6px; left: calc(var(--arrow-x, 50%) - 6px); width: 10px; height: 10px;
+  background: inherit; border-left: inherit; border-top: inherit; transform: rotate(45deg);
+}
+.term-pop.above::before { top: auto; bottom: -6px; transform: rotate(225deg); }
+.term-pop-title { font-weight: 700; color: var(--md-accent-fg-color); }
+.term-pop p { margin: .3rem 0 .4rem; }

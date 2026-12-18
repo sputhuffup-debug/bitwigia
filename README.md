@@ -74,7 +74,8 @@ Front matter: `id` (matches the folder), `title`, `duration_minutes`, `prerequis
 Body: exactly these `##` sections, in order: **Why this matters** (2 to 4 sentences),
 **Concepts**, **Walkthrough**, **Common mistakes**, **Recap** (3 to 5 bullets). Use `###`
 for sub-sections. Every term written in **bold** inside Concepts must be in
-`glossary.yml` (as a term or alias); the site links it to the glossary.
+`glossary.yml` (as a term or alias). On the site, clicking the term opens a small popup
+with its definition, so the reader stays in the lesson.
 
 Facts that have not been checked against the 5.2 user guide get a comment:
 `<!-- VERIFY: what to check -->`. The site shows a "draft" notice on lessons that still

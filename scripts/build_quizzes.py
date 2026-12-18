@@ -67,8 +67,12 @@ def write(path: Path, text: str) -> None:
 
 # --------------------------------------------------------------------------
 
-def link_terms(body: str, glossary: dict[str, str]) -> str:
-    """Link bold glossary terms inside the Concepts section to the glossary page."""
+def link_terms(body: str, glossary: dict[str, str], definitions: dict[str, str]) -> str:
+    """Turn bold glossary terms inside the Concepts section into popup buttons.
+
+    Clicking one shows its definition in place (site/assets/course.js), so the
+    reader does not leave the lesson. The popup links on to the full glossary.
+    """
     m = re.search(r"^## Concepts\s*$(.*?)(?=^## )", body, re.S | re.M)
     if not m:
         return body
@@ -77,7 +81,14 @@ def link_terms(body: str, glossary: dict[str, str]) -> str:
         term = glossary.get(b.group(1).lower())
         if not term:
             return b.group(0)
-        return f"[**{b.group(1)}**](../../glossary.md#{slug(term)})"
+        attrs = {
+            "data-term": term,
+            "data-def": definitions[term],
+            "data-href": f"../../glossary/#{slug(term)}",
+        }
+        attr_text = " ".join(f'{k}="{html.escape(v, quote=True)}"' for k, v in attrs.items())
+        return (f'<button type="button" class="term" aria-expanded="false" {attr_text}>'
+                f"<strong>{html.escape(b.group(1))}</strong></button>")
 
     concepts = BOLD.sub(repl, m.group(1))
     return body[: m.start(1)] + concepts + body[m.end(1):]
@@ -96,11 +107,12 @@ def placeholder_images(body: str, mdir: Path) -> str:
     return IMAGE_LINE.sub(repl, body)
 
 
-def build_lesson(mod: dict, course_ids: dict[str, str], glossary: dict[str, str], out: Path) -> None:
+def build_lesson(mod: dict, course_ids: dict[str, str], glossary: dict[str, str],
+                 definitions: dict[str, str], out: Path) -> None:
     mdir = ROOT / "modules" / mod["id"]
     front, body = split(mdir / "lesson.md")
     verify_count = len(VERIFY.findall(body))
-    body = placeholder_images(link_terms(body, glossary), mdir)
+    body = placeholder_images(link_terms(body, glossary, definitions), mdir)
 
     head = [f"# {front['title']}", ""]
     meta = [f"About {front['duration_minutes']} minutes", f"Bitwig Studio {front['bitwig_version']} ({front['edition']})"]
@@ -229,7 +241,8 @@ def build_index(course: dict, active: list[dict]) -> None:
         f"Everything here works in **Bitwig Studio {course['bitwig_version']}, {course['edition']} edition**.",
         "",
         "Each module has a lesson, hands-on exercises in Bitwig and a quiz.",
-        "New words are linked to the [glossary](glossary.md), and you can drill everything with",
+        "Click a new word in a lesson to see what it means. Every term is in the",
+        "[glossary](glossary.md), and you can drill everything with",
         "[flashcards](flashcards.md).",
         "",
         "## Modules",
@@ -269,6 +282,7 @@ def main() -> None:
     for t in glossary_terms:
         for name in [t["term"], *t.get("aliases", [])]:
             lookup[name.lower()] = t["term"]
+    definitions = {t["term"]: " ".join(t["definition"].split()) for t in glossary_terms}
     titles = {m["id"]: m["title"] for m in course["modules"]}
     active = [m for m in course["modules"] if m["status"] != "planned"]
 
@@ -279,7 +293,7 @@ def main() -> None:
     quizzes: dict[str, list[dict]] = {}
     for mod in active:
         out = DOCS / "modules" / mod["id"]
-        build_lesson(mod, titles, lookup, out)
+        build_lesson(mod, titles, lookup, definitions, out)
         build_exercises(mod, out)
         quizzes[mod["id"]] = build_quiz(mod, out)
         images = ROOT / "modules" / mod["id"] / "images"
