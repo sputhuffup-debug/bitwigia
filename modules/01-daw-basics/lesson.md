@@ -1,0 +1,230 @@
+---
+id: 01-daw-basics
+title: Finding Your Way Around Bitwig
+duration_minutes: 40
+prerequisites: []
+objectives:
+  - Name the main areas of the Bitwig window
+  - Create, name and delete a track
+  - Play back and stop a project using the transport
+  - Save a project and open it again
+bitwig_version: "5.2.7"
+edition: 8-Track
+---
+
+<!-- Facts checked against the Bitwig Studio 5.2 User Guide (July 2024): Dashboard 0.2,
+     window anatomy ch. 2, tracks ch. 3, Arranger playback 5.5, projects ch. 14. -->
+
+## Why this matters
+
+Every song you make in this course starts in the same window. If you know where things
+live, you can spend your energy on music instead of hunting for buttons. This lesson is a
+guided tour. You will not make music yet, but by the end you will move around Bitwig with
+confidence.
+
+## Concepts
+
+### What a DAW is
+
+A **DAW** (digital audio workstation) is a program for recording, writing, editing and
+mixing music on a computer. Bitwig Studio is a DAW.
+
+Think of a DAW as a recording studio inside your computer. It holds the instruments, the
+recorder and the mixing desk in one place.
+
+### Projects
+
+A **project** is one piece of work in Bitwig, usually one song. Bitwig saves it as a file
+ending in `.bwproject`, inside a folder of its own. Anything the project creates later,
+such as recordings, goes into that folder too.
+
+### Tracks
+
+A **track** is a lane that holds one part of your song, such as the drums or the bass.
+Tracks are stacked on top of each other, so all the parts can play at the same time.
+
+There are two kinds of track you will use most:
+
+- An **instrument track** plays notes through a virtual instrument. A note here is an
+  instruction such as "play this pitch, now, for this long". The track turns it into sound.
+  Its icon is a set of piano keys.
+- An **audio track** plays recorded sound, such as a vocal or a drum loop. Its icon is a
+  wave shape.
+
+Every project also has one **master track**. All the other tracks flow into it, and it is
+what you finally hear. Its icon is a crown. A new project also includes an FX track (a
+downward arrow icon). You will meet FX tracks in module 08.
+
+Your edition, Bitwig Studio **8-Track**, allows up to 8 tracks in a project. Only
+instrument and audio tracks count toward the 8. FX tracks, group tracks and the master
+track do not. If you try to add a ninth, Bitwig shows a "License Required" message. Eight is
+still plenty for a full song if you plan a little.
+
+### Clips
+
+A **clip** is a block of music that sits on a track. It holds either notes (on an instrument
+track) or recorded sound (on an audio track). Songs are built by placing clips one after
+another.
+
+### The main areas of the window
+
+The Bitwig window is split into areas called panels. Each one has a single job.
+
+- The **Arranger** fills the middle of the window. Time runs from left to right, and each
+  track is a row. This is where you lay out a finished song.
+- The **Clip Launcher** is a grid of slots where you can start clips in any order. It is
+  useful for trying out ideas. You can show it next to the Arranger. You will use it
+  properly in module 06.
+- The **Inspector** is the panel on the left. It shows details and settings for whatever
+  you have selected.
+- The **Browser** is a panel on the right. It is where you find instruments, effects and
+  sounds to add to a track.
+- The **Device panel** opens along the bottom of the window. It shows the instruments and
+  effects loaded on the selected track. Other panels, such as the Mixer, can take its place
+  there.
+- The **transport** is the row of controls near the top of the window, just under the
+  project tabs. It holds play, stop and record, plus the tempo and the metronome button.
+
+The **footer** is the thin strip along the very bottom of the window. Its small icons show
+and hide the panels.
+
+### Time: tempo, bars and beats
+
+The **tempo** is the speed of the music. It is measured in **BPM** (beats per minute). A
+higher number is faster.
+
+A **beat** is one steady pulse, the thing you tap your foot to. A **bar** (also called a
+measure) is a small group of beats, usually four. Bitwig numbers the bars along the top of
+the Arranger, in a strip called the Beat Ruler. "Bar 9" is a position in the song.
+
+The **playhead** is the vertical line that shows where you are in the song. It moves to the
+right during playback. Bitwig calls it the Global Playhead.
+
+The **metronome** is a click that sounds on every beat. It helps you hear the tempo.
+
+## Walkthrough
+
+### 1. Open a new project
+
+1. Start Bitwig Studio. The **Dashboard** opens. It is Bitwig's start screen.
+2. Click **New Project**.
+3. An empty project opens. It already has a few tracks: an instrument track, an audio
+   track, an FX track and the master track.
+
+You can return to the Dashboard at any time by clicking the Bitwig logo in the middle of the
+very top of the window.
+
+![The Bitwig window with the main areas labelled](images/01-window-overview.png)
+
+### 2. Find each area of the window
+
+1. Find the **Arranger** in the middle. Look for the bar numbers along its top edge.
+2. Find the **transport** near the top: the play, stop and record buttons. To their right
+   are the tempo and the metronome button.
+3. Find the **footer** at the very bottom. Hover over each small icon. The footer tells you
+   what it is.
+4. Click the **i** icon in the footer to show or hide the **Inspector**. You can also press
+   **I**.
+5. Click the magnifying glass icon at the right end of the footer to show or hide the
+   **Browser**.
+6. Click the Device panel icon (a rounded box) to show the **Device panel**. You can also
+   press **D**.
+
+![The transport controls near the top of the window](images/02-transport.png)
+
+Lost? Hover the mouse over anything. The footer describes it and lists what you can do with
+it.
+
+### 3. Create a track
+
+1. Click the **Add** button in the transport row, just left of the **Edit** button.
+2. Choose **Add Instrument Track**.
+3. A new track appears. Its name is shown at the left end of its row, in the
+   **track header**.
+
+You can also right-click the empty space below the track headers and choose
+**Add Instrument Track** from the menu that appears.
+
+![The menu for adding a track](images/03-add-track-menu.png)
+
+### 4. Name the track
+
+1. Right-click the new track's header.
+2. Choose **Rename**.
+3. Type `Drums` and press **Enter**.
+4. Click the track header once to select it. A selected header turns light silver. The
+   Inspector now shows the track's settings, with its name at the top.
+
+![A track named Drums, selected, with the Inspector open](images/04-named-track.png)
+
+### 5. Delete a track
+
+1. Add a second instrument track, as in step 3.
+2. Click its header to select it.
+3. Press **Delete** or **Backspace**. You can also right-click the header and choose delete
+   from the menu.
+4. Made a mistake? Click the **Undo** button, the curved arrow just right of the **Edit**
+   button at the top of the window. Or press **Ctrl+Z**. To redo, press **Ctrl+Shift+Z**.
+   <!-- VERIFY: macOS equivalents of Ctrl+Z / Ctrl+Shift+Z (only checked on Windows) -->
+
+### 6. Play and stop
+
+1. Turn on the metronome with its button in the transport: the small metronome icon to the
+   right of the time display. When it is on, the icon lights up blue.
+2. Press the **Space bar**. Playback starts, the playhead moves right and you hear the click.
+3. Press the **Space bar** again to stop.
+4. Click the play button and then the stop button in the transport. They do the same thing
+   as the Space bar.
+5. Click the stop button a second time while stopped. Bitwig jumps back to the start of the
+   song.
+6. Single-click in the top half of the Beat Ruler, above bar 5. A small blue triangle, the
+   **Play Start Marker**, moves there. Press play. Playback starts from that point.
+
+Careful: click and *drag* in the Beat Ruler zooms in and out instead. If that happens, it is
+harmless. Let go and try a single click.
+
+### 7. Change the tempo
+
+1. Find the tempo value in the transport.
+2. Click it and drag up or down. Or double-click it, type a new number such as `90` and
+   press Enter.
+3. Play again. The metronome clicks more slowly.
+
+### 8. Save and reopen
+
+1. Open the **File** menu at the top left and choose **Save**. The shortcut is **Ctrl+S**.
+   <!-- VERIFY: macOS equivalent of Ctrl+S (only checked on Windows) -->
+2. The first time you save, Bitwig asks for a name and a place. Name it `Module 01 Tour`.
+3. Look at the project's tab at the top left of the window. An asterisk (`*`) after the name
+   means there are unsaved changes. After saving, it disappears.
+4. Close the project: open the **File** menu and choose **Close** (**Ctrl+W**). The
+   Dashboard opens.
+5. In the Dashboard, open **Recent Projects** and double-click `Module 01 Tour`.
+
+![The project saved and reopened](images/05-saved-project.png)
+
+## Common mistakes
+
+- **Looking for menus in the wrong place.** Many actions live in right-click menus. If you
+  cannot find something, right-click the thing you want to change.
+- **Forgetting which track is selected.** The Inspector and Device panel follow the selected
+  track. Click a track header before changing settings.
+- **Zooming by accident.** Dragging in the bar numbers zooms. Single-click to move the Play
+  Start Marker.
+- **Running out of tracks.** The 8-Track edition caps the track count. Delete tracks you are
+  not using instead of leaving empty ones around.
+- **Not saving.** Watch for the `*` on the project tab. If you see it, save.
+- **No sound from the metronome.** Check that the metronome icon is lit blue. Then open the
+  Dashboard, go to the **Settings** tab and the **Audio** page, and make sure a
+  **Device** is selected. Bitwig makes no sound without one.
+
+## Recap
+
+- The Bitwig window has the Arranger in the middle, the Inspector on the left, the Browser on
+  the right, the Device panel at the bottom and the transport near the top. Footer icons
+  show and hide panels.
+- You add a track from the Add menu, rename it with right-click and Rename, and delete it
+  with Delete or Backspace.
+- The Space bar, or the transport's play and stop buttons, start and stop playback.
+  Stopping twice returns to the start.
+- You save from the File menu and reopen work from the Dashboard's Recent Projects page.

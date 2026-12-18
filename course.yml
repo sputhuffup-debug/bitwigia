@@ -1,0 +1,56 @@
+# Master outline. Order here is the order on the site.
+# status: planned | draft | review | done
+#   planned = no files yet (skipped by the validator and the site)
+#   draft   = written, facts still marked VERIFY or shots still todo
+#   review  = complete, waiting for a read-through in Bitwig
+#   done    = checked in Bitwig 5.2.7 8-Track, shots approved
+title: Music Production with Bitwig Studio
+bitwig_version: "5.2.7"
+edition: 8-Track
+capstone: >
+  Write and export one complete 2 to 3 minute track using only skills
+  from modules 01 to 09.
+modules:
+  - id: 01-daw-basics
+    title: Finding Your Way Around Bitwig
+    outcome: Navigate Bitwig, create tracks, use the transport
+    status: draft
+  - id: 02-sound-fundamentals
+    title: Sound and Audio Fundamentals
+    outcome: Understand volume, frequency, stereo and sample rate in plain terms
+    status: draft
+  - id: 03-rhythm-and-drums
+    title: Rhythm and Drums
+    outcome: Program a drum pattern with the Drum Machine and piano roll
+    status: draft
+  - id: 04-notes-scales-chords
+    title: Notes, Scales and Chords
+    outcome: Enough theory to write a bassline and chord progression
+    status: planned
+  - id: 05-synthesis-basics
+    title: Synthesis Basics
+    outcome: Shape a sound with oscillator, filter and envelope
+    status: planned
+  - id: 06-clips-and-arranging
+    title: Clip Launcher and Arranging
+    outcome: Sketch in clips, then arrange into a full song structure
+    status: planned
+  - id: 07-audio-and-sampling
+    title: Audio and Sampling
+    outcome: Record or import audio, edit it, and use Sampler
+    status: planned
+  - id: 08-effects-and-modulation
+    title: Effects and Modulation
+    outcome: Use EQ, compression, reverb, delay and Bitwig modulators
+    status: planned
+  - id: 09-mixing-and-export
+    title: Mixing and Export
+    outcome: Balance a mix within 8 tracks and export a finished track
+    status: planned
+  - id: 10-moving-to-bitwig-6
+    title: (Optional) Moving to Bitwig 6
+    outcome: Automation Mode, automation clips, Clip Aliases, key signature
+    status: planned
+    optional: true
+    bitwig_version: "6"
+    edition: any

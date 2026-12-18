@@ -1,0 +1,117 @@
+module: 02-sound-fundamentals
+questions:
+  - id: q1
+    type: multiple_choice
+    objective: 1
+    question: You turn a track's fader down by 1 dB. What will most listeners notice?
+    options:
+      - A small change that is hard to hear
+      - The track sounds half as loud
+      - The track goes silent
+      - The track's pitch drops slightly
+    answer: 0
+    explanation: >
+      Around 1 dB is close to the smallest change most people can notice. It takes
+      roughly 6 dB for a clear change and about 10 dB to sound half or twice as loud.
+      Volume changes never alter pitch.
+    difficulty: easy
+  - id: q2
+    type: true_false
+    objective: 1
+    question: On a track's volume fader, 0 dB means the track is silent.
+    answer: false
+    explanation: >
+      Decibels describe a change, so 0 dB on a fader means "no change": the track plays
+      at its original level. Negative values turn it down, positive values turn it up.
+      To silence a track, pull the fader all the way down or use Mute.
+    difficulty: easy
+  - id: q3
+    type: multiple_choice
+    objective: 2
+    question: Which frequency will sound the deepest?
+    options:
+      - 60 Hz
+      - 440 Hz
+      - 2 kHz
+      - 8 kHz
+    answer: 0
+    explanation: >
+      Fewer vibrations per second means a lower pitch, so 60 Hz is the deepest of these,
+      in bass drum territory. 2 kHz is 2,000 Hz and 8 kHz is 8,000 Hz, which sound bright
+      and thin.
+    difficulty: easy
+  - id: q4
+    type: multiple_choice
+    objective: 2
+    question: A tone plays at 220 Hz. What frequency is one octave higher?
+    options:
+      - 440 Hz
+      - 230 Hz
+      - 330 Hz
+      - 2,200 Hz
+    answer: 0
+    explanation: >
+      Going up one octave doubles the frequency, so 220 Hz becomes 440 Hz. It sounds like
+      the same note, only higher. Adding a fixed number of hertz, or multiplying by ten,
+      does not give an octave.
+    difficulty: medium
+  - id: q5
+    type: multiple_choice
+    objective: 3
+    question: You want the guitar to sound as if it comes from the left speaker. Which control do you use?
+    options:
+      - The track's pan slider
+      - The track's volume fader
+      - The Test Tone's frequency
+      - The project sample rate
+    answer: 0
+    explanation: >
+      The pan slider places a track between the left and right speakers. The fader changes
+      how loud the track is but not where it sits. Frequency changes pitch, and sample
+      rate is a quality setting for the whole project.
+    difficulty: easy
+  - id: q6
+    type: multiple_choice
+    objective: 4
+    question: What does a sample rate of 48 kHz mean?
+    options:
+      - The wave's height is measured 48,000 times every second
+      - The loudest frequency in the project is 48 kHz
+      - Each sample is stored with 48 bits of precision
+      - The project plays 48 beats per minute
+    answer: 0
+    explanation: >
+      Sample rate is how many measurements (samples) of the wave are taken each second.
+      Bit depth, not sample rate, is the precision of each measurement. Tempo in BPM is
+      a musical setting and is unrelated to sample rate.
+    difficulty: medium
+  - id: q7
+    type: ordering
+    objective: 4
+    question: Put these steps in order to check Bitwig's sample rate.
+    options:
+      - Open the Audio page
+      - Click the Bitwig logo to open the Dashboard
+      - Read the Sample rate setting
+      - Go to the Settings tab
+    answer: [1, 3, 0, 2]
+    explanation: >
+      Audio hardware settings live in the Dashboard rather than in the project. Open the
+      Dashboard from the logo in the window header, choose the Settings tab, then the
+      Audio page, where the sample rate is shown with your audio device.
+    difficulty: easy
+  - id: q8
+    type: multiple_choice
+    objective: 5
+    question: The master meter keeps hitting the top and the mix sounds crackly. What is happening, and what should you do?
+    options:
+      - The mix is clipping; turn the loudest tracks down to leave some headroom
+      - The sample rate is too low; change it to 96 kHz
+      - The pan sliders are too wide; set every track to the centre
+      - The meter is broken; ignore it and trust your ears
+    answer: 0
+    explanation: >
+      When the signal tries to exceed the digital ceiling, the tops of the waves are cut
+      flat. That is clipping, and it sounds harsh. Turning individual tracks down leaves
+      headroom between your loudest peaks and the ceiling.
+    difficulty: medium

@@ -1,0 +1,107 @@
+module: 01-daw-basics
+questions:
+  - id: q1
+    type: multiple_choice
+    objective: 1
+    question: Which area of the Bitwig window shows the settings for whatever you have selected?
+    options:
+      - The Browser
+      - The Inspector
+      - The Device panel
+      - The transport
+    answer: 1
+    explanation: >
+      The Inspector, on the left, always follows your selection. The Browser is for
+      finding new sounds and devices, and the Device panel shows the instruments and
+      effects already on the selected track.
+    difficulty: easy
+  - id: q2
+    type: multiple_choice
+    objective: 1
+    question: What does the Clip Launcher let you do?
+    options:
+      - Trigger clips in any order, independent of the timeline
+      - Export individual tracks as audio files
+      - Tune samples to the project key
+    answer: 0
+    explanation: >
+      The Clip Launcher plays clips non-linearly, which is useful for sketching
+      ideas and live performance. The Arranger is where clips are laid out in a
+      fixed order along the timeline.
+    difficulty: easy
+  - id: q3
+    type: true_false
+    objective: 1
+    question: In the Arranger, time runs from top to bottom and each track is a column.
+    answer: false
+    explanation: >
+      In the Arranger, time runs from left to right, with bar numbers along the top.
+      Each track is a horizontal row, so parts stacked above each other play together.
+    difficulty: easy
+  - id: q4
+    type: multiple_choice
+    objective: 2
+    question: You want a track that plays notes through a virtual instrument. Which kind do you add?
+    options:
+      - An audio track
+      - An instrument track
+      - A clip
+    answer: 1
+    explanation: >
+      An instrument track turns notes into sound using a virtual instrument. An audio
+      track plays sound that was already recorded. A clip is not a track at all: it is
+      a block of music that sits on a track.
+    difficulty: easy
+  - id: q5
+    type: ordering
+    objective: 2
+    question: Put these steps in order to add an instrument track called "Bass".
+    options:
+      - Type Bass and press Enter
+      - Open the Add menu
+      - Right-click the new track's header and choose Rename
+      - Choose Add Instrument Track
+    answer: [1, 3, 2, 0]
+    explanation: >
+      A track has to exist before you can rename it, so you add it first (Add menu,
+      then Add Instrument Track). Renaming lives in the track header's right-click
+      menu: choose Rename, type the new name, then press Enter to confirm.
+    difficulty: medium
+  - id: q6
+    type: multiple_choice
+    objective: 3
+    question: Playback is running. What happens when you press the Space bar?
+    options:
+      - Playback stops
+      - Recording starts
+      - The metronome turns off but playback continues
+      - The playhead jumps back to bar 1 and keeps playing
+    answer: 0
+    explanation: >
+      The Space bar toggles playback: press once to play, again to stop. Recording and
+      the metronome have their own buttons in the transport, so they are not affected.
+      To jump back to the start, click the stop button a second time while stopped.
+    difficulty: easy
+  - id: q7
+    type: multiple_choice
+    objective: 3
+    question: You change the tempo from 120 BPM to 60 BPM. What do you hear when you press play?
+    options:
+      - The metronome clicks half as often
+      - The metronome clicks twice as often
+      - The metronome clicks at a lower pitch, at the same speed
+    answer: 0
+    explanation: >
+      BPM means beats per minute. Halving it from 120 to 60 means half as many beats
+      each minute, so the clicks are twice as far apart. Tempo changes speed, not pitch.
+    difficulty: medium
+  - id: q8
+    type: true_false
+    objective: 4
+    question: An asterisk (*) after the project name on its tab means the project has unsaved changes.
+    answer: true
+    explanation: >
+      Bitwig adds an asterisk to a project's tab whenever there are changes you have
+      not saved yet. Saving from the File menu clears it. If you see the asterisk,
+      save before you close the project.
+    difficulty: easy

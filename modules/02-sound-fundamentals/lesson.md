@@ -1,0 +1,217 @@
+---
+id: 02-sound-fundamentals
+title: Sound and Audio Fundamentals
+duration_minutes: 45
+prerequisites: [01-daw-basics]
+objectives:
+  - Explain what sound is and how loudness is measured in decibels
+  - Explain frequency and pitch, and how they relate to low and high sounds
+  - Place a sound in the stereo field with the pan slider
+  - Explain sample rate and bit depth, and find Bitwig's sample rate setting
+  - Read a level meter and avoid clipping
+bitwig_version: "5.2.7"
+edition: 8-Track
+---
+
+<!-- Facts checked against the Bitwig Studio 5.2 User Guide (July 2024): Audio Settings 0.2.2.2,
+     Mixer Panel 7.1, Device Panel 8, Test Tone 19.26.3, Tool 19.26.5, Spectrum 19.1.2,
+     Export 14. Physics/audio facts are general knowledge, not Bitwig-specific. -->
+
+## Why this matters
+
+Every choice you make in a mix is about volume, pitch or position. If you know what those
+words mean, the controls in Bitwig stop being mysterious. This module gives you the plain
+facts, then lets you hear each one with a test tone.
+
+## Concepts
+
+### What sound is
+
+**Sound** is a vibration that travels through the air. A speaker cone pushes the air back
+and forth, and your ear picks up those tiny pressure changes.
+
+When we draw sound, we draw a **waveform**: a line that goes up and down over time. Up is
+"air pushed", down is "air pulled". The rest of this lesson is about what the shape of that
+line tells you.
+
+### Loudness and decibels
+
+The **amplitude** of a wave is how far it swings up and down. A bigger swing sounds louder.
+
+Loudness is measured in **decibels**, written **dB**. Two things to know:
+
+- dB measures a *change* or a *comparison*, not an amount like kilograms. "+3 dB" means
+  "a bit louder than before".
+- A change of about 1 dB is hard to notice. A change of 6 dB is clear. A change of 10 dB
+  sounds roughly twice as loud.
+
+On a track's volume fader, 0 dB means "leave the volume as it is". Negative numbers turn
+the track down. Positive numbers turn it up.
+
+### Meters, clipping and headroom
+
+A **level meter** is the moving bar next to each track. It shows how loud the signal is right
+now. Taller means louder.
+
+Digital audio has a hard ceiling. At the top of the master track's meter is the loudest level
+the computer can represent. If a signal tries to go above it, the tops of the waves are cut
+off flat. This is called **clipping**, and it sounds harsh and crackly.
+
+**Headroom** is the space you leave between your loudest moments and that ceiling. Leaving a
+few dB of headroom keeps your music clean.
+
+### Frequency and pitch
+
+The **frequency** of a wave is how many times it vibrates each second. It is measured in
+**hertz** (**Hz**). 1,000 Hz is written 1 kHz (kilohertz).
+
+You hear frequency as **pitch**:
+
+- A low frequency, such as 60 Hz, sounds deep, like a bass drum.
+- A high frequency, such as 8 kHz, sounds bright and thin, like a cymbal.
+
+Healthy young ears hear from about 20 Hz to about 20 kHz. The top end drops with age, so
+do not worry if you cannot hear the highest tones.
+
+Producers often split this range into three rough bands: lows (bass), mids and highs
+(treble). You will use these words all the time when mixing.
+
+### Octaves
+
+When you double a frequency, the pitch goes up one **octave**. It sounds like "the same
+note, higher". For example, 220 Hz, 440 Hz and 880 Hz are all the note A, one octave apart.
+You will meet note names properly in module 04.
+
+### Pure and rich tones
+
+A **sine wave** is the simplest sound there is: one frequency and nothing else. It sounds
+smooth and plain, like a tuning fork.
+
+Real instruments are richer. Along with the main frequency they contain quieter, higher
+frequencies called **harmonics**. The mix of harmonics is what makes a piano sound different
+from a violin playing the same note.
+
+### Stereo and panning
+
+**Mono** sound comes through a single channel. **Stereo** sound uses two channels, left and
+right, so sounds can appear to come from different places between your speakers.
+
+**Panning** means moving a sound to the left or right. Each track in Bitwig has a **pan**
+knob for this. In the middle, the sound comes equally from both sides.
+
+### Digital audio: samples, sample rate and bit depth
+
+A computer cannot store a smooth wave directly. Instead, it measures the wave's height many
+times each second. Each measurement is a **sample**.
+
+The **sample rate** is how many samples are taken each second. Common rates are 44,100 per
+second (44.1 kHz, used for CDs) and 48,000 per second (48 kHz, used for video). To capture a
+frequency, you need more than two samples per vibration, so 44.1 kHz can capture everything
+up to about 22 kHz. That covers all of human hearing.
+
+The **bit depth** is how precisely each sample's height is stored. More bits means finer
+steps and a lower hiss level. 16-bit is CD quality. 24-bit is the usual choice for
+recording.
+
+For this course, 44.1 kHz or 48 kHz is fine. What matters most is picking one and sticking
+with it. You will choose a sample rate and bit depth again when you export in module 09.
+
+## Walkthrough
+
+!!! warning "Protect your ears"
+    Test tones can be loud and tiring. Turn your speakers or headphones down before you
+    start, then raise them slowly. If a tone hurts, stop.
+
+### 1. Check your audio settings
+
+1. Open the Dashboard (click the Bitwig logo at the top centre of the window).
+2. Go to the **Settings** tab, then the **Audio** page.
+3. At the top, under **Audio System**, check that a **Device** is selected. Bitwig makes no
+   sound without one.
+4. Just below, find the **Sample rate** setting, above **Block size**, and note its value.
+   If it says **Automatic**, Bitwig uses whatever rate your audio device is set to.
+5. Leave the Dashboard and go back to your project.
+
+![The Audio page of the Dashboard settings](images/01-audio-settings.png)
+
+### 2. Add a Test Tone
+
+1. Create a new project. Select the audio track that comes with it by clicking its header.
+2. Show the Device panel (press **D**, or click its footer icon).
+3. Click the **+** (Add Device) button in the Device panel. The Pop-up Browser opens.
+   Usually you can just start typing to search.
+4. Type `Test Tone`. Click the **Test Tone** result, then press **Enter** (or click **OK**)
+   to add it to the track.
+5. The tone starts as soon as the device is added, even when playback is stopped. Its
+   **Gain** knob starts low, at about -30 dB. Keep it there for now.
+6. Look at the device. At the top is the **Waveform** selector (it starts on **Sine**).
+   Below it are three knobs: the frequency (it starts at **1000 Hz**), **Gain** and **Mix**.
+
+![A Test Tone device on an audio track](images/02-test-tone.png)
+
+### 3. Hear volume
+
+1. Listen. You should hear a steady tone and see the track's meter move. You do not need to
+   press play: Test Tone sounds all the time while it is switched on.
+2. Slowly raise the track's volume fader. The tone gets louder and the meter climbs.
+3. Double-click the fader to reset it to its default.
+4. Move the fader down by about 6 dB, then by about 1 dB. Notice which change you can hear.
+
+### 4. Hear frequency
+
+1. Set the Test Tone's shape to **Sine**.
+2. Set its frequency to about 110 Hz. It sounds low.
+3. Slowly raise the frequency through 440 Hz, 2 kHz and 8 kHz. Listen to the pitch rise.
+4. Go back to 220 Hz, then to 440 Hz. That jump is one octave.
+5. To type an exact value such as `440`, Ctrl-click the control (Cmd-click on macOS). If the
+   control shows a number instead of a knob, double-click it instead.
+
+### 5. Hear harmonics
+
+1. Keep the frequency at 220 Hz.
+2. Switch the shape from **Sine** to **Saw Up**. Same pitch, but a buzzier, brighter sound.
+   That extra brightness is the harmonics.
+3. Try **Square** and **Tri** (triangle), then **White Noise**, which has no single pitch at all.
+
+### 6. Hear stereo
+
+1. Switch to the Mix view: click **MIX** at the left of the footer.
+2. Find the audio track's **pan** slider in its channel strip.
+3. Drag it fully left, then fully right. The tone moves between your speakers.
+4. Double-click the slider to return it to the centre.
+
+![The Mixer panel with the pan slider highlighted](images/03-mixer-pan.png)
+
+### 7. Watch the meters and avoid clipping
+
+1. Stay in the Mix view. Look at the master track's meter.
+2. Raise the audio track's fader until the master meter nears the top. Listen for harshness.
+3. Each channel shows a **peak hold** readout: the loudest level since playback started.
+   Click it to reset it.
+4. Pull the fader down until the master peak stays a few dB below 0. That gap is your headroom.
+5. Stop playback.
+
+![Master meter close to clipping, with the peak hold readout](images/04-master-meter.png)
+
+## Common mistakes
+
+- **Listening too loud.** Loud sound tires your ears quickly and makes everything seem
+  better than it is. Work at a moderate level.
+- **Fixing quiet sounds with the master fader.** Turn individual tracks down when the master
+  meter gets too high, rather than pushing everything up.
+- **Ignoring the meters.** If the master meter hits the top, you are clipping, even if it
+  sounds fine on laptop speakers.
+- **Mixing up frequency and volume.** A high note is not a loud note. Frequency is pitch;
+  amplitude is loudness.
+- **Changing the sample rate mid-project.** Pick 44.1 kHz or 48 kHz at the start and leave
+  it.
+
+## Recap
+
+- Sound is vibration. Bigger waves are louder, and loudness changes are measured in decibels.
+- Frequency is vibrations per second (Hz). Low frequencies sound deep, high ones bright, and
+  doubling a frequency raises it one octave.
+- The pan slider moves a track between the left and right speakers.
+- Sample rate is samples per second (44.1 or 48 kHz is fine). Bit depth is the precision of
+  each sample. You find the sample rate in Dashboard > Settings > Audio.
+- Keep the master meter below the top to avoid clipping, and leave some headroom.

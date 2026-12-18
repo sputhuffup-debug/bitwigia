@@ -1,0 +1,41 @@
+module: 01-daw-basics
+shots:
+  - file: 01-window-overview.png
+    status: captured
+    setup: >
+      New Project from the Dashboard. Arrange view, Single Display (Large) profile.
+      Clip Launcher shown beside the Arranger, Inspector open, Browser open, Device
+      panel open at the bottom.
+    frame: Full Bitwig window
+    annotate: >
+      Label seven areas: Arranger, Clip Launcher, Inspector, Browser, Device panel,
+      transport, footer.
+  - file: 02-transport.png
+    status: captured
+    setup: >
+      Same project as 01. Playback stopped, metronome on (icon lit blue), tempo left at its
+      default.
+    frame: Crop to the transport row under the project tabs, from the File menu to the metronome button
+    annotate: Highlight the play, stop and record buttons, the tempo value and the metronome button
+  - file: 03-add-track-menu.png
+    status: captured
+    setup: >
+      Same project. Click the Add menu (top right of the window, in the transport row)
+      so it is open.
+    frame: Top right of the window with the open Add menu
+    annotate: Highlight the Add Instrument Track menu item
+  - file: 04-named-track.png
+    status: captured
+    setup: >
+      One instrument track renamed "Drums" and selected (click its header). Inspector open
+      showing the track's settings. Browser closed.
+    frame: Full Bitwig window
+    annotate: Highlight the track header and the track name field in the Inspector
+  - file: 05-saved-project.png
+    status: captured
+    setup: >
+      Project saved as "Module 01 Tour" with four instrument tracks named Drums, Bass,
+      Chords, Melody, then closed (File > Close) and reopened from Dashboard > Recent Projects. No
+      asterisk on the project tab.
+    frame: Full Bitwig window
+    annotate: Highlight the project tab (name with no asterisk)

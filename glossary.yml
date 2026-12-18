@@ -1,0 +1,320 @@
+# Every term defined in the course. Lessons write new terms in **bold** inside
+# their "Concepts" section; scripts/validate.py checks each one appears here
+# (as a term or an alias), and the site links it to the glossary page.
+#
+# Fields: term, definition, module (where it is first defined), aliases (optional)
+terms:
+  - term: DAW
+    aliases: [digital audio workstation]
+    definition: >
+      Digital audio workstation. A program for recording, writing, editing and
+      mixing music on a computer. Bitwig Studio is a DAW.
+    module: 01-daw-basics
+  - term: Project
+    definition: >
+      One piece of work in Bitwig, usually one song, saved as a single file.
+    module: 01-daw-basics
+  - term: Track
+    definition: >
+      A lane that holds one part of a song, such as drums or bass. Tracks are
+      stacked so all parts can play at the same time.
+    module: 01-daw-basics
+  - term: Instrument track
+    definition: >
+      A track that plays notes through a virtual instrument and turns them into sound.
+    module: 01-daw-basics
+  - term: Audio track
+    definition: >
+      A track that plays recorded sound, such as a vocal or a drum loop.
+    module: 01-daw-basics
+  - term: 8-Track
+    aliases: [Bitwig Studio 8-Track]
+    definition: >
+      The entry edition of Bitwig Studio. It limits a project to a small number of
+      tracks and includes a smaller set of devices than the paid editions.
+    module: 01-daw-basics
+  - term: Clip
+    definition: >
+      A block of music on a track. It holds notes (on an instrument track) or
+      recorded sound (on an audio track).
+    module: 01-daw-basics
+  - term: Arranger
+    aliases: [Arranger Timeline, Arranger Timeline Panel]
+    definition: >
+      The main area of the Bitwig window (in full, the Arranger Timeline Panel),
+      where time runs left to right and each track is a row. Used to lay out a
+      finished song.
+    module: 01-daw-basics
+  - term: Clip Launcher
+    definition: >
+      A grid of clip slots where clips can be started in any order, independent of
+      the timeline. Useful for sketching ideas and live performance.
+    module: 01-daw-basics
+  - term: Inspector
+    definition: >
+      The panel on the left of the Bitwig window. It shows details and settings for
+      whatever is selected.
+    module: 01-daw-basics
+  - term: Browser
+    definition: >
+      A panel on the right of the Bitwig window, used to find instruments,
+      effects and sounds.
+    module: 01-daw-basics
+  - term: Device panel
+    definition: >
+      A panel along the bottom of the Bitwig window that shows the instruments
+      and effects on the selected track.
+    module: 01-daw-basics
+  - term: Transport
+    definition: >
+      The row of controls near the top of the Bitwig window, under the project
+      tabs: play, stop, record, tempo, metronome and related settings.
+    module: 01-daw-basics
+  - term: Tempo
+    definition: >
+      The speed of the music, measured in beats per minute (BPM).
+    module: 01-daw-basics
+  - term: BPM
+    aliases: [beats per minute]
+    definition: >
+      Beats per minute. The unit for tempo. A higher number is faster.
+    module: 01-daw-basics
+  - term: Beat
+    definition: >
+      One steady pulse in music, the thing you tap your foot to.
+    module: 01-daw-basics
+  - term: Bar
+    aliases: [measure]
+    definition: >
+      A small group of beats, usually four. Bars are numbered along the top of the
+      Arranger and used to describe positions in a song.
+    module: 01-daw-basics
+  - term: Playhead
+    aliases: [Global Playhead]
+    definition: >
+      The vertical line that shows the current position in the song. It moves
+      right during playback.
+    module: 01-daw-basics
+  - term: Metronome
+    definition: >
+      A click that sounds on every beat to help you hear the tempo.
+    module: 01-daw-basics
+  - term: Track header
+    definition: >
+      The left end of a track's row, showing its name and basic controls. Click it
+      to select the track.
+    module: 01-daw-basics
+  - term: Dashboard
+    definition: >
+      Bitwig's start window, used to create, open and find recent projects.
+    module: 01-daw-basics
+  - term: Master track
+    definition: >
+      The one track in every project that all other tracks flow into. It is what
+      you finally hear. Its icon is a crown.
+    module: 01-daw-basics
+  - term: Footer
+    aliases: [window footer]
+    definition: >
+      The thin strip along the bottom of the Bitwig window. Its icons show and hide
+      panels, and it describes whatever the mouse is hovering over.
+    module: 01-daw-basics
+  - term: Play Start Marker
+    definition: >
+      The small blue triangle in the Beat Ruler that marks where playback will
+      start the next time you press play.
+    module: 01-daw-basics
+  - term: Beat Ruler
+    definition: >
+      The strip along the top of the Arranger that shows bar numbers. Single-click
+      it to move the Play Start Marker; click and drag it to zoom.
+    module: 01-daw-basics
+  - term: Sound
+    definition: >
+      A vibration that travels through the air and is picked up by your ears as tiny
+      pressure changes.
+    module: 02-sound-fundamentals
+  - term: Waveform
+    definition: >
+      A drawing of sound as a line moving up and down over time. Up is air pushed,
+      down is air pulled.
+    module: 02-sound-fundamentals
+  - term: Amplitude
+    definition: >
+      How far a wave swings up and down. A bigger amplitude sounds louder.
+    module: 02-sound-fundamentals
+  - term: Decibel
+    aliases: [decibels, dB]
+    definition: >
+      The unit used to compare loudness levels. About 1 dB is barely noticeable, 6 dB
+      is clear, and 10 dB sounds roughly twice as loud. On a fader, 0 dB means no change.
+    module: 02-sound-fundamentals
+  - term: Level meter
+    aliases: [meter]
+    definition: >
+      The moving bar beside a track that shows how loud its signal is right now.
+    module: 02-sound-fundamentals
+  - term: Clipping
+    definition: >
+      Distortion that happens when a digital signal tries to go above the loudest
+      level the computer can represent. The tops of the waves are cut flat, which
+      sounds harsh.
+    module: 02-sound-fundamentals
+  - term: Headroom
+    definition: >
+      The gap between the loudest moments of your audio and the digital ceiling. A few
+      dB of headroom keeps a mix clean.
+    module: 02-sound-fundamentals
+  - term: Frequency
+    definition: >
+      How many times a wave vibrates each second, measured in hertz (Hz). You hear it
+      as pitch.
+    module: 02-sound-fundamentals
+  - term: Hertz
+    aliases: [Hz, kHz, kilohertz]
+    definition: >
+      The unit of frequency: vibrations per second. 1 kHz (kilohertz) is 1,000 Hz.
+    module: 02-sound-fundamentals
+  - term: Pitch
+    definition: >
+      How high or low a sound seems. Higher frequency means higher pitch.
+    module: 02-sound-fundamentals
+  - term: Octave
+    definition: >
+      The distance between a frequency and double that frequency. It sounds like the
+      same note, higher or lower.
+    module: 02-sound-fundamentals
+  - term: Sine wave
+    aliases: [sine]
+    definition: >
+      The simplest sound: a single frequency with no harmonics. It sounds smooth and
+      plain.
+    module: 02-sound-fundamentals
+  - term: Harmonics
+    aliases: [harmonic]
+    definition: >
+      Quieter, higher frequencies that sound along with a note's main frequency. Their
+      mix gives each instrument its character.
+    module: 02-sound-fundamentals
+  - term: Mono
+    definition: >
+      Sound carried on a single channel.
+    module: 02-sound-fundamentals
+  - term: Stereo
+    definition: >
+      Sound carried on two channels, left and right, so sounds can appear to come from
+      different places between the speakers.
+    module: 02-sound-fundamentals
+  - term: Panning
+    aliases: [pan]
+    definition: >
+      Moving a sound to the left or right in the stereo field, using a track's pan slider.
+    module: 02-sound-fundamentals
+  - term: Sample
+    definition: >
+      One measurement of a sound wave's height, taken by the computer when it records
+      or plays digital audio. (Later in the course, "sample" also means a short
+      recording used as an instrument.)
+    module: 02-sound-fundamentals
+  - term: Sample rate
+    definition: >
+      How many samples are taken each second, such as 44.1 kHz or 48 kHz.
+    module: 02-sound-fundamentals
+  - term: Bit depth
+    definition: >
+      How precisely each sample's height is stored, such as 16-bit or 24-bit. More bits
+      means finer steps and less hiss.
+    module: 02-sound-fundamentals
+  - term: "Time signature"
+    definition: >
+      How many beats are in each bar, written like a fraction. 4/4 means four beats per bar.
+    module: 03-rhythm-and-drums
+  - term: "4/4"
+    aliases: ["four four"]
+    definition: >
+      The most common time signature: four beats per bar, counted 1, 2, 3, 4.
+    module: 03-rhythm-and-drums
+  - term: "Subdivisions"
+    aliases: ["subdivision"]
+    definition: >
+      Equal steps that a beat is split into, such as eighth notes (two per beat) or sixteenth notes (four per beat).
+    module: 03-rhythm-and-drums
+  - term: "Grid"
+    aliases: ["beat grid"]
+    definition: >
+      The evenly spaced lines in an editor that notes and clips snap to, such as a 1/16 grid with 16 steps per bar.
+    module: 03-rhythm-and-drums
+  - term: "Drum kit"
+    aliases: ["kit"]
+    definition: >
+      A set of drum sounds that each do a different job, such as kick, snare and hi-hat.
+    module: 03-rhythm-and-drums
+  - term: "Kick"
+    aliases: ["bass drum"]
+    definition: >
+      The low, thumping drum that drives a beat forward.
+    module: 03-rhythm-and-drums
+  - term: "Snare"
+    definition: >
+      The sharp, cracking drum that usually plays the backbeat on beats 2 and 4.
+    module: 03-rhythm-and-drums
+  - term: "Clap"
+    definition: >
+      A hand-clap sound, often used instead of or with a snare on the backbeat.
+    module: 03-rhythm-and-drums
+  - term: "Hi-hat"
+    definition: >
+      A pair of cymbals that make a short "tss". Usually plays steady eighth or sixteenth notes to keep time.
+    module: 03-rhythm-and-drums
+  - term: "Closed hi-hat"
+    definition: >
+      A hi-hat played with the cymbals pressed together: tight and short.
+    module: 03-rhythm-and-drums
+  - term: "Open hi-hat"
+    definition: >
+      A hi-hat played with the cymbals apart: it rings longer than a closed hi-hat.
+    module: 03-rhythm-and-drums
+  - term: "Toms"
+    aliases: ["tom"]
+    definition: >
+      Pitched drums used mainly for fills between sections.
+    module: 03-rhythm-and-drums
+  - term: "Cymbals"
+    aliases: ["cymbal"]
+    definition: >
+      Metal plates that ring out; used for accents and to mark big moments.
+    module: 03-rhythm-and-drums
+  - term: "Crash"
+    aliases: ["crash cymbal"]
+    definition: >
+      A loud cymbal hit that marks the start of a new section.
+    module: 03-rhythm-and-drums
+  - term: "Backbeat"
+    definition: >
+      A snare or clap on beats 2 and 4 of a 4/4 bar.
+    module: 03-rhythm-and-drums
+  - term: "Four on the floor"
+    definition: >
+      A kick drum on every beat of the bar: the classic dance music pattern.
+    module: 03-rhythm-and-drums
+  - term: "Note clip"
+    definition: >
+      A clip that holds notes rather than audio.
+    module: 03-rhythm-and-drums
+  - term: "Detail Editor"
+    aliases: ["piano roll"]
+    definition: >
+      Bitwig's editor for the contents of a clip. For note clips it works as a piano roll: time left to right, one row per note.
+    module: 03-rhythm-and-drums
+  - term: "Drum Machine"
+    definition: >
+      A Bitwig instrument that holds a whole drum kit on one track, with each drum sound in its own slot triggered by its own note.
+    module: 03-rhythm-and-drums
+  - term: "Drum chain"
+    definition: >
+      One slot in Drum Machine, holding one drum sound and responding to one note.
+    module: 03-rhythm-and-drums
+  - term: "Velocity"
+    definition: >
+      How hard a note is played, stored with every note. On drums, higher velocity usually means a louder hit.
+    module: 03-rhythm-and-drums

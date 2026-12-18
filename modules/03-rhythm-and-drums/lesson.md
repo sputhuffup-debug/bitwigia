@@ -1,0 +1,215 @@
+---
+id: 03-rhythm-and-drums
+title: Rhythm and Drums
+duration_minutes: 60
+prerequisites: [01-daw-basics, 02-sound-fundamentals]
+objectives:
+  - Explain beats, bars, time signatures and note subdivisions
+  - Name the main parts of a drum kit and the job each one usually does
+  - Load a drum kit with Drum Machine and create a note clip
+  - Program a drum pattern in the Detail Editor on a 1/16 grid
+  - Use velocity to make a pattern feel more human
+bitwig_version: "5.2.7"
+edition: 8-Track
+---
+
+<!-- Facts checked against the Bitwig Studio 5.2 User Guide (July 2024): Pointer/Pen tools 3.1.4,
+     beat grid 3.1.2, time signature 2.3.3, clip length and looping 5.1.3 / 5.1.8,
+     Detail Editor for notes 11.1, drawing notes 11.1.1.1, velocity 11.1.2.1,
+     Drum Machine 16.1.2.1 / 19.7.1, Groove 2.3.2. -->
+
+## Why this matters
+
+Drums are the heartbeat of most modern music. A simple, steady drum pattern makes even a
+rough idea feel like a song. In this module you will program your first beat, note by note,
+and learn the handful of words producers use to talk about rhythm.
+
+## Concepts
+
+### Beats, bars and time signatures
+
+You met beats and bars in module 01. A beat is one pulse. A bar is a group of beats.
+
+A **time signature** says how many beats are in each bar. It is written like a fraction.
+**4/4** means four beats per bar, and it is by far the most common in pop, rock, hip hop and
+dance music. You count it "1, 2, 3, 4, 1, 2, 3, 4". Bitwig shows the time signature in the
+transport, next to the tempo. Every new project starts in 4/4, and this course stays there.
+
+### Subdivisions
+
+Beats can be split into smaller, equal steps. These are called **subdivisions**. In 4/4:
+
+| Name | How many per bar | Counted |
+|------|------------------|---------|
+| Quarter notes | 4 | 1, 2, 3, 4 |
+| Eighth notes | 8 | 1 and 2 and 3 and 4 and |
+| Sixteenth notes | 16 | 1 e and a 2 e and a ... |
+
+Bitwig writes these as fractions of a bar: 1/4, 1/8 and 1/16. Most drum patterns are built on
+a **grid** of sixteenth notes: 16 equal steps per bar. Each step can hold a hit or stay empty.
+
+### The drum kit
+
+A **drum kit** is a set of drum sounds that each do a different job. You will meet these all
+the time:
+
+- The **kick** (bass drum) is the low thump. It drives the music forward.
+- The **snare** is the sharp crack. A **clap** often does the same job in electronic music.
+- The **hi-hat** is a short "tss". A **closed hi-hat** is tight and short; an **open hi-hat**
+  rings longer. Hi-hats usually keep time with steady eighths or sixteenths.
+- **Toms** are pitched drums used for fills. **Cymbals** such as a **crash** mark big
+  moments, like the start of a new section.
+
+### Two patterns to know
+
+The **backbeat** is a snare or clap on beats 2 and 4. It is the backbone of most popular
+music. Clap along to almost any pop song and you will clap on 2 and 4.
+
+**Four on the floor** is a kick on every beat: 1, 2, 3 and 4. It is the classic dance music
+beat.
+
+Put them together with eighth-note hi-hats and you already have a complete house beat.
+
+### Note clips and the Detail Editor
+
+A **note clip** is a clip that holds notes instead of audio. On a drum track, each note says
+"hit this drum, at this moment, this hard".
+
+You draw and edit notes in the **Detail Editor**, Bitwig's piano roll. Time runs left to
+right. Each row is a different note. With a drum kit loaded, each row is a different drum.
+
+### Drum Machine
+
+**Drum Machine** is a Bitwig instrument that holds a whole drum kit on one track. Each drum
+sound sits in its own slot, called a **drum chain**, and each chain responds to one note.
+For example, a kick might be triggered by the note C1 and a closed hi-hat by F#1.
+
+This is a big help in 8-Track: one track holds the entire kit, so you save tracks for other
+parts.
+
+### Velocity
+
+**Velocity** is how hard a note is played. It is stored for every note, from soft to full
+strength. On drums, a higher velocity usually means a louder, punchier hit.
+
+Real drummers never hit every note at exactly the same strength. Varying velocity, for
+example making off-beat hi-hats softer, makes a programmed beat feel more human.
+
+## Walkthrough
+
+### 1. Set up a drum track
+
+1. Create a new project. Click the header of the instrument track that comes with it.
+2. Rename it `Drums` (right-click the header, then **Rename**).
+3. Set the tempo to `120` BPM.
+
+### 2. Load a drum kit
+
+1. Show the Device panel (press **D**).
+2. Click the **+** (Add Device) button. The Pop-up Browser opens.
+3. Type `Drum Machine`. Click the **Drum Machine** device, then click **Show Presets for
+   Drum Machine** in the panel on the right of the browser. The list now shows only
+   ready-made drum kits for it.
+4. Click a kit, then press **Enter** (or click **OK**) to add it to the track.
+5. In the Drum Machine, each filled slot shows the drum's name. Click the small preview
+   button at the bottom of a slot to hear it. Find the kick, the snare or clap, and the
+   closed hi-hat.
+
+!!! note "No kits in the list?"
+    Drum kits come in sound packages. Open the Dashboard, go to the **Packages** tab and
+    install **Classic Drum Machines** (small) or **Acoustic Drums and Percussion** (large).
+    Then try again.
+
+![A drum kit loaded in Drum Machine](images/01-drum-machine-kit.png)
+
+### 3. Create a one-bar clip
+
+1. Make sure the Pointer tool is active (press **1**).
+2. In the Arranger, double-click in the `Drums` track's lane at bar 1. An empty note clip
+   appears. It is one bar long, from bar 1 to bar 2.
+3. If the clip is a different length, hover over its top right edge until the cursor
+   changes, then drag the edge so the clip ends at bar 2.
+
+### 4. Open the clip in the Detail Editor
+
+1. Double-click the clip. The Detail Editor opens at the bottom of the window, focused on
+   this clip. (Press **E** to show or hide it later.)
+2. Click the drum pads icon to switch to the drum-style editor. Now each row is named after
+   a drum in your kit.
+3. Set the grid to sixteenth notes. Click the grid value at the bottom right of the editor
+   and turn off **Adaptive**. Then drag the value below it up or down until it reads
+   **1/16**. With Adaptive off, you can also press
+   **,** and **.** to step the grid down and up.
+
+![The Detail Editor in drum mode with a 1/16 grid](images/02-detail-editor-drums.png)
+
+### 5. Program the beat
+
+To add a note, double-click a grid cell with the Pointer tool. Or press **3** for the Pen
+tool and single-click. To remove a note, select it and press **Delete**.
+
+1. **Kick:** add a note on each beat: steps 1, 5, 9 and 13.
+2. **Snare or clap:** add notes on beats 2 and 4: steps 5 and 13.
+3. **Closed hi-hat:** add a note on every eighth note: steps 1, 3, 5, 7, 9, 11, 13 and 15.
+
+Here is the pattern as a step chart. Each `x` is a hit.
+
+```
+Step:   1 . . . 5 . . . 9 . . . 13. . .
+Beat:   1       2       3       4
+Kick:   x . . . x . . . x . . . x . . .
+Snare:  . . . . x . . . . . . . x . . .
+Hi-hat: x . x . x . x . x . x . x . x .
+```
+
+![The finished one-bar beat](images/03-four-on-the-floor.png)
+
+### 6. Loop it and listen
+
+1. In the Arranger, hover over the clip's **bottom** right edge until a loop cursor appears.
+2. Drag right to bar 5. The clip now repeats four times. Dotted lines mark each repeat.
+3. Click in the top half of the Beat Ruler at bar 1 and press **Space**.
+
+Dragging the *top* right edge changes the clip's length. Dragging the *bottom* right edge
+loops it. Watch the cursor shape.
+
+### 7. Add some feel with velocity
+
+1. The note expressions are hidden at first. Click the **Show Note Expressions** button at
+   the bottom left of the Detail Editor. A small panel appears under the drum names with
+   **Velocity**, **Chance**, **Timbre**, **Pressure**, **Gain** and **Pan**. Click
+   **Velocity**.
+2. Hover over the velocity of the hi-hat on step 3 until a double-arrow cursor appears.
+   Drag it down to about half.
+3. Do the same for the hi-hats on steps 7, 11 and 15 (the "and" between beats).
+4. Play again. The hi-hats now go "loud, soft, loud, soft", which feels more like a real
+   drummer.
+
+You can also set velocity while drawing: keep holding the mouse button after you click, then
+drag up or down.
+
+![Hi-hat velocities alternating loud and soft](images/04-velocity.png)
+
+## Common mistakes
+
+- **The grid keeps changing.** With Adaptive on, the grid changes as you zoom. Turn Adaptive
+  off when programming drums.
+- **Notes on the wrong drum.** In the drum-style editor, check the row name before drawing.
+  Use the preview buttons in Drum Machine to learn which sound is which.
+- **Resizing when you meant to loop.** The top edge changes length; the bottom edge loops.
+- **Every hit at full strength.** Identical velocities sound mechanical. Soften the in-between
+  hi-hats first.
+- **Too busy, too soon.** A good beat often has fewer notes than you think. Get kick, snare
+  and hats working before adding anything else.
+
+## Recap
+
+- 4/4 means four beats per bar. Beats split into eighths and sixteenths, and drum patterns
+  usually sit on a 1/16 grid of 16 steps per bar.
+- The kick drives, the snare or clap marks the backbeat on 2 and 4, and the hi-hat keeps
+  time. Toms and cymbals add fills and accents.
+- Drum Machine holds a whole kit on one track. Double-click an empty lane to create a note
+  clip, then double-click the clip to edit it.
+- In the Detail Editor's drum view on a 1/16 grid, double-click or use the Pen tool to add
+  hits, and loop the clip from its bottom right edge.
+- Lowering the velocity of off-beat hits makes a pattern feel human.

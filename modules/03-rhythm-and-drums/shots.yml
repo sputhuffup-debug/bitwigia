@@ -1,0 +1,30 @@
+module: 03-rhythm-and-drums
+shots:
+  - file: 01-drum-machine-kit.png
+    status: captured
+    setup: >
+      New project. Instrument track renamed "Drums", selected. Device panel open showing
+      Drum Machine with a factory kit loaded; kick, snare and closed hi-hat slots visible.
+    frame: Full Bitwig window
+    annotate: Highlight the Add Device (+) button, one drum slot's name and its preview button
+  - file: 02-detail-editor-drums.png
+    status: captured
+    setup: >
+      Same project. One empty one-bar note clip on "Drums", opened in the Detail Editor
+      in drum-style view. Grid settings menu open with Adaptive off and 1/16 selected.
+    frame: Detail Editor panel including its bottom right grid settings
+    annotate: Highlight the drum pads icon, the drum row names and the grid setting
+  - file: 03-four-on-the-floor.png
+    status: captured
+    setup: >
+      Same clip with the lesson's beat programmed: kick on steps 1, 5, 9, 13; snare/clap
+      on 5 and 13; closed hi-hat on every odd step. Clip looped to bar 5 in the Arranger.
+    frame: Full Bitwig window, Arranger and Detail Editor both visible
+    annotate: Highlight the loop repeat markers on the Arranger clip
+  - file: 04-velocity.png
+    status: captured
+    setup: >
+      Same clip. Velocity expression shown in the Detail Editor. Hi-hats on steps 3, 7,
+      11 and 15 at about half velocity.
+    frame: Detail Editor panel
+    annotate: Highlight the Velocity entry in the expression list and the lowered hi-hat velocities
