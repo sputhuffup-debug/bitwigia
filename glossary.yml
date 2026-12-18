@@ -849,3 +849,42 @@ terms:
       Letting one sound control an effect on another, most often the kick briefly turning
       down the bass or pads so they duck and swell: the dance-music pump.
     module: 08-effects-and-modulation
+  - term: Mix
+    aliases: [mixing]
+    definition: >
+      The balance of all your tracks: how loud each is, where it sits left to right and how
+      bright and close it sounds. Mixing is making those choices.
+    module: 09-mixing-and-export
+  - term: Fader
+    aliases: [faders]
+    definition: >
+      The slider that sets a track's volume in the Mixer.
+    module: 09-mixing-and-export
+  - term: Masking
+    aliases: [mask]
+    definition: >
+      When two sounds share the same area from low to high and blur each other, so neither
+      is clear. Fixed by EQ carving or panning.
+    module: 09-mixing-and-export
+  - term: Limiter
+    aliases: [limiting]
+    definition: >
+      A very strong compressor, usually last on the master, that stops anything from going
+      over a ceiling. Bitwig's is Peak Limiter.
+    module: 09-mixing-and-export
+  - term: Exporting
+    aliases: [export, bouncing, bounce, rendering]
+    definition: >
+      Turning your project into an audio file you can play anywhere, with File > Export
+      Audio... (Ctrl+Shift+B).
+    module: 09-mixing-and-export
+  - term: WAV
+    aliases: [WAVE]
+    definition: >
+      A full-quality, uncompressed audio file format. Large, but best for archiving and
+      uploading.
+    module: 09-mixing-and-export
+  - term: MP3
+    definition: >
+      A small, compressed audio file format that plays almost everywhere. Good for sharing.
+    module: 09-mixing-and-export

@@ -46,7 +46,7 @@ modules:
   - id: 09-mixing-and-export
     title: Mixing and Export
     outcome: Balance a mix within 8 tracks and export a finished track
-    status: planned
+    status: draft
   - id: 10-genre-tracks
     title: Building Tracks in Three Genres
     outcome: Build instrumental house, lo-fi and synthwave tracks from scratch, with vocal chops

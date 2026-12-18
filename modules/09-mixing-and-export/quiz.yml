@@ -1,0 +1,96 @@
+module: 09-mixing-and-export
+questions:
+  - id: q1
+    type: multiple_choice
+    objective: 1
+    question: When building a mix from zero, which part do many producers bring up first?
+    options:
+      - The kick
+      - The reverb
+      - The hi-hats
+      - The master limiter
+    answer: 0
+    explanation: >
+      The kick is usually the loudest, most important part of the beat. Setting it first gives
+      a reference level, and every other part is then fitted around it.
+    difficulty: easy
+  - id: q2
+    type: multiple_choice
+    objective: 2
+    question: Which parts usually stay in the centre of a mix?
+    options:
+      - Kick, snare and bass
+      - Hi-hats and shakers
+      - Pads and backing chops
+      - Percussion loops
+    answer: 0
+    explanation: >
+      Kick, snare, bass and the main lead form the spine of a track, so they usually sit in
+      the middle. Supporting parts such as hats, percussion and pads are spread out to the
+      sides.
+    difficulty: easy
+  - id: q3
+    type: multiple_choice
+    objective: 3
+    question: Your kick and bass blur together and neither is clear. What should you try first?
+    options:
+      - Cut a little from one where the other is strongest
+      - Turn both up
+      - Add reverb to both
+      - Pan the kick hard left
+    answer: 0
+    explanation: >
+      They are masking each other in the low end. Cutting a little of one where the other
+      shines gives each its own space, which works better than making both louder.
+    difficulty: medium
+  - id: q4
+    type: multiple_choice
+    objective: 3
+    question: How do you make a part sound further back in the mix?
+    options:
+      - Make it quieter, a little darker and send more of it to reverb
+      - Make it louder and brighter
+      - Pan it to the centre
+      - Remove all reverb from it
+    answer: 0
+    explanation: >
+      Distant sounds are quieter, duller and roomier. Lowering the level, darkening the tone
+      and adding reverb pushes a part toward the back of the stage.
+    difficulty: medium
+  - id: q5
+    type: true_false
+    objective: 4
+    question: Leaving headroom means keeping the master's peaks a bit below 0 dB while you mix.
+    answer: true
+    explanation: >
+      Headroom is the space below the top of the meter. Keeping peaks below 0 dB stops the
+      master from clipping and leaves room for loud hits.
+    difficulty: easy
+  - id: q6
+    type: multiple_choice
+    objective: 4
+    question: Where does a limiter usually go?
+    options:
+      - Last in the chain on the master track
+      - First on the kick track
+      - On the FX track before the reverb
+      - Before the instrument on every track
+    answer: 0
+    explanation: >
+      A limiter on the master catches stray peaks of the whole mix and stops it going over
+      the ceiling. Being last means nothing after it can push the level back up.
+    difficulty: medium
+  - id: q7
+    type: multiple_choice
+    objective: 5
+    question: You want to export the whole song, not just the loop. Which Time Range should you choose in Export Audio?
+    options:
+      - Arrangement
+      - Loop Region
+      - Pre-fader
+      - Real-time
+    answer: 0
+    explanation: >
+      Arrangement exports the full song from start to end. Loop Region exports only the
+      looped part, and Pre-fader and Real-time are separate options rather than time ranges.
+    difficulty: medium
