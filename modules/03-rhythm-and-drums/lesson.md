@@ -61,6 +61,15 @@ the time:
 - **Toms** are pitched drums used for fills. **Cymbals** such as a **crash** mark big
   moments, like the start of a new section.
 
+![Kick, snare and hi-hat: what each hit looks like](figures/drum-anatomy.svg)
+
+!!! flavor "Make each drum hit harder"
+    - *More boom* in the kick: pick a longer, lower kick, or pitch it down a little.
+    - *More snap* in the snare: layer a clap on top, or choose a snare with a sharp start.
+    - *More drive* from the hats: switch from eighths to sixteenths. Same tempo, more rush.
+    - *More space:* take a hit away. A missing kick before a big moment hits harder than
+      any extra one.
+
 ### Two patterns to know
 
 The **backbeat** is a snare or clap on beats 2 and 4. It is the backbone of most popular
@@ -211,8 +220,8 @@ example making off-beat hi-hats softer, makes a programmed beat feel more human.
 
 ### 2. Load a drum kit
 
-1. Show the Device panel (press **D**).
-2. Click the **+** (Add Device) button. The Pop-up Browser opens.
+1. Show the Device panel: press **D** or click :bw-device-panel:.
+2. Click :bw-add-device:. The Pop-up Browser opens.
 3. Type `Drum Machine`. Click the **Drum Machine** device, then click **Show Presets for
    Drum Machine** in the panel on the right of the browser. The list now shows only
    ready-made drum kits for it.
@@ -233,7 +242,7 @@ example making off-beat hi-hats softer, makes a programmed beat feel more human.
 
 ### 3. Create a one-bar clip
 
-1. Make sure the Pointer tool is active (press **1**).
+1. Make sure :bw-pointer: is active (press **1**).
 2. In the Arranger, double-click in the `Drums` track's lane at bar 1. An empty note clip
    appears. It is one bar long, from bar 1 to bar 2.
 3. If the clip is a different length, hover over its top right edge until the cursor
@@ -244,7 +253,7 @@ example making off-beat hi-hats softer, makes a programmed beat feel more human.
 ### 4. Open the clip in the Detail Editor
 
 1. Double-click the clip. The Detail Editor opens at the bottom of the window, focused on
-   this clip. (Press **E** to show or hide it later.)
+   this clip. (Press **E**, or click :bw-detail-editor: in the footer, to show or hide it later.)
 2. Click the drum pads icon to switch to the drum-style editor. Now each row is named after
    a drum in your kit.
 3. Set the grid to sixteenth notes. Click the grid value at the bottom right of the editor.
@@ -302,6 +311,16 @@ You can also set velocity while drawing: keep holding the mouse button after you
 drag up or down.
 
 ![Hi-hat velocities alternating loud and soft](images/04-velocity.png)
+
+!!! play "Play around"
+    - *Genre swap.* Copy your beat, then reprogram it as each chart above: house, boom bap,
+      trap. Change the tempo to match each one.
+    - *Ghost notes.* Add a very soft snare one step before beat 4. Barely there, but the
+      groove suddenly breathes.
+    - *Open hat lift.* Replace the hat on every off-beat with an open hat. Instant disco.
+    - *Half-time.* Keep the tempo, but move the snare to beat 3 only. The beat feels twice as
+      slow and twice as heavy.
+    - *Kick shuffle.* Move one kick to step 11 or 16. Tiny change, totally new bounce.
 
 ## Common mistakes
 
