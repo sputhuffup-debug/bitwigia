@@ -225,3 +225,96 @@ terms:
       How precisely each sample's height is stored, such as 16-bit or 24-bit. More bits
       means finer steps and less hiss.
     module: 02-sound-fundamentals
+  - term: "Time signature"
+    definition: >
+      How many beats are in each bar, written like a fraction. 4/4 means four beats per bar.
+    module: 03-rhythm-and-drums
+  - term: "4/4"
+    aliases: ["four four"]
+    definition: >
+      The most common time signature: four beats per bar, counted 1, 2, 3, 4.
+    module: 03-rhythm-and-drums
+  - term: "Subdivisions"
+    aliases: ["subdivision"]
+    definition: >
+      Equal steps that a beat is split into, such as eighth notes (two per beat) or sixteenth notes (four per beat).
+    module: 03-rhythm-and-drums
+  - term: "Grid"
+    aliases: ["beat grid"]
+    definition: >
+      The evenly spaced lines in an editor that notes and clips snap to, such as a 1/16 grid with 16 steps per bar.
+    module: 03-rhythm-and-drums
+  - term: "Drum kit"
+    aliases: ["kit"]
+    definition: >
+      A set of drum sounds that each do a different job, such as kick, snare and hi-hat.
+    module: 03-rhythm-and-drums
+  - term: "Kick"
+    aliases: ["bass drum"]
+    definition: >
+      The low, thumping drum that drives a beat forward.
+    module: 03-rhythm-and-drums
+  - term: "Snare"
+    definition: >
+      The sharp, cracking drum that usually plays the backbeat on beats 2 and 4.
+    module: 03-rhythm-and-drums
+  - term: "Clap"
+    definition: >
+      A hand-clap sound, often used instead of or with a snare on the backbeat.
+    module: 03-rhythm-and-drums
+  - term: "Hi-hat"
+    definition: >
+      A pair of cymbals that make a short "tss". Usually plays steady eighth or sixteenth notes to keep time.
+    module: 03-rhythm-and-drums
+  - term: "Closed hi-hat"
+    definition: >
+      A hi-hat played with the cymbals pressed together: tight and short.
+    module: 03-rhythm-and-drums
+  - term: "Open hi-hat"
+    definition: >
+      A hi-hat played with the cymbals apart: it rings longer than a closed hi-hat.
+    module: 03-rhythm-and-drums
+  - term: "Toms"
+    aliases: ["tom"]
+    definition: >
+      Pitched drums used mainly for fills between sections.
+    module: 03-rhythm-and-drums
+  - term: "Cymbals"
+    aliases: ["cymbal"]
+    definition: >
+      Metal plates that ring out; used for accents and to mark big moments.
+    module: 03-rhythm-and-drums
+  - term: "Crash"
+    aliases: ["crash cymbal"]
+    definition: >
+      A loud cymbal hit that marks the start of a new section.
+    module: 03-rhythm-and-drums
+  - term: "Backbeat"
+    definition: >
+      A snare or clap on beats 2 and 4 of a 4/4 bar.
+    module: 03-rhythm-and-drums
+  - term: "Four on the floor"
+    definition: >
+      A kick drum on every beat of the bar: the classic dance music pattern.
+    module: 03-rhythm-and-drums
+  - term: "Note clip"
+    definition: >
+      A clip that holds notes rather than audio.
+    module: 03-rhythm-and-drums
+  - term: "Detail Editor"
+    aliases: ["piano roll"]
+    definition: >
+      Bitwig's editor for the contents of a clip. For note clips it works as a piano roll: time left to right, one row per note.
+    module: 03-rhythm-and-drums
+  - term: "Drum Machine"
+    definition: >
+      A Bitwig instrument that holds a whole drum kit on one track, with each drum sound in its own slot triggered by its own note.
+    module: 03-rhythm-and-drums
+  - term: "Drum chain"
+    definition: >
+      One slot in Drum Machine, holding one drum sound and responding to one note.
+    module: 03-rhythm-and-drums
+  - term: "Velocity"
+    definition: >
+      How hard a note is played, stored with every note. On drums, higher velocity usually means a louder hit.
+    module: 03-rhythm-and-drums

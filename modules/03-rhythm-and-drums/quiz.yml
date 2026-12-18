@@ -1,0 +1,117 @@
+module: 03-rhythm-and-drums
+questions:
+  - id: q1
+    type: multiple_choice
+    objective: 1
+    question: In 4/4 time, how many sixteenth-note steps are there in one bar?
+    options:
+      - "16"
+      - "4"
+      - "8"
+      - "12"
+    answer: 0
+    explanation: >
+      4/4 has four beats per bar, and each beat splits into four sixteenth notes, so a
+      bar has 4 x 4 = 16 steps. That is why drum editors usually show 16 cells per bar
+      on a 1/16 grid.
+    difficulty: easy
+  - id: q2
+    type: true_false
+    objective: 1
+    question: The time signature 4/4 means there are four beats in each bar.
+    answer: true
+    explanation: >
+      The top number of a time signature is the number of beats in each bar. In 4/4 you
+      count "1, 2, 3, 4" and start again, which is the most common pattern in popular
+      music.
+    difficulty: easy
+  - id: q3
+    type: multiple_choice
+    objective: 2
+    question: Which drum usually plays the backbeat on beats 2 and 4?
+    options:
+      - The snare (or a clap)
+      - The kick
+      - The crash cymbal
+      - The low tom
+    answer: 0
+    explanation: >
+      The backbeat is a snare or clap hit on beats 2 and 4, and it is what people clap
+      along to. The kick usually drives the beat on 1 and 3 or on every beat, while
+      crashes and toms mark big moments and fills.
+    difficulty: easy
+  - id: q4
+    type: multiple_choice
+    objective: 2
+    question: A producer says the hi-hats should "keep time". What would they usually play?
+    options:
+      - A steady stream of eighth or sixteenth notes
+      - One hit at the start of every eight bars
+      - Only on beats 2 and 4
+      - Long, ringing hits that overlap each other
+    answer: 0
+    explanation: >
+      Closed hi-hats are short and tight, so they are used for steady eighth or sixteenth
+      notes that fill in the time between kicks and snares. A single hit every eight bars
+      is a crash's job, and beats 2 and 4 belong to the snare.
+    difficulty: medium
+  - id: q5
+    type: ordering
+    objective: 3
+    question: Put these steps in order to start programming drums on a new instrument track.
+    options:
+      - Double-click the clip to open it in the Detail Editor
+      - Add Drum Machine with a kit using the Add Device (+) button
+      - Double-click the track's lane in the Arranger to create a note clip
+      - Select the track by clicking its header
+    answer: [3, 1, 2, 0]
+    explanation: >
+      Select the track first so the Device panel shows it, then load Drum Machine so the
+      notes have sounds to trigger. Create an empty note clip by double-clicking the lane,
+      then double-click the clip to edit its notes in the Detail Editor.
+    difficulty: medium
+  - id: q6
+    type: multiple_choice
+    objective: 4
+    question: You want a kick on every beat of a one-bar clip, on a 1/16 grid. Which steps get a note?
+    options:
+      - 1, 5, 9 and 13
+      - 1, 2, 3 and 4
+      - 1, 3, 5 and 7
+      - 4, 8, 12 and 16
+    answer: 0
+    explanation: >
+      Each beat is four sixteenth steps long, so beats start on steps 1, 5, 9 and 13. This
+      "four on the floor" kick is the classic dance beat. Steps 1, 3, 5 and 7 would be
+      eighth notes squeezed into the first half of the bar.
+    difficulty: medium
+  - id: q7
+    type: multiple_choice
+    objective: 4
+    question: In the Arranger, you drag a clip's bottom right edge to the right. What happens?
+    options:
+      - The clip loops, repeating its content
+      - The clip gets longer, with empty space added at the end
+      - The clip moves later in the song
+      - The clip's tempo slows down
+    answer: 0
+    explanation: >
+      The bottom right edge loops a clip: its content repeats, with dotted lines marking
+      each repeat. The top right edge changes the clip's length instead. Watch the cursor
+      shape to know which one you have grabbed.
+    difficulty: medium
+  - id: q8
+    type: multiple_choice
+    objective: 5
+    question: Your hi-hat pattern sounds stiff and robotic. What is a good first fix?
+    options:
+      - Lower the velocity of the in-between hi-hats so they alternate loud and soft
+      - Raise the tempo by 20 BPM
+      - Turn off the 1/16 grid and redraw every note
+      - Pan the hi-hat track fully left
+    answer: 0
+    explanation: >
+      Real drummers hit some notes harder than others. Making the off-beat hi-hats softer
+      gives a natural loud-soft pulse. Changing tempo or pan does not fix the stiffness,
+      and redrawing off the grid usually just makes the timing sloppy.
+    difficulty: easy

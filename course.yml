@@ -22,7 +22,7 @@ modules:
   - id: 03-rhythm-and-drums
     title: Rhythm and Drums
     outcome: Program a drum pattern with the Drum Machine and piano roll
-    status: planned
+    status: draft
   - id: 04-notes-scales-chords
     title: Notes, Scales and Chords
     outcome: Enough theory to write a bassline and chord progression
