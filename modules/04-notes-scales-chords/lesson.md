@@ -192,7 +192,17 @@ ideas go a long way:
 
 ## Walkthrough
 
+**What you will build:** a four-bar loop with chords, a bass line and a short melody, all in
+C major and A minor. It uses the four chords that power thousands of pop songs, and by the end
+you will know *why* they work, not just where to click.
+
+Work in this order: chords first, then bass, then melody. That is how many producers write,
+because the chords set the mood and everything else follows them.
+
 ### 1. Set up a keys sound
+
+A soft keys sound is forgiving: every note is clear, so you can hear exactly how each chord
+feels. Bright synths can hide clashes; electric piano shows them.
 
 1. Create a new project. Rename the instrument track `Keys`.
 2. Show the Device panel with :bw-device-panel:. Click :bw-add-device: to open the Pop-up
@@ -203,7 +213,13 @@ ideas go a long way:
    keys to hear notes.
    <!-- VERIFY: whether the On-screen Keyboard can be played with the computer keyboard, and which keys -->
 
+*Try it:* click C, then the white key two to its right (E), then two more (G). One at a time
+they are just notes. Hold that shape in your head: in step 4 you will stack them.
+
 ### 2. Find the notes in the piano roll
+
+The piano roll is a keyboard turned on its side with time running to the right. Once you can
+find C3 in it, you can find every other note by counting keys.
 
 1. Double-click in the Keys track's lane in the Arranger to make a clip, then double-click the
    clip to open it in :bw-detail-editor:.
@@ -213,14 +229,26 @@ ideas go a long way:
 4. Press **3** for :bw-pen-tool: and click to draw notes. Press **1** for :bw-pointer: when you
    are done.
 
+*Landmark:* every C sits just below a pair of black keys. Find one C and the rest of the
+octave follows the same pattern.
+
 ### 3. Play a scale
+
+A scale is your palette. Hearing the same white keys sound happy from C and sad from A is the
+moment the "major vs minor" idea clicks.
 
 1. Draw the C major scale up from C3: C, D, E, F, G, A, B, C4, one note per beat.
 2. Loop the clip and listen. It should sound like "do re mi".
 3. Now drag the whole run down so it starts on A2 and climbs the white keys to A3. Same keys,
    darker mood.
 
+*Listen for:* the last note of the C run feels like arriving home. The A run feels moody and
+a little unresolved until it lands on A. That feeling of "home" is the key of the song.
+
 ### 4. Build chords
+
+Chords are where the emotion lives. Each one here is a stack of every other white key, and
+the only difference between happy and sad is the middle note.
 
 1. Make a new four-bar clip. In bar 1, draw C3, E3 and G3, stacked, each one bar long. That
    is C major.
@@ -230,20 +258,47 @@ ideas go a long way:
 
 ![The chords C, Am, F and G drawn in the piano roll](images/01-chords-piano-roll.png)
 
+*Listen for:* C feels settled, Am sinks a little, F opens up, and G leans forward as if it
+wants to go back to C. When the loop wraps from G to C, you feel the release. That pull
+from G back home is tension and release in action.
+
+*Why the chords sit close together:* each chord shares notes with the next (C and Am share C
+and E). Small moves between chords sound smooth, like singers changing notes together.
+
 ### 5. Add a bass line
+
+The bass is the floor under the chords. Playing just the root of each chord, low and steady,
+makes the whole progression feel solid.
 
 1. Add a second instrument track named `Bass` with a Polymer bass preset.
 2. Make a four-bar clip. Draw one long root note per bar, an octave or two below the chords:
    C, A, F, G.
 3. Listen to chords and bass together. The bass makes each chord feel grounded.
 
+*Listen for:* mute the bass, then unmute it. Without it the chords float; with it they have
+weight. If the low end sounds muddy, move the bass up an octave or the chords up an octave so
+they are not fighting in the same space.
+
 ### 6. Write a melody
+
+A melody is a little conversation. The question-and-answer shape gives it a beginning and an
+ending, so it sounds finished instead of wandering.
 
 1. Add a third instrument track named `Lead` with a Polymer **Lead** preset.
 2. Using only white keys between A3 and E4, write a two-bar question that ends on D.
 3. Write a two-bar answer that ends on C or A.
 4. Check the first note of each bar against the chord underneath. If it clashes, move it to
    the nearest chord note.
+
+*Listen for:* ending on D sounds like a raised eyebrow, waiting for more. Ending on C or A
+sounds like a full stop. Mostly step to neighbouring keys and save one bigger jump for the
+most exciting moment.
+
+*If something sounds wrong:* it is usually a long melody note rubbing against the chord.
+Shorten it, or move it to a note in the chord (for C: C, E or G).
+
+**Checkpoint:** a four-bar loop with chords, bass and a melody that sounds like it ends. Save
+the project as `Module 04 Loop`; module 05 gives these parts sounds of your own.
 
 !!! play "Play around"
     - **Swap the home.** Move your chord clip so the progression starts on Am instead of C:

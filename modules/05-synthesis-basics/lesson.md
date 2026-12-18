@@ -140,7 +140,18 @@ of jumping. It is the secret of rubbery 80s and acid basslines.
 
 ## Walkthrough
 
+**What you will build:** a sound of your own from Polymer's plain default patch, then a pluck
+and a bass for the loop you wrote in module 04. Along the way you will turn every main knob
+in the order the sound flows through the synth: wave, then filter, then envelope, then
+movement.
+
+Keep one long note playing the whole time. Synth sound design is about hearing a change the
+moment you make it, so never tweak in silence.
+
 ### 1. Start from scratch
+
+Presets are someone else's finished recipe. Starting from the plain default lets you hear
+what each ingredient adds, one at a time.
 
 1. Create a new project. Rename the instrument track `Synth`.
 2. Show :bw-device-panel:, click :bw-add-device:, type `Polymer`, select **Polymer** itself (not
@@ -148,7 +159,12 @@ of jumping. It is the secret of rubbery 80s and acid basslines.
 3. Make a one-bar clip with a few long notes around C3, or play the :bw-keyboard:, and loop
    it while you work.
 
+*You should hear:* a fairly plain, slightly dark synth tone. That is your blank canvas.
+
 ### 2. Change the oscillator
+
+The oscillator is the raw material. Everything after it can only shape what is already
+there, so choosing a bright wave or a soft wave is the biggest decision you make.
 
 1. Click the name at the top of the oscillator section (it says **Union**). A menu of
    oscillators opens.
@@ -156,7 +172,14 @@ of jumping. It is the secret of rubbery 80s and acid basslines.
 3. Try **Sine**, **Triangle** and **Pulse**. Then go back to Sawtooth.
 4. Turn the **Shape** knob slowly. The sound changes colour without changing pitch.
 
+*Listen for:* the same colours you heard on the Test Tone in module 02. Sine is pure,
+triangle soft, pulse hollow, saw buzzy. Saw has the most harmonics, which gives the filter in
+the next step the most to work with.
+
 ### 3. Filter it
+
+The filter is the tone knob that makes synths sound alive. Most of the movement you hear in
+electronic music, the build-ups and the squelches, is someone turning this one knob.
 
 1. Turn the big cutoff knob in the filter section all the way down, then slowly up. Hear the
    sound go from muffled to bright.
@@ -164,14 +187,30 @@ of jumping. It is the secret of rubbery 80s and acid basslines.
    again. Hear the squelch.
 3. Turn resonance back down a little so it is not piercing.
 
+*Listen for:* closed, the sound is like music through a wall. Open, it is right in your face.
+With resonance up, the sweep starts to "talk", almost like a voice saying "wow".
+
+*Careful:* high resonance can whistle loudly at some cutoff positions. Keep your volume
+moderate while you explore.
+
 ### 4. Shape the envelope
+
+The envelope decides how each note is *played*: struck, bowed, plucked or swelled. The same
+saw wave becomes a pad, a pluck or a stab just from these four knobs.
 
 1. In the amp **ADSR** section on the right, turn **A** (attack) up. The notes now fade in.
 2. Turn it back to zero, then turn **S** (sustain) all the way down and **D** (decay) to
    about a quarter. You have a pluck.
 3. Turn **R** (release) up. Each note now leaves a tail when you let go.
 
+*Listen for:* with a slow attack, notes arrive late and soft, which suits pads but feels
+sluggish on rhythm parts. With sustain at zero, each note dies away even while you hold the
+key: that is the "pling" of a pluck.
+
 ### 5. Add an LFO
+
+An LFO is an invisible hand turning a knob for you, over and over. It is how a static sound
+starts to breathe or wobble without you touching anything.
 
 1. Click the **+** in the empty modulator slot on Polymer's left edge. The Modulators browser
    opens. Choose **LFO** and click **OK**.
@@ -183,9 +222,17 @@ of jumping. It is the secret of rubbery 80s and acid basslines.
 5. Click the LFO slot to see its controls. Turn its rate up for a fast wobble, down for a
    slow sweep.
 
+*Listen for:* a slow LFO feels like breathing; a fast one feels like a wobble or a growl.
+A small ring gives a gentle movement, a big ring a dramatic one.
+
+*If nothing moves:* check that the cutoff is not already fully open. The LFO cannot push it
+higher than the top, so start with the cutoff around the middle.
+
 ### 6. Make four classic sounds
 
-Use the default Polymer each time (add a fresh one, or undo your changes).
+Now put it all together. Each recipe below is just a different choice at each of the steps
+you have already taken. Use the default Polymer each time (add a fresh one, or undo your
+changes).
 
 | Sound | Oscillator | Filter | Amp envelope | Extra |
 |-------|-----------|--------|--------------|-------|
@@ -193,6 +240,18 @@ Use the default Polymer each time (add a fresh one, or undo your changes).
 | **Acid bass** | Sawtooth | Cutoff low, Resonance high | A 0, D short, S low | Glide up, FEG amount up |
 | **Soft pad** | Union or Swarm | Cutoff halfway | A slow, S high, R long | LFO slowly on cutoff |
 | **Pluck** | Sawtooth or Pulse | Cutoff mid, FEG amount up | A 0, D short, S 0 | Add Reverb after it |
+
+Work through one recipe in order, listening after each change:
+
+1. *Oscillator:* pick the wave. Does the raw sound already have the right colour?
+2. *Filter:* set the cutoff. Darker sounds sit further back; brighter ones step forward.
+3. *Envelope:* set A, D, S and R. Play a short note and a long note to check both.
+4. *Extras:* add glide, an LFO or the filter envelope only at the end, once the basic sound
+   works.
+
+**Checkpoint:** open your `Module 04 Loop` and replace the bass preset with your own deep or
+acid bass, and the keys with your own pluck or pad. Save it as `Module 05 Loop`. The loop now
+uses sounds you built yourself.
 
 !!! play "Play around"
     - **The filter sweep.** On a long saw chord, record yourself turning the cutoff from

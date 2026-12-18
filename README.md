@@ -80,6 +80,12 @@ for sub-sections. Every term written in **bold** inside Concepts must be in
 `glossary.yml` (as a term or alias). On the site, clicking the term opens a small popup
 with its definition, so the reader stays in the lesson.
 
+Walkthroughs teach by building something, not by listing steps. Open with a
+**What you will build** line. Give each `###` step a sentence or two on why it matters, then
+the numbered actions, then what the learner should hear or see (*You should hear:*,
+*Listen for:*) and what to check when it does not work (*If you hear nothing:*). End with a
+**Checkpoint** that says what should be true and to save the project.
+
 Facts that have not been checked against the 5.2 user guide get a comment:
 `<!-- VERIFY: what to check -->`. The site shows a "draft" notice on lessons that still
 have any.

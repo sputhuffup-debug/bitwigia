@@ -141,23 +141,47 @@ the kick and creates the famous dance-music "pump".
 
 ## Walkthrough
 
+**What you will build:** a loop where every part has its own place: a pad with depth and
+echoes, drums with punch, a bass with grit that ducks out of the kick's way, and a sound that
+moves by itself. You will add effects one at a time and compare each one on and off.
+
+The golden rule for this module: **switch every effect off and on again** after you set it.
+If you cannot hear what it adds, turn it up until you can, then back off to taste.
+
 ### 1. Build a chain
+
+Effects run in order, left to right, like pedals on a guitar. The order changes the sound,
+so it is worth knowing how to add and move them before you start tweaking.
 
 1. Open a project with a drum loop, a bass and a pad (from earlier modules), or make one.
 2. Select the pad track and show :bw-device-panel:.
 3. In :bw-browser-panel:, double-click **EQ-5**. It is added after the selected device. Then
    double-click **Compressor**, **Delay+** and **Reverb**.
 4. Drag a device by its name to move it to a new place in the chain.
-   <!-- VERIFY: dragging a device by its title reorders the chain -->
+
+*You should see:* the chain reads left to right: instrument, EQ, compressor, delay, reverb.
+A common order is "fix, then shape, then add space", which is exactly that.
 
 ### 2. EQ by ear
+
+EQ is how you give each part its own slice of the frequency range. The fastest way to learn
+it is to boost a band hard, hunt for the bad spot, then cut it.
 
 1. On the EQ-5, drag a band's point up high and sweep it left and right. Listen for the
    boom, the mud, the bite and the air.
 2. When you find something ugly, drag the point down to cut it instead.
 3. Drag the point back to the middle line to reset that band.
 
+*Listen for:* far left is the boom (felt more than heard), lower middle is the mud (boxy,
+cardboard), upper middle is the bite (nasal, honky), far right is the air (sparkle, hiss).
+
+*Tip:* cut more than you boost. Taking away mud makes a sound clearer without making it
+louder, so nothing else has to fight it.
+
 ### 3. Compress the drums
+
+A compressor turns the loud parts down so you can turn the whole thing up. Set well, it makes
+drums sound tighter and punchier; set too hard, it squashes the life out of them.
 
 1. On the drum track, add **Compressor**.
 2. Lower **Thresh** until the meter shows it pushing the loudest hits down.
@@ -166,7 +190,16 @@ the kick and creates the famous dance-music "pump".
 4. Click **Makeup** (or raise **Output**) to bring the level back. Switch the compressor off
    and on to compare.
 
+*Listen for:* with a slow attack, the click of each kick and snare pokes through before the
+compressor grabs it: more snap. With a very fast attack, the hits go soft and flat.
+
+*If you cannot hear a difference:* the threshold is too high. Lower it until the meter shows
+a few decibels of reduction on every hit.
+
 ### 4. Add space
+
+Reverb and delay place a sound in a room. Dry sounds feel close and in your face; wet sounds
+feel far away. A mix needs both, so the near parts stand out against the far ones.
 
 1. On the pad, set Reverb to **Hall**, raise **Size** and the **Reverb time** knob. Lower the
    device's **Mix** until it sits behind the dry sound.
@@ -176,13 +209,29 @@ the kick and creates the famous dance-music "pump".
    track, open :bw-inspector: and turn up its **Sends** knob for FX 1. The drums join the same
    room.
 
+*Listen for:* turn the reverb Mix up until it is obviously too much, then back until you only
+notice it when you switch it off. That is usually the sweet spot.
+
+*Why a shared reverb:* when every part goes into the same room, the whole track sounds like
+one band playing together instead of separate sounds in separate boxes.
+
 ### 5. Add grit
+
+Distortion adds harmonics, the extra overtones that make a sound feel warm, gritty or
+aggressive. It also helps a bass be heard on small speakers, which cannot play the deepest
+notes.
 
 1. On the bass, add **Distortion**. Raise **Drive** until it growls, then pull **Mix** down
    until it is just warm.
 2. On the drums, try **Bit-8** and listen to the lo-fi crunch.
 
+*Listen for:* a touch of drive makes a bass feel thicker and brings it forward. Too much
+makes it fizzy and smaller, because the grit hides the low end. Use Mix to find the middle.
+
 ### 6. Move it with modulators
+
+A static sound gets boring quickly. Modulators move knobs for you, so a sound can breathe,
+swell or wobble while you keep your hands free.
 
 1. On the pad's Polymer (or any device), click the **+** in a modulator slot and add an
    **LFO**.
@@ -194,14 +243,31 @@ the kick and creates the famous dance-music "pump".
 
 ![The Modulators browser in 8-Track](images/04-modulator-browser.png)
 
+*Listen for:* on the filter, the LFO makes the pad open and close. On the reverb Mix, the pad
+drifts near and far. Same LFO, two very different feelings.
+
 ### 7. Sidechain pump
 
-1. On the bass track, add a **Tool** device. Add an **Audio Sidechain** modulator to it.
-2. Set the modulator's source to the drum track (the kick).
-   <!-- VERIFY: how to pick the Audio Sidechain modulator's source track -->
-3. Map the modulator to Tool's gain with a negative amount, so the kick turns the bass down.
-   <!-- VERIFY: Tool's gain control name and how to set a negative modulation amount -->
+The kick and the bass both live in the low end, so they fight. Sidechain ducking turns the
+bass down for a moment every time the kick hits, so both are heard clearly. Push it harder
+and you get the famous pumping sound of house and EDM.
+
+1. On the bass track, add a **Tool** device. Its knobs are **Volume**, **Gain**, **Pan** and
+   **Width**. Click the modulator toggle at the bottom of Tool's left edge, then the **+** in
+   a slot, and add an **Audio Sidechain** modulator.
+2. Click the menu at the top of the modulator (it says **Device Input**). Under **TRACKS**,
+   pick the drum track, so the kick drives it.
+3. Map the modulator to Tool's **Gain** with a negative amount, so the kick turns the bass
+   down.
+   <!-- VERIFY: how to set a negative modulation amount (drag the knob down while mapping?) -->
 4. Play: the bass ducks on every kick and swells back. Adjust the amount to taste.
+
+*Listen for:* the bass should dip on each kick and swell back before the next one. Turn up
+the modulator's **Fall** knob for a slower, more obvious swell; turn it down for a tight duck
+you feel more than hear.
+
+**Checkpoint:** solo the pad, the drums and the bass in turn and switch each effect off and
+on. You should be able to say what every effect adds. Save the project as `Module 08 FX`.
 
 !!! play "Play around"
     - **Order swap.** Put Distortion after Reverb instead of before. Huge, messy, sometimes

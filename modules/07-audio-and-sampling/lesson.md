@@ -110,14 +110,32 @@ whole new instrument.
 
 ## Walkthrough
 
+**What you will build:** a short melody played entirely by a sound you recorded yourself.
+You will start with Bitwig's own samples, record a few sounds of your own, cut them into
+clean pieces and load the best one into Sampler so you can play it from the keyboard.
+
+No microphone? Every step works with samples from the Browser instead of a recording. Search
+for `vocal` or `perc` and carry on from step 3.
+
 ### 1. Bring in a sample
+
+Bitwig ships with a library of drum hits, loops and vocal snippets. Browsing it is the
+quickest way to get sounds into a project, and it shows you what a clean sample looks like
+before you record your own.
 
 1. Create a new project. Show :bw-browser-panel:.
 2. Type `kick` in the Browser search. Click a result to hear it.
 3. Drag a kick sample onto the audio track in the Arranger. An audio clip appears.
 4. Try `vocal` and `loop` too. Drag a loop in and play it.
 
+*You should see:* the clip shows the shape of the sound. A kick is a big spike that fades
+quickly; a loop is a row of spikes, one per hit. Those spikes are the transients.
+
 ### 2. Record your own sound
+
+Recording turns anything around you into music material. The two things that make or break
+a recording are the input (is Bitwig listening to the right thing?) and the level (is it
+loud enough without clipping?).
 
 1. Select the audio track. In :bw-inspector:, check its input near the bottom (it starts on
    **Stereo In**). Make sure it is the input your mic or instrument is connected to.
@@ -125,7 +143,18 @@ whole new instrument.
 3. Press :bw-record: in the transport. Record a few bars: clap, tap, hum, say "ah".
 4. Press :bw-stop:. Your recording appears as an audio clip.
 
+*Check the level before you record:* make your loudest sound while armed. The meter should
+jump well up but never touch the top. Too low and you will hear hiss when you turn it up;
+too high and it crackles.
+
+*If the meter does not move:* the input is wrong, the track is not armed, or your operating
+system is blocking the microphone. Check them in that order.
+
 ### 3. Cut and fade
+
+A raw recording has gaps, breaths and mistakes between the good bits. Cutting it into
+pieces lets you keep only the gold, and fades make sure each cut is silent instead of
+clicking.
 
 1. Double-click the recording to open it in :bw-detail-editor:.
 2. Press **5** for :bw-knife-tool:. Click at the start of each sound to cut it into pieces.
@@ -134,7 +163,16 @@ whole new instrument.
    short fade to each edge. **Reset Fades** (**Ctrl+Alt+F**) removes them.
 4. Drag events left and right to rearrange them. Delete the ones you do not like.
 
+*Where to cut:* just before each spike, in the quiet gap. Cutting in the middle of a sound
+chops off its attack and loses the snap.
+
+*Listen for:* play the pieces back to back with and without fades. Without them you may hear
+tiny clicks at the joins; with them, the joins disappear.
+
 ### 4. Change pitch and volume per event
+
+Each piece can have its own pitch and volume without touching the others. That is how one
+recording of "ah" turns into several notes, or how a too-loud clap gets tamed.
 
 1. Select one event. In the Inspector, find **EXPRESSIONS**.
 2. Click **+1** or **-1** next to **Pitch** to move it a semitone, **+12** or **-12** for an
@@ -146,7 +184,14 @@ whole new instrument.
 
 ![Audio event settings and expressions in the Inspector](images/01-event-inspector.png)
 
+*Listen for:* +12 on a voice sounds bright and small, -12 sounds deep and huge. With Stretch
+on, changing the tempo keeps the loop in time but not its pitch, so the drums sound like the
+same drummer playing faster.
+
 ### 5. Make a Sampler instrument
+
+Sampler is where audio becomes an instrument. Instead of placing a piece by hand, you play
+it with notes, at any pitch and any rhythm, as easily as a synth.
 
 1. Add an instrument track. Show :bw-device-panel:.
 2. Drag one of your cut pieces from the Arranger into the empty Device panel. Bitwig creates
@@ -156,6 +201,14 @@ whole new instrument.
 4. Write a short melody with it using notes from A minor (module 04).
 
 ![A chop loaded into Sampler](images/02-sampler.png)
+
+*Pick a good piece:* steady sounds with a clear pitch (a sung "ah", a hummed "mm") make the
+best melodic instruments. Short, sharp sounds (taps, clicks) make better drums.
+
+*Listen for:* a few notes either side of C3 sound natural. Go more than an octave away and
+the sound turns chipmunky or monstrous. Both can be great, as long as you choose it.
+
+**Checkpoint:** a melody played by your own sound. Save the project as `Module 07 Sampler`.
 
 !!! play "Play around"
     - **Kitchen kit.** Record a mug tap, a pen click and a cupboard thud. Load each into its
