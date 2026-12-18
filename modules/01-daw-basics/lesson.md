@@ -107,7 +107,10 @@ The **metronome** is a click that sounds on every beat. It helps you hear the te
 ### 1. Open a new project
 
 1. Start Bitwig Studio. The **Dashboard** opens. It is Bitwig's start screen.
-2. Click **New Project**.
+2. Click **New Project...** on the left of the Dashboard.
+
+    ![The Dashboard, with the New Project button on the left](images/06-dashboard.png)
+
 3. An empty project opens. It already has a few tracks: an instrument track, an audio
    track, an FX track and the master track.
 
@@ -129,6 +132,8 @@ very top of the window.
    **Browser**.
 6. Click the Device panel icon (a rounded box) to show the **Device panel**. You can also
    press **D**.
+
+![The footer: panel icons on the left, the Browser's magnifying glass on the right](images/07-footer.png)
 
 ![The transport controls near the top of the window](images/02-transport.png)
 
@@ -152,6 +157,9 @@ You can also right-click the empty space below the track headers and choose
 1. Right-click the new track's header.
 2. Choose **Rename**.
 3. Type `Drums` and press **Enter**.
+
+    ![The track header's right-click menu, with Rename and the DELETE button](images/08-track-menu.png)
+
 4. Click the track header once to select it. A selected header turns light silver. The
    Inspector now shows the track's settings, with its name at the top.
 
@@ -161,8 +169,8 @@ You can also right-click the empty space below the track headers and choose
 
 1. Add a second instrument track, as in step 3.
 2. Click its header to select it.
-3. Press **Delete** or **Backspace**. You can also right-click the header and choose delete
-   from the menu.
+3. Press **Delete** or **Backspace**. You can also right-click the header and click the
+   **DELETE** button in the row of icons at the top of the menu.
 4. Made a mistake? Click the **Undo** button, the curved arrow just right of the **Edit**
    button at the top of the window. Or press **Ctrl+Z**. To redo, press **Ctrl+Shift+Z**.
    <!-- VERIFY: macOS equivalents of Ctrl+Z / Ctrl+Shift+Z (only checked on Windows) -->
@@ -180,6 +188,8 @@ You can also right-click the empty space below the track headers and choose
 6. Single-click in the top half of the Beat Ruler, above bar 5. A small blue triangle, the
    **Play Start Marker**, moves there. Press play. Playback starts from that point.
 
+![The Play Start Marker moved to bar 5 in the Beat Ruler](images/09-play-start-marker.png)
+
 Careful: click and *drag* in the Beat Ruler zooms in and out instead. If that happens, it is
 harmless. Let go and try a single click.
 
@@ -194,6 +204,9 @@ harmless. Let go and try a single click.
 
 1. Open the **File** menu at the top left and choose **Save**. The shortcut is **Ctrl+S**.
    <!-- VERIFY: macOS equivalent of Ctrl+S (only checked on Windows) -->
+
+    ![The File menu, with Save and Close](images/10-file-menu.png)
+
 2. The first time you save, Bitwig asks for a name and a place. Name it `Module 01 Tour`.
 3. Look at the project's tab at the top left of the window. An asterisk (`*`) after the name
    means there are unsaved changes. After saving, it disappears.
