@@ -212,13 +212,26 @@ example making off-beat hi-hats softer, makes a programmed beat feel more human.
 
 ## Walkthrough
 
+**What you will build:** a four-bar house beat (kick, clap and hi-hats) that loops and has a
+human feel. It is the classic "four on the floor" groove, and once you can build it you can
+build almost any beat from the genre charts above.
+
+The trick is to build it one drum at a time and *listen after every layer*. Each drum has a
+job, and you will hear each job click into place.
+
 ### 1. Set up a drum track
 
 1. Create a new project. Click the header of the instrument track that comes with it.
 2. Rename it `Drums` (right-click the header, then **Rename**).
 3. Set the tempo to `120` BPM.
 
+*Why 120:* it sits right in house and pop territory. Fast enough to move, slow enough to hear
+every hit clearly while you learn.
+
 ### 2. Load a drum kit
+
+Drum Machine is a rack of drum sounds, one per key. Loading a ready-made kit gives you a
+matched set of sounds that already work together, so you can focus on the rhythm.
 
 1. Show the Device panel: press **D** or click :bw-device-panel:.
 2. Click :bw-add-device:. The Pop-up Browser opens.
@@ -240,7 +253,14 @@ example making off-beat hi-hats softer, makes a programmed beat feel more human.
 
 ![A drum kit loaded in Drum Machine](images/01-drum-machine-kit.png)
 
+*Listen for:* the kick is a low thump you feel more than hear, the snare or clap is a sharp
+crack in the middle, and the closed hat is a tiny "tss" at the top. Audition a few kits: the
+rhythm you write next will sound different with each, so pick one you like.
+
 ### 3. Create a one-bar clip
+
+A clip is the container for your notes. Starting with exactly one bar keeps things simple:
+you write the pattern once, then loop it.
 
 1. Make sure :bw-pointer: is active (press **1**).
 2. In the Arranger, double-click in the `Drums` track's lane at bar 1. An empty note clip
@@ -252,8 +272,13 @@ example making off-beat hi-hats softer, makes a programmed beat feel more human.
 
 ### 4. Open the clip in the Detail Editor
 
+The drum editor shows one row per drum, named after your kit, and a grid of sixteen steps
+per bar. It works just like the step charts in Concepts, which makes programming beats feel
+like filling in boxes.
+
 1. Double-click the clip. The Detail Editor opens at the bottom of the window, focused on
-   this clip. (Press **E**, or click :bw-detail-editor: in the footer, to show or hide it later.)
+   this clip. (Press **E**, or click :bw-detail-editor: in the footer, to show or hide it
+   later.)
 2. Click the drum pads icon to switch to the drum-style editor. Now each row is named after
    a drum in your kit.
 3. Set the grid to sixteenth notes. Click the grid value at the bottom right of the editor.
@@ -265,14 +290,24 @@ example making off-beat hi-hats softer, makes a programmed beat feel more human.
 
 ![The Detail Editor in drum mode with a 1/16 grid](images/02-detail-editor-drums.png)
 
-### 5. Program the beat
+*Why turn off Adaptive:* adaptive grids change size as you zoom, so the boxes would keep
+moving under you. A fixed 1/16 grid matches the charts exactly.
+
+### 5. Program the beat, one layer at a time
 
 To add a note, double-click a grid cell with the Pointer tool. Or press **3** for the Pen
 tool and single-click. To remove a note, select it and press **Delete**.
 
+Start playback now and leave it running. Bitwig loops the clip while you edit, so you hear
+every note the moment you add it.
+
 1. **Kick:** add a note on each beat: steps 1, 5, 9 and 13.
+   *Listen:* a steady heartbeat. This is the floor everything else stands on.
 2. **Snare or clap:** add notes on beats 2 and 4: steps 5 and 13.
+   *Listen:* the beat suddenly has a "boom, CLAP, boom, CLAP" shape. That backbeat is what
+   makes people clap along.
 3. **Closed hi-hat:** add a note on every eighth note: steps 1, 3, 5, 7, 9, 11, 13 and 15.
+   *Listen:* the gaps fill in and the beat starts to drive forward.
 
 Here is the pattern as a step chart. Each `x` is a hit.
 
@@ -286,7 +321,13 @@ Hi-hat: x . x . x . x . x . x . x . x .
 
 ![The finished one-bar beat](images/03-four-on-the-floor.png)
 
+*If a hit lands in the wrong place:* drag the note left or right along its row, or delete it
+and add it again. Count the steps from the left: step 1 is the first box.
+
 ### 6. Loop it and listen
+
+One bar on repeat gets boring fast in a song, but looping it in the Arranger is how a beat
+becomes a section. Four repeats is a typical phrase length.
 
 1. In the Arranger, hover over the clip's **bottom** right edge until a loop cursor appears.
 2. Drag right to bar 5. The clip now repeats four times. Dotted lines mark each repeat.
@@ -296,6 +337,9 @@ Dragging the *top* right edge changes the clip's length. Dragging the *bottom* r
 loops it. Watch the cursor shape.
 
 ### 7. Add some feel with velocity
+
+Right now every hit is played at exactly the same strength. Real drummers never do that, and
+your ear notices. Softening a few notes is the quickest way to turn a machine into a groove.
 
 1. The note expressions are hidden at first. Click the **Show Note Expressions** button at
    the bottom left of the Detail Editor. A small panel appears under the drum names with
@@ -311,6 +355,13 @@ You can also set velocity while drawing: keep holding the mouse button after you
 drag up or down.
 
 ![Hi-hat velocities alternating loud and soft](images/04-velocity.png)
+
+*Listen for:* the beat seems to sway. The loud hats land on the beat and the soft ones fill
+the gaps. Switch back and forth by making them all loud again; the flat version suddenly
+sounds stiff.
+
+**Checkpoint:** four bars of kick, clap and hats with a loud-soft hat pattern. Save the
+project as `Module 03 Beat`; you will reuse this beat in later modules.
 
 !!! play "Play around"
     - *Genre swap.* Copy your beat, then reprogram it as each chart above: house, boom bap,
