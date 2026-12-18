@@ -193,7 +193,7 @@ BOLD = re.compile(r"\*\*([^*\n]+?)\*\*")
 VERIFY = re.compile(r"<!--\s*VERIFY:(.*?)-->", re.S)
 H2 = re.compile(r"^## +(.+?)\s*$", re.M)
 ICON = re.compile(r":bw-([a-z0-9-]+):")
-CALLOUTS = {"play": "a '!!! play' box with things to try", "flavor": "a '!!! flavor' box on how a move changes the sound"}
+CALLOUTS = {"play": "'!!! play' box with things to try", "flavor": "'!!! flavor' box on how a move changes the sound"}
 FILLER = {"correct", "correct.", "wrong", "wrong.", "yes", "no", "true", "false"}
 
 
