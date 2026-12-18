@@ -139,10 +139,10 @@ can play anywhere.
 ### 5. Protect the master
 
 1. Select the master track and show :bw-device-panel:.
-2. Add **Peak Limiter** as the last device.
-   <!-- VERIFY: Peak Limiter's controls (input gain and ceiling) in 8-Track 5.2.7 -->
-3. Raise its input gain slowly until the mix gets louder and the limiter catches only the
-   biggest peaks. If the drums start sounding flat, back off.
+2. Add **Peak Limiter** as the last device. It has three knobs: **Input**, **Release** and
+   **Ceiling**. Ceiling is the level nothing may pass.
+3. Raise **Input** slowly until the mix gets louder and the limiter catches only the biggest
+   peaks. If the drums start sounding flat, back off.
 
 ### 6. Export
 

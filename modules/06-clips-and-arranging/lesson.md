@@ -134,7 +134,8 @@ knob's value over time, and you draw or drag its points.
 2. Drag each clip from the Launcher into the Arranger at the bar where you want it.
    <!-- VERIFY: dragging a Launcher clip onto the Arranger Timeline copies it there -->
 3. If a track keeps playing its Launcher clip instead of the Arranger, click the **Switch
-   playback to Arranger Timeline** button at the right end of that track's row.
+   playback to Arranger Timeline** button at the right end of that track's row. Launching a
+   scene takes over every track, even ones with an empty slot in that row, so check them all.
 
 ### 4. Lay out the song
 
@@ -161,9 +162,10 @@ paste them.
 ### 6. Automate a filter sweep
 
 1. On the Chords track, click :bw-automation-lanes: in its header.
-2. Choose the filter cutoff of its Polymer as the parameter to show.
-   <!-- VERIFY: how to pick a device parameter for an automation lane in 8-Track 5.2.7 -->
-3. With :bw-pen-tool:, draw a line that rises from low at bar 25 to high at bar 33.
+2. An automation lane opens under the track, showing *Mixer Volume*. Click that name and
+   choose **Polymer > Modules > Low-pass MG > Cutoff Frequency**.
+3. Double-click in the lane at bar 25, near the bottom, to add a low point. Then double-click
+   at bar 33, near the top, to add a high point. Bitwig draws a ramp between them.
 4. Play from bar 21 and listen to the build lift into the drop.
 
 ![A finished 64-bar arrangement with a filter sweep](images/02-arrangement.png)
