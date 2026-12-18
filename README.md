@@ -4,7 +4,7 @@ A beginner-to-intermediate music production course for one learner with no prior
 production knowledge. By the end you can write, arrange, mix and export a complete track.
 
 - **Software:** Bitwig Studio **5.2.7**, **8-Track** edition. Every core lesson fits inside
-  8-Track's limits. Bitwig 6 material lives only in the optional module 10.
+  8-Track's limits. Bitwig 6 material lives only in the optional module 11.
 - **Format:** plain Markdown and YAML in this repo, published as a static site
   (MkDocs Material) with interactive quizzes and flashcards generated from the YAML.
 

@@ -341,3 +341,76 @@ terms:
       A drum pattern built around a syncopated kick and snare instead of four on the
       floor. Originally sampled from funk drum breaks; the basis of drum and bass.
     module: 03-rhythm-and-drums
+  - term: Genre
+    definition: >
+      A family of music that shares a sound and a feel, such as house, lo-fi hip hop or
+      synthwave. Mostly defined by tempo, drum pattern, bass pattern and typical sounds.
+    module: 10-genre-tracks
+  - term: Bassline
+    aliases: [bass]
+    definition: >
+      The low part of a song that connects the drums to the harmony. It usually plays the
+      root note of each chord.
+    module: 10-genre-tracks
+  - term: Root note
+    aliases: [root]
+    definition: >
+      The note a chord is named after and built on. The root of a C major chord is C.
+    module: 10-genre-tracks
+  - term: Chord progression
+    definition: >
+      A short sequence of chords that repeats, often one chord per bar for four bars.
+    module: 10-genre-tracks
+  - term: Pad
+    definition: >
+      A soft, sustained sound that holds chords for a long time and fills the background of
+      a track.
+    module: 10-genre-tracks
+  - term: Stab
+    aliases: [stabs, chord stab]
+    definition: >
+      A chord played as one short, punchy hit. Stabs add rhythm, especially in house.
+    module: 10-genre-tracks
+  - term: Lead
+    definition: >
+      The main melody of a track, the part a listener would hum.
+    module: 10-genre-tracks
+  - term: Hook
+    definition: >
+      A short, catchy musical idea that repeats, often only one or two bars long.
+    module: 10-genre-tracks
+  - term: Riff
+    definition: >
+      A short pattern of notes that repeats, under or around the lead.
+    module: 10-genre-tracks
+  - term: Arpeggio
+    aliases: [arp]
+    definition: >
+      The notes of a chord played one after another instead of all at once.
+    module: 10-genre-tracks
+  - term: Arpeggiator
+    definition: >
+      A Bitwig note effect that turns held chords into arpeggios, in time with the project.
+    module: 10-genre-tracks
+  - term: Call and response
+    definition: >
+      A melody pattern where one phrase "asks" and the next one "answers" with a variation,
+      like a conversation.
+    module: 10-genre-tracks
+  - term: Vocal chop
+    aliases: [vocal chops, chops]
+    definition: >
+      A short slice of a recorded voice, replayed at new pitches and rhythms like an
+      instrument. Adds a human sound without lyrics.
+    module: 10-genre-tracks
+  - term: Sampler
+    definition: >
+      A Bitwig instrument that plays back a piece of audio from the keyboard. In 8-Track,
+      dragging audio onto an instrument track's empty Device panel creates one.
+    module: 10-genre-tracks
+  - term: "808"
+    aliases: [808 bass]
+    definition: >
+      A deep, booming bass sound named after the Roland TR-808 drum machine's long kick.
+      Common in trap, where it plays long notes that start with the kick.
+    module: 10-genre-tracks

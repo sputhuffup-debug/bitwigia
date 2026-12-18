@@ -9,7 +9,7 @@ bitwig_version: "5.2.7"
 edition: 8-Track
 capstone: >
   Write and export one complete 2 to 3 minute track using only skills
-  from modules 01 to 09.
+  from modules 01 to 10.
 modules:
   - id: 01-daw-basics
     title: Finding Your Way Around Bitwig
@@ -47,7 +47,11 @@ modules:
     title: Mixing and Export
     outcome: Balance a mix within 8 tracks and export a finished track
     status: planned
-  - id: 10-moving-to-bitwig-6
+  - id: 10-genre-tracks
+    title: Building Tracks in Three Genres
+    outcome: Build instrumental house, lo-fi and synthwave tracks from scratch, with vocal chops
+    status: draft
+  - id: 11-moving-to-bitwig-6
     title: (Optional) Moving to Bitwig 6
     outcome: Automation Mode, automation clips, Clip Aliases, key signature
     status: planned
