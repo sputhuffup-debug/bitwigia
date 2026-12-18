@@ -197,7 +197,8 @@ harmless. Let go and try a single click.
 2. The first time you save, Bitwig asks for a name and a place. Name it `Module 01 Tour`.
 3. Look at the project's tab at the top left of the window. An asterisk (`*`) after the name
    means there are unsaved changes. After saving, it disappears.
-4. Close the project with the small **x** on its tab.
+4. Close the project: open the **File** menu and choose **Close** (**Ctrl+W**). The
+   Dashboard opens.
 5. In the Dashboard, open **Recent Projects** and double-click `Module 01 Tour`.
 
 ![The project saved and reopened](images/05-saved-project.png)

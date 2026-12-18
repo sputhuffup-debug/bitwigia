@@ -32,10 +32,10 @@ shots:
     frame: Full Bitwig window
     annotate: Highlight the track header and the track name field in the Inspector
   - file: 05-saved-project.png
-    status: todo
+    status: captured
     setup: >
       Project saved as "Module 01 Tour" with four instrument tracks named Drums, Bass,
-      Chords, Melody, then closed and reopened from Dashboard > Recent Projects. No
+      Chords, Melody, then closed (File > Close) and reopened from Dashboard > Recent Projects. No
       asterisk on the project tab.
     frame: Full Bitwig window
     annotate: Highlight the project tab (name with no asterisk)
