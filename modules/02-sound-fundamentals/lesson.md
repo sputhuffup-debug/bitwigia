@@ -19,9 +19,9 @@ edition: 8-Track
 
 ## Why this matters
 
-Every choice you make in a mix is about volume, pitch or position. If you know what those
-words mean, the controls in Bitwig stop being mysterious. This module gives you the plain
-facts, then lets you hear each one with a test tone.
+Every move you make in a mix comes down to three things: how loud, how high or low, and
+where it sits. Once you can hear those, Bitwig's knobs stop being mysterious. This module
+gives you just enough background, then lets you hear each idea with a test tone.
 
 ## Concepts
 
@@ -34,6 +34,8 @@ When we draw sound, we draw a **waveform**: a line that goes up and down over ti
 "air pushed", down is "air pulled". The rest of this lesson is about what the shape of that
 line tells you.
 
+![Sine, triangle, square and saw: four wave shapes](figures/waveshapes.svg)
+
 ### Loudness and decibels
 
 The **amplitude** of a wave is how far it swings up and down. A bigger swing sounds louder.
@@ -44,6 +46,13 @@ Loudness is measured in **decibels**, written **dB**. Two things to know:
   "a bit louder than before".
 - A change of about 1 dB is hard to notice. A change of 6 dB is clear. A change of 10 dB
   sounds roughly twice as loud.
+
+![The same wave, quiet and loud](figures/loud-quiet.svg)
+
+!!! flavor "How loudness feels"
+    Louder sounds feel closer, bigger and more exciting. Quieter sounds sit back and let
+    others shine. That is why your ears get fooled: when you compare two versions, the
+    louder one almost always seems "better". Match volumes before you judge.
 
 On a track's volume fader, 0 dB means "leave the volume as it is". Negative numbers turn
 the track down. Positive numbers turn it up.
@@ -59,6 +68,13 @@ off flat. This is called **clipping**, and it sounds harsh and crackly.
 
 **Headroom** is the space you leave between your loudest moments and that ceiling. Leaving a
 few dB of headroom keeps your music clean.
+
+![A clean wave and a clipped one](figures/clipping.svg)
+
+!!! flavor "Clipping on purpose?"
+    Hard digital clipping on the master just sounds broken. But a *little* clipping or
+    saturation on a single drum can add crunch and attitude. Do it on a track, on purpose,
+    never by accident on the master.
 
 ### Frequency and pitch
 
@@ -76,6 +92,13 @@ do not worry if you cannot hear the highest tones.
 Producers often split this range into three rough bands: lows (bass), mids and highs
 (treble). You will use these words all the time when mixing.
 
+![A low, slow wave and a high, fast one](figures/low-high.svg)
+
+!!! flavor "Where the feelings live"
+    - *Lows* are the boom and weight: kick drums, bass, the rumble you feel in your chest.
+    - *Mids* are the body and the character: voices, guitars, keys, the crack of a snare.
+    - *Highs* are the air and sparkle: hi-hats, breath, shimmer, the "tss" of a cymbal.
+
 ### Octaves
 
 When you double a frequency, the pitch goes up one **octave**. It sounds like "the same
@@ -90,6 +113,11 @@ smooth and plain, like a tuning fork.
 Real instruments are richer. Along with the main frequency they contain quieter, higher
 frequencies called **harmonics**. The mix of harmonics is what makes a piano sound different
 from a violin playing the same note.
+
+![A pure sine and a wave rich in harmonics](figures/harmonics.svg)
+
+More harmonics sound brighter, buzzier and more present. Fewer sound softer, rounder and
+further away. You will use this idea all the time with synths and EQ.
 
 ### Stereo and panning
 
@@ -137,8 +165,8 @@ with it. You will choose a sample rate and bit depth again when you export in mo
 ### 2. Add a Test Tone
 
 1. Create a new project. Select the audio track that comes with it by clicking its header.
-2. Show the Device panel (press **D**, or click its footer icon).
-3. Click the **+** (Add Device) button in the Device panel. The Pop-up Browser opens.
+2. Show the Device panel: press **D** or click :bw-device-panel: in the footer.
+3. Click :bw-add-device: in the Device panel. The Pop-up Browser opens.
    Usually you can just start typing to search.
 4. Type `Test Tone`. Click the **Test Tone** result, then press **Enter** (or click **OK**)
    to add it to the track.
@@ -200,6 +228,18 @@ the list.
 5. Stop playback.
 
 ![Master meter close to clipping, with the peak hold readout](images/04-master-meter.png)
+
+!!! play "Play around"
+    - *Find your range.* Sweep a sine from 20 Hz up to 20 kHz. Where does it disappear
+      at the bottom and the top? Everyone's ears are different.
+    - *Feel the sub.* Play a sine at 50 Hz on headphones. You may feel it more than hear
+      it. That is the zone where kick and bass weight lives.
+    - *Shape swap.* At 110 Hz, flip between Sine, Tri, Square and Saw Up. Describe each in
+      one word: smooth, soft, hollow, buzzy?
+    - *Annoying zone.* Sweep slowly between 2 and 5 kHz. Some spots feel piercing. Ears are
+      extra sensitive there, which is why harsh mixes hurt.
+    - *Pan dance.* Drag the pan slider slowly back and forth while you listen with your
+      eyes closed.
 
 ## Common mistakes
 

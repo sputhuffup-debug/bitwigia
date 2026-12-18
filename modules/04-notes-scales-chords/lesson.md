@@ -1,0 +1,291 @@
+---
+id: 04-notes-scales-chords
+title: Notes, Scales and Chords
+duration_minutes: 75
+prerequisites: [01-daw-basics, 02-sound-fundamentals, 03-rhythm-and-drums]
+objectives:
+  - Find any note on the keyboard and in Bitwig's piano roll
+  - Pick notes from a scale so a part always fits the song
+  - Build major and minor chords and hear why they feel happy or sad
+  - Write a chord progression and hear how chords create tension and release
+  - Write a short melody using steps, leaps and question-and-answer phrases
+bitwig_version: "5.2.7"
+edition: 8-Track
+---
+
+<!-- Checked in Bitwig Studio 8-Track 5.2.7: the Detail Editor and Pen tool (key 3) from
+     module 03, the On-screen Keyboard button in the footer, Polymer presets in the
+     Electric Piano, Pad and Lead categories of the Pop-up Browser, and the Key Filter and
+     Note Transpose devices in the device list. -->
+
+## Why this matters
+
+You do not need to read sheet music to write good music. You need a map of the keyboard, a
+few safe sets of notes, and a feel for which notes pull against each other. This module gives
+you that map, with plenty of sounds to try along the way.
+
+## Concepts
+
+### The keyboard is a pattern that repeats
+
+There are only twelve **notes**. On a piano they repeat from left to right, each time a little
+higher.
+
+The white keys are named with letters: C, D, E, F, G, A, B. Then the next C starts the pattern
+again. The black keys sit between them and borrow a neighbour's name: the black key just above
+C is **C sharp** (C#), which is also **D flat** (Db). Same key, two names.
+
+![Twelve notes on the keyboard, then the pattern repeats](figures/keyboard-octave.svg)
+
+From one C to the next is an **octave**. Both Cs sound like "the same note", one higher.
+Bitwig numbers octaves, so you will see names like C2, C3 and C4. Bass usually lives
+around C1 to C2, chords around C3, and melodies around C4.
+
+The distance between two neighbouring keys, black or white, is a **semitone** (a half step).
+Two semitones make a **whole step**.
+
+### Scales: a safe set of notes
+
+A **scale** is a set of notes that sound good together. Pick a scale and use only its notes,
+and almost nothing you play will sound wrong.
+
+The **key** of a song is its home note plus its scale, such as "C major" or "A minor".
+
+*C major* is all the white keys, starting on C. It sounds bright, open and familiar: think
+nursery rhymes and big pop choruses.
+
+![The C major scale](figures/c-major-scale.svg)
+
+*A minor* uses exactly the same white keys, but treats A as home. It sounds darker, softer
+and moodier. Most of the dance, lo-fi and synthwave you hear sits in a minor key.
+
+![The A minor scale](figures/a-minor-scale.svg)
+
+The pattern of steps between the notes (W for whole, H for half) is what gives each scale its
+mood. You never need to memorise it: the white keys from C or from A do the work for you.
+
+The **pentatonic scale** keeps only five notes and drops the two that clash most easily. A
+minor pentatonic is A, C, D, E and G. It is almost impossible to play a wrong note with it,
+which makes it perfect for basslines, hooks and improvising.
+
+![A minor pentatonic](figures/a-minor-pentatonic.svg)
+
+!!! flavor "Major or minor?"
+    Same notes, different home. Hold A in the bass and noodle on the white keys: it feels like
+    a rainy night drive. Hold C in the bass and play the same notes: it turns into a sunny
+    morning. *Home note = mood.*
+
+### Chords: notes that ring together
+
+A **chord** is three or more notes played at the same time. The simplest chord is a
+**triad**: start on any note of the scale, skip one, take the next, skip one, take the next.
+On white keys that is "every other key".
+
+The bottom note is the **root**: the chord is named after it. The middle note is the
+**third**, and the top note is the **fifth**.
+
+The third decides the mood:
+
+- A **major chord** has a wide gap (four semitones) from root to third. It sounds bright and
+  settled. C major is C, E, G.
+- A **minor chord** has a narrower gap (three semitones). It sounds soft, sad or moody.
+  A minor is A, C, E.
+
+![C major and A minor triads](figures/triads.svg)
+
+Using only white keys, every triad you build is already in C major and A minor. The ones on
+C, F and G are major. The ones on D, E and A are minor. (The one on B is a tense odd one out;
+save it for later.)
+
+!!! flavor "Richer chords"
+    Add one more "skip a key" on top of a triad and you get a **seventh chord**: A, C, E, G is
+    Am7. Seventh chords sound jazzy, warm and a little wistful. That is the secret sauce of
+    lo-fi hip hop and neo-soul.
+
+### Consonance and dissonance
+
+Some notes blend when you play them together. Others rub. Neither is good or bad; they are
+the salt and the pepper of music.
+
+**Consonance** is the smooth, stable feeling of notes that blend. An octave, a fifth (C and
+G) and a major or minor third all sound sweet and at rest.
+
+**Dissonance** is the crunchy, restless feeling of notes that rub. Two neighbouring keys
+(C and C#) or the "devil's interval", the **tritone** (C and F#), make the air wobble.
+
+![Two notes that blend vs two that rub](figures/consonance.svg)
+
+You can see why in the picture: blending notes make a steady, repeating wave. Rubbing notes
+make a wave that wobbles in and out. Your ear hears that wobble as tension.
+
+![From sweet to spicy](figures/tension-meter.svg)
+
+Dissonance is not a mistake. It is how music creates **tension**, the feeling that something
+needs to happen next. When the rub resolves into a blend, you feel *release*. A song is a
+string of small tensions and releases.
+
+Some classic tension-and-release moves to try:
+
+- *Sus to major.* Play C, F, G (a "suspended" chord, Csus4). The F leans on the E. Let it
+  fall to E and the chord sighs home to C major.
+- *The leading note.* In C major, B pulls hard up to C. End a melody on B and it feels
+  unfinished; step up to C and it lands.
+- *The half-step crunch.* Play E and F together for a moment in a pad, then drop the F.
+  Instant cinematic drama.
+
+![Csus4 resolving to C](figures/sus-resolve.svg)
+
+!!! flavor "Spice levels"
+    One rubbing note in a chord adds colour (think dreamy, film score). Two or three at once
+    sounds like a horror movie. Add dissonance a little at a time and let it resolve.
+
+### Chord progressions
+
+A **chord progression** is a short list of chords that repeats, usually one chord per bar for
+four bars.
+
+Musicians number chords by their place in the scale with Roman numerals: I is the chord on
+the first note, IV on the fourth, V on the fifth. Capital letters are major chords and small
+letters are minor (vi is the minor chord on the sixth note). Numbers let you move a
+progression to any key: the feel stays the same.
+
+Some progressions to steal (all on white keys):
+
+| Name | In C major / A minor | Feel | Heard in |
+|------|----------------------|------|----------|
+| The pop four | C - G - Am - F (I - V - vi - IV) | uplifting, anthemic | countless pop and EDM choruses |
+| The sad four | Am - F - C - G (vi - IV - I - V) | emotional, yearning | ballads, melodic house |
+| Minor drive | Am - G - F - G | driving, determined | synthwave, rock |
+| Epic minor | Am - F - G - Em | heroic, cinematic | trailers, trance |
+| Two-chord vamp | Am - G, or Dm - Am | hypnotic, groovy | house, funk |
+| Jazzy lo-fi | Fmaj7 - Em7 - Dm7 - Cmaj7 | warm, nostalgic | lo-fi hip hop |
+
+![The pop four in C](figures/progression-pop.svg)
+
+Each chord has a job:
+
+- The I chord (C) is *home*: rested, finished.
+- The V chord (G) is *lift*: it wants to go back home.
+- The IV chord (F) is *open*: a step away, hopeful.
+- The vi chord (Am) is *ache*: home's sad twin.
+
+Ending a section on V leaves the listener hanging. Ending on I closes the door.
+
+### Melody
+
+A **melody** is a line of single notes that you could hum. Good melodies are simple. Four
+ideas go a long way:
+
+- *Steps and leaps.* Moving to the next note in the scale is a **step**: smooth and easy to
+  sing. Jumping further is a **leap**: dramatic. Mostly steps, with the odd leap for a big
+  moment, is the classic recipe.
+- *Repetition.* Repeat a short idea, then change it a little. Listeners love to recognise
+  something, then be surprised.
+- *Question and answer.* Bar 1 asks and ends on an unsettled note. Bar 2 answers and ends on
+  the home note.
+- *Land on chord notes.* Long notes and the first note of a bar sound best on a note of the
+  chord underneath. Short passing notes in between can be anything from the scale.
+
+![Steps and leaps](figures/melody-steps-leaps.svg)
+
+![Question and answer](figures/melody-question-answer.svg)
+
+## Walkthrough
+
+### 1. Set up a keys sound
+
+1. Create a new project. Rename the instrument track `Keys`.
+2. Show the Device panel with :bw-device-panel:. Click :bw-add-device: to open the Pop-up
+   Browser.
+3. Type `Polymer`. In the categories on the left, click **Electric Piano** and pick any
+   preset. Press **Enter**.
+4. Click :bw-keyboard: at the right end of the footer to show the On-screen Keyboard. Click its
+   keys to hear notes.
+   <!-- VERIFY: whether the On-screen Keyboard can be played with the computer keyboard, and which keys -->
+
+### 2. Find the notes in the piano roll
+
+1. Double-click in the Keys track's lane in the Arranger to make a clip, then double-click the
+   clip to open it in :bw-detail-editor:.
+2. Along the left edge of the Detail Editor is a piano keyboard turned on its side. Low notes
+   are at the bottom, high notes at the top. Each row is one note.
+3. Scroll up and down to find C3. Hover the keys at the left edge to see their names.
+4. Press **3** for :bw-pen-tool: and click to draw notes. Press **1** for :bw-pointer: when you
+   are done.
+
+### 3. Play a scale
+
+1. Draw the C major scale up from C3: C, D, E, F, G, A, B, C4, one note per beat.
+2. Loop the clip and listen. It should sound like "do re mi".
+3. Now drag the whole run down so it starts on A2 and climbs the white keys to A3. Same keys,
+   darker mood.
+
+### 4. Build chords
+
+1. Make a new four-bar clip. In bar 1, draw C3, E3 and G3, stacked, each one bar long. That
+   is C major.
+2. In bar 2, draw A2, C3 and E3: A minor. Listen to the change in mood.
+3. Fill bars 3 and 4 with F (F2, A2, C3) and G (G2, B2, D3).
+4. Loop it. You just wrote C - Am - F - G, one of the most-used progressions there is.
+
+![The chords C, Am, F and G drawn in the piano roll](images/01-chords-piano-roll.png)
+
+### 5. Add a bass line
+
+1. Add a second instrument track named `Bass` with a Polymer bass preset.
+2. Make a four-bar clip. Draw one long root note per bar, an octave or two below the chords:
+   C, A, F, G.
+3. Listen to chords and bass together. The bass makes each chord feel grounded.
+
+### 6. Write a melody
+
+1. Add a third instrument track named `Lead` with a Polymer **Lead** preset.
+2. Using only white keys between A3 and E4, write a two-bar question that ends on D.
+3. Write a two-bar answer that ends on C or A.
+4. Check the first note of each bar against the chord underneath. If it clashes, move it to
+   the nearest chord note.
+
+!!! play "Play around"
+    - **Swap the home.** Move your chord clip so the progression starts on Am instead of C:
+      Am - F - C - G. Same chords, sadder story.
+    - **Add a seventh.** Put a fourth note on each chord (skip one more white key). Hear it go
+      soft and jazzy.
+    - **Sus it.** In the G chord, swap the B for C (G, C, D) for the first half of the bar,
+      then back to B. Feel the tension and release.
+    - **Crunch.** In a long pad chord, add the note one semitone above the root for a beat,
+      then remove it. Spooky.
+    - **Pentatonic jam.** Draw random notes using only A, C, D, E and G over the chords. It
+      all fits.
+    - **Wrong on purpose.** Add a black key to your melody on a short note, then step to a
+      white key. Jazz players call this a passing note.
+
+!!! tip "Two helper devices"
+    8-Track includes **Note Transpose**, which shifts every note on a track up or down, and
+    **Key Filter**, which keeps notes inside a set of keys. Put them before the instrument to
+    try a progression in a new key or to keep a jam in scale.
+    <!-- VERIFY: Key Filter and Note Transpose controls (names of the key/scale and transpose settings) -->
+
+## Common mistakes
+
+- **Bass too high, chords too low.** Keep the bass in its own space, roughly C1 to C2, and
+  chords around C3. If they overlap, the low end gets muddy.
+- **Melody fighting the chords.** Long melody notes on a note that rubs with the chord sound
+  like a mistake. Land long notes on chord notes.
+- **Too many notes.** A melody with a note on every step has no room to breathe. Leave gaps.
+- **Never resolving.** Tension is great, but if nothing ever lands, the music feels lost.
+  End sections on the home chord.
+- **Mixing scales by accident.** Stick to white keys until your ear can tell when a black key
+  works.
+
+## Recap
+
+- There are twelve notes that repeat every octave. White keys are named C to B, black keys
+  borrow a neighbour's name.
+- A scale is a safe set of notes. C major and A minor share the white keys; the home note sets
+  the mood.
+- A triad stacks every other note: root, third, fifth. The third makes it major (bright) or
+  minor (moody).
+- Consonance blends, dissonance rubs. Tension that resolves into release is what makes music
+  move.
+- Progressions such as C - G - Am - F give each chord a job, and good melodies use steps, a few
+  leaps and question-and-answer phrases.

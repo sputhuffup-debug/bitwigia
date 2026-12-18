@@ -62,6 +62,12 @@ The same chords can be played in very different ways:
 - A **pad** holds each chord for a long time with a soft, smooth sound. It fills space.
 - A **stab** plays the chord as one short, punchy hit. It adds rhythm.
 
+!!! flavor "Same chords, different mood"
+    - *Long pad:* dreamy, floating, emotional. The chords become a cloud.
+    - *Short stab:* bouncy and danceable. The chords become part of the groove.
+    - *Arpeggio:* restless and sparkly. The chords become motion.
+    - *Muffled keys:* warm and nostalgic, like a record from another room.
+
 ### Leads, hooks and arpeggios
 
 The **lead** is the main melody, the part you would hum. A **hook** is a short, catchy idea
@@ -81,6 +87,14 @@ oldest tricks in music.
 A **vocal chop** is a tiny slice of a recorded voice, used like an instrument. You record a
 syllable such as "ooh" or "ah", cut it into short pieces, and play the pieces back at new
 pitches and rhythms. Chops add a human sound without any lyrics.
+
+!!! flavor "What makes a genre feel like itself"
+    - *House* feels bright and bouncy: open hats on the off-beat, bass between the kicks.
+    - *Lo-fi* feels warm and lazy: slow tempo, swung drums, muffled keys, a little dust.
+    - *Synthwave* feels big and nostalgic: roomy snares, octave basses, wide pads.
+
+    Change one of those ingredients and the genre starts to drift. That is how new styles
+    are born.
 
 In Bitwig you play chops with **Sampler**, an instrument that plays back a piece of audio. A
 key in the middle of the keyboard plays the sound at its original pitch. Higher keys play it
@@ -329,15 +343,13 @@ You need a microphone for this section. A headset or laptop microphone is fine. 
 none, use one of Bitwig's **Vocal Drum-Percussion** samples instead: search for `vocal` in the
 Browser and skip to step 4.
 
-1. Add an audio track named `Vox`. Arm it for recording with the record button in its track
-   header. With the track selected, the Inspector shows its input near the bottom
+1. Add an audio track named `Vox`. Arm it for recording with :bw-arm: in its track header. With the track selected, the Inspector shows its input near the bottom
    (**Stereo In** by default). Make sure it is the input your microphone is connected to.
-2. Press the transport's record button. Sing or hum a few long, steady sounds with no words:
+2. Press :bw-record: in the transport. Sing or hum a few long, steady sounds with no words:
    "ooh", "ah", "mm". Hold each one for about a bar, at different pitches. Stop recording.
-3. Open the recording in the Detail Editor. Right-click an empty spot and choose the
-   **Knife** tool from the row of tools at the top of the menu. Click inside the audio to cut
-   it into short pieces, each about one beat long. Switch back to the Pointer tool (press
-   **1**).
+3. Open the recording in :bw-detail-editor:. Right-click an empty spot and choose
+   :bw-knife-tool: from the row of tools at the top of the menu. Click inside the audio to cut
+   it into short pieces, each about one beat long. Switch back to :bw-pointer: (press **1**).
 4. Add an instrument track named `Chops`. Show its Device panel. Drag your favourite piece
    from the Arranger into the empty Device panel. Bitwig creates a **Sampler** with that
    piece loaded.
@@ -355,6 +367,15 @@ Browser and skip to step 4.
 ![A vocal chop loaded in Sampler on an instrument track](images/04-vocal-chop-sampler.png)
 
 ![The Pitch buttons for a single audio event in the Inspector](images/05-event-pitch.png)
+
+!!! play "Play around"
+    - *Genre swap.* Take the house project, drop the tempo to 85 and swap in the boom bap
+      beat. Keep the chords. Is it lo-fi now?
+    - *Steal the bass.* Put the synthwave octave bass under the house track. Disco!
+    - *Chop the lead.* Replace the lead in any track with vocal chops playing the same notes.
+    - *Strip it back.* Mute everything except bass and drums. Is the groove still there?
+      If not, fix the groove before adding more.
+    - *Make a hybrid.* Lo-fi chords, house drums, synthwave arp. Name your new genre.
 
 ## Common mistakes
 

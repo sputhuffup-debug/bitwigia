@@ -86,7 +86,7 @@ have any.
 
 Every lesson should also have at least one `!!! flavor "..."` box (what a move does to the
 sound: more snap, more boom, more air) and one `!!! play "..."` box (things to tweak and
-listen to). The validator warns when either is missing. Write by feel: describe what a
+listen to). The validator fails a lesson that is missing either. Write by feel: describe what a
 control does to the sound rather than the science behind it.
 
 ### Bitwig UI icons (`icons/`)

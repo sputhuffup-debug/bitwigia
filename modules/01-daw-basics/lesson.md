@@ -102,6 +102,16 @@ right during playback. Bitwig calls it the Global Playhead.
 
 The **metronome** is a click that sounds on every beat. It helps you hear the tempo.
 
+!!! flavor "How tempo feels"
+    The same beat changes mood completely with tempo.
+
+    - *70 to 90 BPM:* laid back and heavy. Hip-hop and lo-fi live here.
+    - *110 to 130 BPM:* the body starts to move. Pop, house and disco.
+    - *140 to 175 BPM:* urgent and driving. Dubstep, trap (felt at half speed) and
+      drum and bass.
+
+    Speed it up and a song feels more excited. Slow it down and it feels heavier and dreamier.
+
 ## Walkthrough
 
 ### 1. Open a new project
@@ -126,11 +136,11 @@ very top of the window.
    are the tempo and the metronome button.
 3. Find the **footer** at the very bottom. Hover over each small icon. The footer tells you
    what it is.
-4. Click the **i** icon in the footer to show or hide the **Inspector**. You can also press
+4. Click :bw-inspector: (the **i** icon) in the footer to show or hide the Inspector. You can also press
    **I**.
-5. Click the magnifying glass icon at the right end of the footer to show or hide the
-   **Browser**.
-6. Click the Device panel icon (a rounded box) to show the **Device panel**. You can also
+5. Click :bw-browser-panel: (the magnifying glass at the right end of the footer) to show
+   or hide the Browser.
+6. Click :bw-device-panel: (a rounded box) to show the Device panel. You can also
    press **D**.
 
 ![The footer: panel icons on the left, the Browser's magnifying glass on the right](images/07-footer.png)
@@ -171,17 +181,17 @@ You can also right-click the empty space below the track headers and choose
 2. Click its header to select it.
 3. Press **Delete** or **Backspace**. You can also right-click the header and click the
    **DELETE** button in the row of icons at the top of the menu.
-4. Made a mistake? Click the **Undo** button, the curved arrow just right of the **Edit**
+4. Made a mistake? Click :bw-undo:, the curved arrow just right of the **Edit**
    button at the top of the window. Or press **Ctrl+Z**. To redo, press **Ctrl+Shift+Z**.
    <!-- VERIFY: macOS equivalents of Ctrl+Z / Ctrl+Shift+Z (only checked on Windows) -->
 
 ### 6. Play and stop
 
-1. Turn on the metronome with its button in the transport: the small metronome icon to the
+1. Turn on :bw-metronome: in the transport: the small metronome icon to the
    right of the time display. When it is on, the icon lights up blue.
 2. Press the **Space bar**. Playback starts, the playhead moves right and you hear the click.
 3. Press the **Space bar** again to stop.
-4. Click the play button and then the stop button in the transport. They do the same thing
+4. Click :bw-play: and then :bw-stop: in the transport. They do the same thing
    as the Space bar.
 5. Click the stop button a second time while stopped. Bitwig jumps back to the start of the
    song.
@@ -199,6 +209,16 @@ harmless. Let go and try a single click.
 2. Click it and drag up or down. Or double-click it, type a new number such as `90` and
    press Enter.
 3. Play again. The metronome clicks more slowly.
+
+!!! play "Play around"
+    - *Tap along.* Play the metronome at 90, then 120, then 170 BPM and nod your head.
+      Which one feels like your kind of music?
+    - *Find a song's tempo.* Play a song you love and change Bitwig's tempo until the click
+      lines up with its beat.
+    - *Panel juggling.* Hide every panel with the footer icons, then bring them back one by
+      one. Notice what each one shows.
+    - *Undo spree.* Make five changes, then press Ctrl+Z five times. Nothing you do here is
+      permanent.
 
 ### 8. Save and reopen
 

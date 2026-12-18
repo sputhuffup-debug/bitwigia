@@ -1,0 +1,112 @@
+module: 05-synthesis-basics
+questions:
+  - id: q1
+    type: multiple_choice
+    objective: 1
+    question: You want a bright, buzzy lead with plenty of harmonics to filter. Which oscillator shape is the classic choice?
+    options:
+      - Saw
+      - Sine
+      - Triangle
+      - Noise only
+    answer: 0
+    explanation: >
+      A saw wave is packed with harmonics, so it sounds bright and bold and gives a filter
+      lots to work with. Sine and triangle are smooth and soft, and noise has no pitch.
+    difficulty: easy
+  - id: q2
+    type: multiple_choice
+    objective: 2
+    question: What happens when you lower the cutoff of a low-pass filter?
+    options:
+      - The sound gets darker and softer
+      - The sound gets higher in pitch
+      - The notes get longer
+      - The sound moves to the left speaker
+    answer: 0
+    explanation: >
+      A low-pass filter cuts the highs above the cutoff. Lowering the cutoff removes more of
+      the bright top end, so the sound gets darker, softer and further away. Pitch stays the
+      same.
+    difficulty: easy
+  - id: q3
+    type: true_false
+    objective: 2
+    question: Turning up resonance adds a singing or squelchy peak at the filter's cutoff.
+    answer: true
+    explanation: >
+      Resonance boosts the sound right at the cutoff point. A little gives a vocal edge, and
+      a lot gives the whistling squelch you hear in acid basslines when the cutoff moves.
+    difficulty: easy
+  - id: q4
+    type: multiple_choice
+    objective: 3
+    question: Which envelope settings make a short, snappy pluck?
+    options:
+      - Attack 0, short decay, sustain 0
+      - Slow attack, high sustain, long release
+      - Slow attack, sustain 0, long release
+      - Long decay, full sustain, long release
+    answer: 0
+    explanation: >
+      A pluck starts instantly (attack 0), falls quickly (short decay) and does not hold
+      while the key is down (sustain 0). Slow attacks and long releases make soft pads and
+      swells instead.
+    difficulty: medium
+  - id: q5
+    type: ordering
+    objective: 3
+    question: Put the four stages of an ADSR envelope in the order they happen.
+    options:
+      - Sustain
+      - Release
+      - Attack
+      - Decay
+    answer: [2, 3, 0, 1]
+    explanation: >
+      Attack is the fade-in when you press the key, decay is the fall after the peak, sustain
+      is the level while you hold the key, and release is the fade-out after you let go.
+    difficulty: easy
+  - id: q6
+    type: multiple_choice
+    objective: 4
+    question: You map an LFO to a filter's cutoff. What do you hear?
+    options:
+      - The tone sweeping brighter and darker on its own, like a wah or wobble
+      - The notes getting louder every bar
+      - The pitch sliding from note to note
+      - The sound switching between left and right
+    answer: 0
+    explanation: >
+      An LFO is a slow wave that moves a control up and down. On the cutoff it opens and
+      closes the filter by itself, which you hear as a sweep, wah or wobble depending on its
+      rate.
+    difficulty: medium
+  - id: q7
+    type: multiple_choice
+    objective: 4
+    question: What does glide (portamento) do?
+    options:
+      - Slides the pitch smoothly from one note to the next
+      - Makes every note fade in slowly
+      - Adds an octave-lower wave
+      - Stacks detuned copies of the sound
+    answer: 0
+    explanation: >
+      Glide makes the pitch slide between notes instead of jumping. It works best when notes
+      overlap, and it gives basses and leads a rubbery, vocal feel.
+    difficulty: easy
+  - id: q8
+    type: multiple_choice
+    objective: 5
+    question: Your bass notes blur into each other and the low end sounds muddy. Which change should help most?
+    options:
+      - Shorten the amp envelope's release
+      - Turn the resonance all the way up
+      - Lengthen the attack
+      - Add more detune
+    answer: 0
+    explanation: >
+      A long release lets each bass note ring on into the next, so they pile up and muddy the
+      low end. A short release lets each note stop cleanly, keeping the bass tight.
+    difficulty: medium

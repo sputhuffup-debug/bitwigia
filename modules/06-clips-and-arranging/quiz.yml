@@ -1,0 +1,95 @@
+module: 06-clips-and-arranging
+questions:
+  - id: q1
+    type: multiple_choice
+    objective: 1
+    question: What happens when you launch a scene in the Clip Launcher?
+    options:
+      - Every clip in that row starts together
+      - Only the clip on the selected track starts
+      - The Arranger jumps to bar 1
+      - The project switches to a new tempo
+    answer: 0
+    explanation: >
+      A scene is a whole row of slots across all tracks. Launching it starts every clip in the
+      row at once, which is why scenes work well as song sections like verse and drop.
+    difficulty: easy
+  - id: q2
+    type: multiple_choice
+    objective: 2
+    question: A track keeps playing its Launcher clip and ignores the clips you placed in the Arranger. What should you do?
+    options:
+      - Click the track's Switch playback to Arranger Timeline button
+      - Delete the track and make it again
+      - Raise the tempo
+      - Turn on the metronome
+    answer: 0
+    explanation: >
+      A track plays either its Launcher clip or the Arranger. The button at the right end of
+      the track's Launcher row switches it back to the Arranger Timeline.
+    difficulty: medium
+  - id: q3
+    type: ordering
+    objective: 3
+    question: Put these dance track sections in a typical order.
+    options:
+      - Drop
+      - Intro
+      - Build-up
+      - Breakdown
+    answer: [1, 2, 0, 3]
+    explanation: >
+      A dance track usually starts with an intro, raises tension in a build-up, pays it off in
+      the drop, then takes a breather in a breakdown before building again.
+    difficulty: easy
+  - id: q4
+    type: multiple_choice
+    objective: 4
+    question: Which is the simplest and strongest way to change the energy of a section?
+    options:
+      - Add or remove parts
+      - Change the project's sample rate
+      - Rename the tracks
+      - Change the time signature
+    answer: 0
+    explanation: >
+      Bringing parts in and taking them out is the backbone of arranging. Drums alone feel
+      sparse; drums, bass, chords and lead together feel huge, with no new material needed.
+    difficulty: easy
+  - id: q5
+    type: true_false
+    objective: 5
+    question: Removing the kick for the last bar before a drop can make the drop feel bigger.
+    answer: true
+    explanation: >
+      A drop-out creates contrast. A moment with less going on makes the return of the full
+      beat hit much harder than if everything just kept getting louder.
+    difficulty: easy
+  - id: q6
+    type: multiple_choice
+    objective: 5
+    question: You want a part's filter to open slowly across an 8-bar build every time the song plays. What do you use?
+    options:
+      - Automation on the filter cutoff
+      - A longer clip
+      - A new scene
+      - The metronome
+    answer: 0
+    explanation: >
+      Automation records a knob's movement on the timeline. Draw the cutoff rising across the
+      build in the track's automation lane and the sweep happens by itself on every playback.
+    difficulty: medium
+  - id: q7
+    type: multiple_choice
+    objective: 4
+    question: Your intro already has every part playing. What problem does that cause?
+    options:
+      - The drop has nowhere higher to go, so it feels flat
+      - The project will not save
+      - The tempo will drift
+      - The tracks will go out of tune
+    answer: 0
+    explanation: >
+      If everything plays from the start, there is no way to raise the energy later. Holding
+      parts back lets each new section feel like a step up.
+    difficulty: medium

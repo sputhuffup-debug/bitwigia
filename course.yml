@@ -26,27 +26,27 @@ modules:
   - id: 04-notes-scales-chords
     title: Notes, Scales and Chords
     outcome: Enough theory to write a bassline and chord progression
-    status: planned
+    status: draft
   - id: 05-synthesis-basics
     title: Synthesis Basics
     outcome: Shape a sound with oscillator, filter and envelope
-    status: planned
+    status: draft
   - id: 06-clips-and-arranging
     title: Clip Launcher and Arranging
     outcome: Sketch in clips, then arrange into a full song structure
-    status: planned
+    status: draft
   - id: 07-audio-and-sampling
     title: Audio and Sampling
     outcome: Record or import audio, edit it, and use Sampler
-    status: planned
+    status: draft
   - id: 08-effects-and-modulation
     title: Effects and Modulation
     outcome: Use EQ, compression, reverb, delay and Bitwig modulators
-    status: planned
+    status: draft
   - id: 09-mixing-and-export
     title: Mixing and Export
     outcome: Balance a mix within 8 tracks and export a finished track
-    status: planned
+    status: draft
   - id: 10-genre-tracks
     title: Building Tracks in Three Genres
     outcome: Build instrumental house, lo-fi and synthwave tracks from scratch, with vocal chops

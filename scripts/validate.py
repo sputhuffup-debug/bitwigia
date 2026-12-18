@@ -193,7 +193,7 @@ BOLD = re.compile(r"\*\*([^*\n]+?)\*\*")
 VERIFY = re.compile(r"<!--\s*VERIFY:(.*?)-->", re.S)
 H2 = re.compile(r"^## +(.+?)\s*$", re.M)
 ICON = re.compile(r":bw-([a-z0-9-]+):")
-CALLOUTS = {"play": "a '!!! play' box with things to try", "flavor": "a '!!! flavor' box on how a move changes the sound"}
+CALLOUTS = {"play": "'!!! play' box with things to try", "flavor": "'!!! flavor' box on how a move changes the sound"}
 FILLER = {"correct", "correct.", "wrong", "wrong.", "yes", "no", "true", "false"}
 
 
@@ -382,7 +382,7 @@ def check_lesson(mod: dict, course, glossary: dict[str, str], report: Report):
 
     for kind, what in CALLOUTS.items():
         if not re.search(rf"^\s*!!! {kind}\b", body, re.M):
-            report.warn(where, f"needs at least one {what}")
+            report.error(where, f"needs at least one {what}")
 
     return front
 

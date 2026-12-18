@@ -1,0 +1,228 @@
+---
+id: 05-synthesis-basics
+title: Synthesis Basics
+duration_minutes: 75
+prerequisites: [02-sound-fundamentals, 04-notes-scales-chords]
+objectives:
+  - Choose an oscillator shape in Polymer to set the basic colour of a sound
+  - Use a low-pass filter's cutoff and resonance to make a sound brighter, darker or squelchier
+  - Shape how a note starts and ends with an ADSR envelope
+  - Add movement with an LFO modulator, detune and glide
+  - Build a bass, a pad, a pluck and a lead from Polymer's default sound
+bitwig_version: "5.2.7"
+edition: 8-Track
+---
+
+<!-- Checked in Bitwig Studio 8-Track 5.2.7: Polymer's sections (oscillator with Shape and
+     Sync, Sub with octave 0/-1/-2, Noise, filter with Drive, Key Tracking Amount, Cutoff
+     Modulation Amount, cutoff and Resonance, FEG, amp ADSR, Pitch, Glide, Out), its
+     oscillator menu (Sine, Triangle, Pulse, Sawtooth, Union, Phase-1, Swarm, Bite), filter
+     menu (Low-pass LD, Sallen-Key, SVF, Comb, Low-pass MG, XP, Vowels, Fizz), the default
+     Vibrato modulator, and adding an LFO modulator with the + slot and mapping it by
+     clicking its arrow and dragging a knob (status "LFO Mapped to Cutoff Frequency"). -->
+
+## Why this matters
+
+Presets are great, but the moment you can tweak them yourself, every sound becomes yours.
+Almost every synth in the world uses the same four building blocks. Learn them once in
+Polymer and you can find your way around any synth.
+
+## Concepts
+
+### What a synth does
+
+A **synthesizer** (synth for short) makes sound from scratch. Instead of playing back a
+recording, it builds a wave, shapes it and plays it whenever you press a key.
+
+Bitwig 8-Track's main synth is Polymer. It is laid out like a recipe, left to right:
+make a wave, filter it, shape its volume over time, send it out.
+
+![Polymer's sections, left to right](images/01-polymer-sections.png)
+
+### The oscillator: the raw colour
+
+The **oscillator** makes the raw wave. Its shape is the colour of the sound, before anything
+else happens.
+
+![Four basic shapes](figures/osc-shapes.svg)
+
+- A **sine wave** is smooth and pure. Great for deep sub bass and soft whistles.
+- A **triangle wave** is soft and hollow, like a flute or a gentle bass.
+- A **square wave** sounds hollow and woody, and very "video game". Its cousin, the pulse,
+  gets thinner and nasal as the shape narrows.
+- A **saw wave** is buzzy, bright and bold. It is the classic sound for leads, pads and big
+  basses, because it is packed with harmonics for a filter to carve.
+
+Polymer starts on an oscillator called *Union*, which blends saw, pulse and triangle with a
+little analog-style drift. You can switch to a plain Sine, Triangle, Pulse or Sawtooth, or
+to the fancier Phase-1, Swarm and Bite.
+
+Next to the oscillator are two helpers:
+
+- The **sub oscillator** adds a simple wave one or two octaves lower. It adds weight under
+  the main sound.
+- **Noise** adds a hiss. A little gives breath and air; a lot gives you wind, risers and
+  snare-like crunch.
+
+!!! flavor "Pick your raw colour"
+    - Want *warm and round*? Start with triangle or sine.
+    - Want *bright and cutting*? Saw.
+    - Want *retro and hollow*? Square.
+    - Want *fat and wide*? Swarm, which stacks several detuned saws at once.
+
+### The filter: the tone knob
+
+A **filter** removes part of the sound. The most useful one is the **low-pass filter**: it
+lets the lows pass and cuts the highs. Polymer starts on *Low-pass MG*, a warm, classic
+style low-pass.
+
+The big knob is the **cutoff**: where the filter starts cutting.
+
+- Turn the cutoff *down* and the sound gets darker, softer and further away.
+- Turn it *up* and the sound gets brighter, buzzier and closer.
+
+![A low-pass filter sanding off the edges](figures/filter.svg)
+
+**Resonance** boosts the sound right at the cutoff point. A little adds a vocal, singing
+edge. A lot adds a whistling squelch, the sound of acid bass.
+
+!!! flavor "Filter moves you will hear everywhere"
+    - *The build-up:* slowly open the cutoff over eight bars. Instant tension.
+    - *The underwater drop:* close the cutoff right down for a bar, then snap it open.
+    - *The acid squelch:* high resonance, cutoff moving up and down. Wet and rubbery.
+    - *Drive* (the small knob in the filter) adds grit and warmth as you push it.
+
+### The envelope: how a note starts and ends
+
+An **envelope** shapes how something changes over the life of a note. Polymer's main
+envelope controls volume and has four stages, called **ADSR**:
+
+- **Attack**: how fast the sound fades in after you press the key. Short = punchy click,
+  long = slow swell.
+- **Decay**: how fast it falls after the first peak.
+- **Sustain**: the level it holds at while you keep holding the key.
+- **Release**: how long it takes to fade out after you let go.
+
+![ADSR and two example shapes](figures/adsr.svg)
+
+Polymer also has a second envelope next to the filter, the **FEG** (filter envelope). It
+opens and closes the filter on every note. Its *Cutoff Modulation Amount* knob sets how far.
+A quick filter envelope on a bass gives it a "wow" or "bow" on every note.
+
+!!! flavor "Envelope recipes"
+    - *Pluck:* attack 0, short decay, sustain 0, short release. Snappy and percussive.
+    - *Pad:* slow attack, high sustain, long release. A soft cloud.
+    - *Punchy bass:* attack 0, medium decay, medium sustain, short release. Tight and
+      bouncy.
+    - *Swell:* very slow attack. The note sneaks in like a breath.
+
+### Movement: modulators, detune and glide
+
+A sound that never changes gets boring. Synths add movement in three main ways.
+
+A **modulator** is an invisible hand that turns a knob for you. The most common one is the
+**LFO** (low-frequency oscillator): a slow wave that moves a knob up and down, over and over.
+
+![An LFO moving the volume](figures/lfo.svg)
+
+- LFO on the *cutoff*: a wah-wah, wobble or slow sweep.
+- LFO on the *volume*: a pulsing tremolo.
+- LFO on the *pitch*: a gentle vibrato. Polymer already has a Vibrato modulator for this,
+  in the slot on its left.
+
+**Detune** plays copies of the sound slightly out of tune with each other. They shimmer and
+beat against each other, which makes the sound wider and fatter.
+
+![One voice vs three detuned voices](figures/unison.svg)
+
+**Glide** (also called portamento) makes the pitch slide from one note to the next instead
+of jumping. It is the secret of rubbery 80s and acid basslines.
+
+## Walkthrough
+
+### 1. Start from scratch
+
+1. Create a new project. Rename the instrument track `Synth`.
+2. Show :bw-device-panel:, click :bw-add-device:, type `Polymer`, select **Polymer** itself (not
+   a preset) and press **Enter**.
+3. Make a one-bar clip with a few long notes around C3, or play the :bw-keyboard:, and loop
+   it while you work.
+
+### 2. Change the oscillator
+
+1. Click the name at the top of the oscillator section (it says **Union**). A menu of
+   oscillators opens.
+2. Choose **Sawtooth**. Listen: buzzy and bright.
+3. Try **Sine**, **Triangle** and **Pulse**. Then go back to Sawtooth.
+4. Turn the **Shape** knob slowly. The sound changes colour without changing pitch.
+
+### 3. Filter it
+
+1. Turn the big cutoff knob in the filter section all the way down, then slowly up. Hear the
+   sound go from muffled to bright.
+2. Set it about halfway. Turn up the **Resonance** knob next to it. Then sweep the cutoff
+   again. Hear the squelch.
+3. Turn resonance back down a little so it is not piercing.
+
+### 4. Shape the envelope
+
+1. In the amp **ADSR** section on the right, turn **A** (attack) up. The notes now fade in.
+2. Turn it back to zero, then turn **S** (sustain) all the way down and **D** (decay) to
+   about a quarter. You have a pluck.
+3. Turn **R** (release) up. Each note now leaves a tail when you let go.
+
+### 5. Add an LFO
+
+1. Click the **+** in the empty modulator slot on Polymer's left edge. The Modulators browser
+   opens. Choose **LFO** and click **OK**.
+2. Click the small arrow at the bottom of the new LFO slot. It lights up: you are now
+   mapping.
+3. Drag the filter's cutoff knob up a little. A coloured ring appears around it: that is how
+   far the LFO will move it.
+4. Click the arrow again to finish. Play a long note: the cutoff now sweeps by itself.
+5. Click the LFO slot to see its controls. Turn its rate up for a fast wobble, down for a
+   slow sweep.
+
+### 6. Make four classic sounds
+
+Use the default Polymer each time (add a fresh one, or undo your changes).
+
+| Sound | Oscillator | Filter | Amp envelope | Extra |
+|-------|-----------|--------|--------------|-------|
+| **Deep bass** | Sine or Triangle, Sub up | Cutoff low | A 0, S high, R short | Play around C1 to C2 |
+| **Acid bass** | Sawtooth | Cutoff low, Resonance high | A 0, D short, S low | Glide up, FEG amount up |
+| **Soft pad** | Union or Swarm | Cutoff halfway | A slow, S high, R long | LFO slowly on cutoff |
+| **Pluck** | Sawtooth or Pulse | Cutoff mid, FEG amount up | A 0, D short, S 0 | Add Reverb after it |
+
+!!! play "Play around"
+    - **The filter sweep.** On a long saw chord, record yourself turning the cutoff from
+      closed to open over four bars.
+    - **Sub check.** Turn the Sub knob up on a bass and listen on headphones. Feel the weight
+      appear.
+    - **Noise breath.** Add a touch of Noise to a pad. It suddenly sounds more like air and
+      less like a machine.
+    - **Glide line.** Turn Glide up and draw overlapping notes in a bass clip. The pitch
+      slides between them.
+    - **Wobble speed.** Map an LFO to cutoff and try very slow (one sweep per bar) and fast
+      (a buzzy wobble). Same sound, totally different mood.
+    - **Swarm it.** Switch the oscillator to Swarm on a chord. Instant trance pad.
+
+## Common mistakes
+
+- **Huge resonance at high volume.** Resonance can whistle loudly. Turn it up slowly and keep
+  your speakers sensible.
+- **Everything bright.** If every synth has the cutoff wide open, the mix gets harsh. Darken
+  the parts that are not the star.
+- **Release too long on bass.** Long tails on bass notes blur into each other and muddy the
+  low end. Keep bass release short.
+- **Slow attack on rhythmic parts.** A slow attack makes plucks and basses lag behind the
+  beat. Keep attack near zero for anything that needs to hit on time.
+- **Changing ten things at once.** Move one knob, listen, then move the next.
+
+## Recap
+
+- The oscillator sets the raw colour: sine is pure, triangle soft, square hollow, saw buzzy.
+- A low-pass filter's cutoff makes the sound darker or brighter; resonance adds squelch.
+- The ADSR envelope decides how a note starts, holds and fades: plucks, pads and punchy
+  basses are just different envelope shapes.
+- Modulators such as an LFO, plus detune and glide, add movement and width.

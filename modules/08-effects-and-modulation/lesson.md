@@ -1,0 +1,238 @@
+---
+id: 08-effects-and-modulation
+title: Effects and Modulation
+duration_minutes: 90
+prerequisites: [02-sound-fundamentals, 05-synthesis-basics, 07-audio-and-sampling]
+objectives:
+  - Add effects to a track and change their order
+  - Use EQ to boost or cut the boom, body, bite and air of a sound
+  - Use compression to make a sound punchier and more even
+  - Add space with reverb and delay, on the track or through an FX track
+  - Add grit with distortion, and movement with modulators and sidechain ducking
+bitwig_version: "5.2.7"
+edition: 8-Track
+---
+
+<!-- Checked in Bitwig Studio 8-Track 5.2.7: double-clicking an effect in the Browser adds
+     it after the selected device; EQ-5 (five bands, Global Amount, Shift, Output);
+     Compressor (Input, Thresh, Ratio, Attack, Release, Output, Makeup); Distortion (Drive,
+     Symm., DC, Slew, Width, Wet Gain, Mix); Delay+ (Beats of delay grid, Blur amount,
+     Ducking, Width, Mix); Reverb (Room/Hall, Size, Pre-delay, Reverb time, Late Mix,
+     Width, Mix); the FX 1 track and the Sends knob in an audio track's Inspector; the
+     Modulators browser list (ADSR, Audio Sidechain, Button, Expressions, HW CV In, LFO,
+     Macro, Random, Steps, Vibrato); mapping an LFO by clicking its arrow and dragging a
+     knob. -->
+
+## Why this matters
+
+Effects are where a sound gets its personality. The same synth can be a warm, distant pad or
+an in-your-face lead depending on what you put after it. This module gives you the five
+effects you will use on nearly every track, and the ears to hear what each one does.
+
+## Concepts
+
+### Effects and the device chain
+
+An **audio effect** changes a sound that is already there. Effects sit in a track's
+**device chain** in the Device panel, after the instrument. Sound flows left to right, so
+order matters: distortion before reverb sounds very different from reverb before distortion.
+
+![A chain of EQ-5, Compressor, Distortion, Delay+ and Reverb](images/01-effects-chain.png)
+
+Most effects have a **dry/wet** control, called *Mix* on many Bitwig devices. Dry is the
+original sound, wet is the effect. Turn Mix down for a subtle touch.
+
+### EQ: the tone sculptor
+
+An **EQ** (equalizer) turns up or down parts of the sound, from low to high. Each part it
+controls is a **band**. Bitwig's *EQ-5* has five.
+
+Forget the numbers at first. Think in feelings:
+
+![The EQ map](figures/eq-map.svg)
+
+!!! flavor "Where the feelings live"
+    - *More boom:* boost the low end of a kick or bass.
+    - *Less mud:* cut a little in the low middle. Boxy, cardboard sounds clear right up.
+    - *More body:* boost the middle of vocals, keys or snares for warmth.
+    - *More snap and bite:* boost the upper middle of a snare, a kick's click or a lead.
+    - *More air:* boost the very top for sparkle and shimmer.
+    - *Calm harshness:* cut a little where a sound pokes your ears.
+
+Rule of thumb: cut more than you boost. Taking away what is wrong usually sounds better than
+piling on what is missing.
+
+### Compression: the glue and the punch
+
+A **compressor** turns down the loud moments of a sound, so the loud and quiet parts sit
+closer together. Then you can turn the whole thing back up. The result is denser, more even
+and often punchier.
+
+![A drum loop before and after compression](figures/compression.svg)
+
+Its main controls:
+
+- **Threshold**: how loud a sound must get before the compressor acts. Lower = more
+  squashing.
+- **Ratio**: how hard it pushes down. 2:1 is gentle, 8:1 is strong.
+- The attack control sets how quickly it grabs the sound, and the release control how quickly
+  it lets go.
+- Makeup or Output turns the result back up.
+
+!!! flavor "Compression moves"
+    - *More punch on drums:* slower attack (lets the front of each hit through), fast
+      release. The snap jumps out.
+    - *Smoother vocals or bass:* fast attack, medium ratio. Everything sits steady.
+    - *Glue a group:* gentle ratio, just a few dB of squash on the whole mix. It sounds more
+      "together".
+    - *Too much:* everything sounds flat and lifeless. Back the threshold off.
+
+### Space: reverb and delay
+
+**Reverb** is the sound of a room. It adds a soft tail of reflections after a sound, from a
+small room to a huge hall. **Delay** repeats the sound as echoes, each one quieter.
+
+![Dry, reverb and delay](figures/reverb-delay.svg)
+
+!!! flavor "Space recipes"
+    - *Further away:* more reverb, less dry. The sound steps back in the mix.
+    - *Closer, upfront:* little or no reverb.
+    - *Big snare:* a short, bright reverb on the snare: 80s arena.
+    - *Dub throws:* a delay on the last word or chop of a phrase only, with lots of
+      feedback. Echo, echo, echo.
+    - *Rhythmic glue:* a delay timed to the beat (1/8 or dotted 1/8) on plucks and
+      arpeggios.
+
+### Send effects and FX tracks
+
+You can put a reverb on every track, or share one. An **FX track** is a track that holds an
+effect such as a reverb. Each track has a **send** knob that sends some of its sound to the
+FX track. One reverb, many tracks, all sounding like they are in the same room. Your new
+projects already have one, called FX 1.
+
+### Distortion and grit
+
+**Distortion** squashes the shape of the wave, adding new harmonics. A little sounds warm and
+thick; a lot sounds fuzzy and aggressive. **Bit crushing** (Bitwig's *Bit-8*) lowers the
+digital quality on purpose for lo-fi, retro grit.
+
+![Four flavours of dirt](figures/distortion.svg)
+
+!!! flavor "Dirt to taste"
+    - *Warmth on bass:* a touch of distortion with the Mix down. The bass suddenly cuts
+      through on small speakers.
+    - *Aggro lead:* drive high, then EQ off the harsh top.
+    - *Lo-fi drums:* Bit-8 on the drum track, mixed in gently.
+
+### Modulation and sidechain
+
+From module 05 you know modulators: invisible hands that move knobs. Any device can have
+them, not just synths. An LFO on a Filter effect gives a wah. An LFO on a Delay's mix makes
+echoes come and go.
+
+8-Track includes these modulators: ADSR, Audio Sidechain, Button, Expressions, HW CV In, LFO,
+Macro, Random, Steps and Vibrato.
+
+**Sidechain** means one sound controls an effect on another. The classic use: every time the
+kick hits, the bass (or the pads) duck down for a moment, then swell back. It clears room for
+the kick and creates the famous dance-music "pump".
+
+![Sidechain pump](figures/sidechain.svg)
+
+## Walkthrough
+
+### 1. Build a chain
+
+1. Open a project with a drum loop, a bass and a pad (from earlier modules), or make one.
+2. Select the pad track and show :bw-device-panel:.
+3. In :bw-browser-panel:, double-click **EQ-5**. It is added after the selected device. Then
+   double-click **Compressor**, **Delay+** and **Reverb**.
+4. Drag a device by its name to move it to a new place in the chain.
+   <!-- VERIFY: dragging a device by its title reorders the chain -->
+
+### 2. EQ by ear
+
+1. On the EQ-5, drag a band's point up high and sweep it left and right. Listen for the
+   boom, the mud, the bite and the air.
+2. When you find something ugly, drag the point down to cut it instead.
+3. Drag the point back to the middle line to reset that band.
+
+### 3. Compress the drums
+
+1. On the drum track, add **Compressor**.
+2. Lower **Thresh** until the meter shows it pushing the loudest hits down.
+3. Raise **Ratio** to about 4:1. Turn the **Attack** knob up a little so the front of each
+   hit gets through.
+4. Click **Makeup** (or raise **Output**) to bring the level back. Switch the compressor off
+   and on to compare.
+
+### 4. Add space
+
+1. On the pad, set Reverb to **Hall**, raise **Size** and the **Reverb time** knob. Lower the
+   device's **Mix** until it sits behind the dry sound.
+2. On Delay+, click a value in the **Beats of delay** grid to choose how far apart the echoes
+   are. Lower its **Mix**.
+3. Now try a shared reverb: put a Reverb on the **FX 1** track at full Mix. On the drum
+   track, open :bw-inspector: and turn up its **Sends** knob for FX 1. The drums join the same
+   room.
+
+### 5. Add grit
+
+1. On the bass, add **Distortion**. Raise **Drive** until it growls, then pull **Mix** down
+   until it is just warm.
+2. On the drums, try **Bit-8** and listen to the lo-fi crunch.
+
+### 6. Move it with modulators
+
+1. On the pad's Polymer (or any device), click the **+** in a modulator slot and add an
+   **LFO**.
+2. Click the LFO's arrow and drag the knob you want it to move. Click the arrow again.
+
+    ![The LFO mapped to Polymer's filter cutoff](images/05-lfo-mapping.png)
+
+3. Try mapping it to the Reverb's Mix or the Delay's Mix instead.
+
+![The Modulators browser in 8-Track](images/04-modulator-browser.png)
+
+### 7. Sidechain pump
+
+1. On the bass track, add a **Tool** device. Add an **Audio Sidechain** modulator to it.
+2. Set the modulator's source to the drum track (the kick).
+   <!-- VERIFY: how to pick the Audio Sidechain modulator's source track -->
+3. Map the modulator to Tool's gain with a negative amount, so the kick turns the bass down.
+   <!-- VERIFY: Tool's gain control name and how to set a negative modulation amount -->
+4. Play: the bass ducks on every kick and swells back. Adjust the amount to taste.
+
+!!! play "Play around"
+    - **Order swap.** Put Distortion after Reverb instead of before. Huge, messy, sometimes
+      amazing.
+    - **Reverb freeze-out.** Turn the reverb on a pad all the way up for the last bar before a
+      drop, then back down. A wash of space, then punch.
+    - **Delay feedback.** Turn up the delay feedback until the echoes nearly go on forever.
+      Then drop it. (Watch your volume.)
+    - **LFO on everything.** Map one slow LFO to the filter, the reverb mix and the delay mix
+      at once. The whole sound breathes.
+    - **Random sparkle.** Add a Random modulator to a pluck's pan or filter for a sound that
+      changes on every note.
+    - **EQ extremes.** Cut everything except the mids on a drum loop. Instant telephone or
+      radio effect, great for intros.
+
+## Common mistakes
+
+- **Reverb on everything.** The mix turns into soup. Keep bass and kick mostly dry.
+- **Over-compressing.** If the sound loses its life and punch, raise the threshold or lower the
+  ratio.
+- **Boosting everything.** If every EQ is boosting, nothing stands out. Cut first.
+- **Louder sounds better.** Effects often make things louder, which tricks your ears. Match
+  the volume when you switch an effect on and off to compare fairly.
+- **Too much distortion on bass.** It can eat the low end. Keep Mix low, or EQ the lows back.
+
+## Recap
+
+- Effects sit in the device chain after the instrument, and their order changes the sound.
+- EQ shapes the boom, mud, body, bite and air; cut more than you boost.
+- Compression evens out the loud and quiet parts for punch and glue.
+- Reverb and delay add space, alone or through a shared FX track with sends; distortion and
+  bit crushing add grit.
+- Modulators move effect knobs for you, and sidechain ducking makes room for the kick and
+  creates the pump.

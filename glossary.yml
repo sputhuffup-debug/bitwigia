@@ -356,11 +356,11 @@ terms:
     aliases: [root]
     definition: >
       The note a chord is named after and built on. The root of a C major chord is C.
-    module: 10-genre-tracks
+    module: 04-notes-scales-chords
   - term: Chord progression
     definition: >
       A short sequence of chords that repeats, often one chord per bar for four bars.
-    module: 10-genre-tracks
+    module: 04-notes-scales-chords
   - term: Pad
     definition: >
       A soft, sustained sound that holds chords for a long time and fills the background of
@@ -402,15 +402,489 @@ terms:
     definition: >
       A short slice of a recorded voice, replayed at new pitches and rhythms like an
       instrument. Adds a human sound without lyrics.
-    module: 10-genre-tracks
+    module: 07-audio-and-sampling
   - term: Sampler
     definition: >
       A Bitwig instrument that plays back a piece of audio from the keyboard. In 8-Track,
       dragging audio onto an instrument track's empty Device panel creates one.
-    module: 10-genre-tracks
+    module: 07-audio-and-sampling
   - term: "808"
     aliases: [808 bass]
     definition: >
       A deep, booming bass sound named after the Roland TR-808 drum machine's long kick.
       Common in trap, where it plays long notes that start with the kick.
     module: 10-genre-tracks
+  - term: Note
+    aliases: [notes]
+    definition: >
+      One of the twelve pitches that repeat up the keyboard, named with the letters A to G
+      plus sharps and flats.
+    module: 04-notes-scales-chords
+  - term: Sharp and flat
+    aliases: [sharp, flat, C sharp, D flat]
+    definition: >
+      Names for the black keys. A sharp (#) is one key higher than the letter, a flat (b) one
+      key lower, so C# and Db are the same key.
+    module: 04-notes-scales-chords
+  - term: Semitone
+    aliases: [half step]
+    definition: >
+      The smallest step on the keyboard: from one key to the very next, black or white.
+    module: 04-notes-scales-chords
+  - term: Whole step
+    aliases: [tone]
+    definition: >
+      Two semitones, such as C to D.
+    module: 04-notes-scales-chords
+  - term: Scale
+    definition: >
+      A set of notes that sound good together, such as C major or A minor. Use only its notes
+      and a part will fit the song.
+    module: 04-notes-scales-chords
+  - term: Key
+    aliases: [musical key]
+    definition: >
+      The home note and scale of a song, such as A minor. Music in a key feels like it returns
+      home to that note.
+    module: 04-notes-scales-chords
+  - term: Pentatonic scale
+    aliases: [pentatonic]
+    definition: >
+      A five-note scale with the clashing notes left out. A minor pentatonic is A, C, D, E, G:
+      very hard to play a wrong note with.
+    module: 04-notes-scales-chords
+  - term: Chord
+    aliases: [chords]
+    definition: >
+      Three or more notes played at the same time.
+    module: 04-notes-scales-chords
+  - term: Triad
+    definition: >
+      A three-note chord made by stacking every other note of a scale: root, third and fifth.
+    module: 04-notes-scales-chords
+  - term: Third
+    definition: >
+      The middle note of a triad. Its distance from the root makes the chord major (bright) or
+      minor (moody).
+    module: 04-notes-scales-chords
+  - term: Fifth
+    definition: >
+      The top note of a triad, and the interval from C to G. It blends strongly with the root.
+    module: 04-notes-scales-chords
+  - term: Major chord
+    aliases: [major]
+    definition: >
+      A chord with a wide gap from root to third. It sounds bright, happy and settled. C major
+      is C, E, G.
+    module: 04-notes-scales-chords
+  - term: Minor chord
+    aliases: [minor]
+    definition: >
+      A chord with a narrow gap from root to third. It sounds soft, sad or moody. A minor is
+      A, C, E.
+    module: 04-notes-scales-chords
+  - term: Seventh chord
+    aliases: [seventh, 7th chord]
+    definition: >
+      A triad with one more stacked note on top, such as Am7 (A, C, E, G). Warm, jazzy and a
+      little wistful.
+    module: 04-notes-scales-chords
+  - term: Consonance
+    aliases: [consonant]
+    definition: >
+      Notes that blend when played together, such as an octave or a fifth. Feels smooth and
+      at rest.
+    module: 04-notes-scales-chords
+  - term: Dissonance
+    aliases: [dissonant]
+    definition: >
+      Notes that rub when played together, such as two neighbouring keys. Feels crunchy and
+      restless, and creates tension.
+    module: 04-notes-scales-chords
+  - term: Tritone
+    definition: >
+      Two notes six semitones apart, such as C and F#. One of the most restless, spooky
+      sounding pairs.
+    module: 04-notes-scales-chords
+  - term: Tension and release
+    aliases: [tension]
+    definition: >
+      The feeling that music needs to move on (tension), followed by the relief when it lands
+      (release). Dissonance resolving to consonance is the classic example.
+    module: 04-notes-scales-chords
+  - term: Melody
+    aliases: [melodies]
+    definition: >
+      A line of single notes you could hum: the tune of a song.
+    module: 04-notes-scales-chords
+  - term: Step and leap
+    aliases: [step, leap, steps, leaps]
+    definition: >
+      A step moves a melody to the next note of the scale (smooth); a leap jumps further
+      (dramatic).
+    module: 04-notes-scales-chords
+  - term: Synthesizer
+    aliases: [synth, synths]
+    definition: >
+      An instrument that builds sound from scratch instead of playing a recording. In
+      8-Track the main one is Polymer.
+    module: 05-synthesis-basics
+  - term: Oscillator
+    aliases: [oscillators]
+    definition: >
+      The part of a synth that makes the raw wave. Its shape sets the basic colour of the
+      sound.
+    module: 05-synthesis-basics
+  - term: Triangle wave
+    aliases: [triangle]
+    definition: >
+      A soft, hollow, flute-like wave shape.
+    module: 05-synthesis-basics
+  - term: Square wave
+    aliases: [square, pulse wave, pulse]
+    definition: >
+      A hollow, woody, retro wave shape. Narrowing it into a pulse makes it thinner and more
+      nasal.
+    module: 05-synthesis-basics
+  - term: Saw wave
+    aliases: [saw, sawtooth]
+    definition: >
+      A bright, buzzy wave full of harmonics. The classic starting point for leads, pads and
+      big basses.
+    module: 05-synthesis-basics
+  - term: Sub oscillator
+    aliases: [sub]
+    definition: >
+      A simple extra wave one or two octaves below the main sound that adds weight.
+    module: 05-synthesis-basics
+  - term: Noise
+    definition: >
+      A hiss with no pitch. A little adds breath and air; a lot makes wind, risers and crunch.
+    module: 05-synthesis-basics
+  - term: Filter
+    aliases: [filters]
+    definition: >
+      A tone control that removes part of the sound, such as the highs or the lows.
+    module: 05-synthesis-basics
+  - term: Low-pass filter
+    aliases: [low-pass, lowpass]
+    definition: >
+      A filter that lets the lows through and cuts the highs. Closing it makes a sound darker
+      and softer.
+    module: 05-synthesis-basics
+  - term: Cutoff
+    aliases: [cutoff frequency]
+    definition: >
+      The point where a filter starts cutting. On a low-pass filter, lower cutoff = darker,
+      higher cutoff = brighter.
+    module: 05-synthesis-basics
+  - term: Resonance
+    definition: >
+      A boost right at a filter's cutoff. A little adds a singing edge; a lot adds a
+      whistling, squelchy acid sound.
+    module: 05-synthesis-basics
+  - term: Envelope
+    aliases: [envelopes]
+    definition: >
+      A shape that changes something over the life of a note, most often its volume or a
+      filter's cutoff.
+    module: 05-synthesis-basics
+  - term: ADSR
+    aliases: [attack, decay, sustain, release]
+    definition: >
+      The four stages of an envelope. Attack: how fast it fades in. Decay: how fast it falls
+      after the peak. Sustain: the level while the key is held. Release: how long it fades
+      out after you let go.
+    module: 05-synthesis-basics
+  - term: FEG
+    aliases: [filter envelope]
+    definition: >
+      Polymer's filter envelope. It opens and closes the filter on every note, adding a
+      "wow" or "bow" shape.
+    module: 05-synthesis-basics
+  - term: Modulator
+    aliases: [modulators, modulation]
+    definition: >
+      In Bitwig, a helper that moves other controls automatically, such as an LFO or an
+      envelope. Add one with the + in a device's modulator slot.
+    module: 05-synthesis-basics
+  - term: LFO
+    aliases: [low-frequency oscillator]
+    definition: >
+      A slow, repeating wave used to move a control up and down: wobbles, sweeps, tremolo and
+      vibrato.
+    module: 05-synthesis-basics
+  - term: Detune
+    aliases: [detuning, unison]
+    definition: >
+      Playing copies of a sound slightly out of tune with each other, so they shimmer and
+      sound wider and fatter.
+    module: 05-synthesis-basics
+  - term: Glide
+    aliases: [portamento]
+    definition: >
+      A slide in pitch from one note to the next instead of a jump.
+    module: 05-synthesis-basics
+  - term: Scene
+    aliases: [scenes]
+    definition: >
+      A row of Clip Launcher slots across all tracks. Launching a scene starts every clip in
+      the row at once, like one section of a song.
+    module: 06-clips-and-arranging
+  - term: Song structure
+    aliases: [structure, arrangement]
+    definition: >
+      The order of the sections in a track, such as intro, verse, build-up, drop, breakdown
+      and outro.
+    module: 06-clips-and-arranging
+  - term: Intro
+    definition: >
+      The opening section. It sets the mood with only a few parts.
+    module: 06-clips-and-arranging
+  - term: Verse
+    definition: >
+      A medium-energy section that tells the story and leaves room to breathe.
+    module: 06-clips-and-arranging
+  - term: Build-up
+    aliases: [build]
+    definition: >
+      A section that raises tension before the big moment, with rising sounds and busier
+      drums.
+    module: 06-clips-and-arranging
+  - term: Chorus
+    definition: >
+      The payoff section of a song, with the main hook and everything playing. Dance music
+      calls it the drop.
+    module: 06-clips-and-arranging
+  - term: Drop
+    definition: >
+      In dance music, the high-energy section that the build-up leads to.
+    module: 06-clips-and-arranging
+  - term: Breakdown
+    definition: >
+      A lower-energy section where most parts drop away, often just pads and melody: a
+      breather before the next build.
+    module: 06-clips-and-arranging
+  - term: Outro
+    definition: >
+      The closing section, where parts are removed until the track ends.
+    module: 06-clips-and-arranging
+  - term: Energy
+    aliases: [energy curve]
+    definition: >
+      How intense a section feels. A good arrangement rises and falls in energy like a hill
+      walk.
+    module: 06-clips-and-arranging
+  - term: Transition
+    aliases: [transitions]
+    definition: >
+      A short move that joins two sections and signals that something new is coming, such as
+      a fill or a riser.
+    module: 06-clips-and-arranging
+  - term: Fill
+    aliases: [drum fill]
+    definition: >
+      A short burst of extra drum hits at the end of a section, such as a snare roll.
+    module: 06-clips-and-arranging
+  - term: Drop-out
+    definition: >
+      Removing the drums, or everything, for a beat or a bar before a new section, so its
+      return hits harder.
+    module: 06-clips-and-arranging
+  - term: Riser
+    definition: >
+      A sound that climbs in pitch, volume or brightness to build tension before a new
+      section.
+    module: 06-clips-and-arranging
+  - term: Filter sweep
+    definition: >
+      Slowly opening or closing a filter on a part, often across the bars of a build-up.
+    module: 06-clips-and-arranging
+  - term: Automation
+    definition: >
+      A knob's movement recorded on the timeline, so it moves by itself every time the song
+      plays. Shown in a track's automation lanes.
+    module: 06-clips-and-arranging
+  - term: Audio event
+    aliases: [audio events, event, events]
+    definition: >
+      One separate piece of recording inside an audio clip. Each event has its own gain,
+      pitch, fades and stretch settings.
+    module: 07-audio-and-sampling
+  - term: Input
+    aliases: [audio input]
+    definition: >
+      Where a track's sound comes from when recording, such as a microphone on your audio
+      interface. Shown at the bottom of the Inspector for audio tracks.
+    module: 07-audio-and-sampling
+  - term: Record arm
+    aliases: [arm, armed]
+    definition: >
+      The button in a track header that gets the track ready to record. Armed tracks record
+      when you press the transport's Record button.
+    module: 07-audio-and-sampling
+  - term: One-shot
+    aliases: [one-shots]
+    definition: >
+      A sample that plays once, such as a single drum hit or a vocal "hey".
+    module: 07-audio-and-sampling
+  - term: Loop
+    aliases: [loops]
+    definition: >
+      A recording, usually a whole number of bars long, that repeats seamlessly.
+    module: 07-audio-and-sampling
+  - term: Fade
+    aliases: [fades, fade-in, fade-out]
+    definition: >
+      A volume ramp at the start or end of an audio event. Short fades remove clicks; long
+      ones make a sound drift in or away.
+    module: 07-audio-and-sampling
+  - term: Time-stretching
+    aliases: [stretch, stretching]
+    definition: >
+      Changing the length of audio without changing its pitch, so it follows the project
+      tempo.
+    module: 07-audio-and-sampling
+  - term: Transient
+    aliases: [transients]
+    definition: >
+      The sharp start of a sound, such as the hit of a drum. It gives a sound its snap.
+    module: 07-audio-and-sampling
+  - term: Root key
+    definition: >
+      The key that plays a sample exactly as recorded in Sampler. C3 by default.
+    module: 07-audio-and-sampling
+  - term: Repitch
+    definition: >
+      Sampler's tape-style mode: higher keys play the sound faster and higher, lower keys
+      slower and lower.
+    module: 07-audio-and-sampling
+  - term: Chopping
+    aliases: [chop]
+    definition: >
+      Cutting a recording into short pieces and playing them in a new order or at new
+      pitches.
+    module: 07-audio-and-sampling
+  - term: Audio effect
+    aliases: [effect, effects, audio effects]
+    definition: >
+      A device that changes a sound that is already there, such as EQ, compression, reverb,
+      delay or distortion.
+    module: 08-effects-and-modulation
+  - term: Device chain
+    aliases: [signal chain, chain]
+    definition: >
+      The row of devices on a track in the Device panel. Sound flows through them left to
+      right, so their order matters.
+    module: 08-effects-and-modulation
+  - term: Dry/wet
+    aliases: [dry, wet, mix knob]
+    definition: >
+      The balance between the original sound (dry) and the effect (wet), often set with a
+      Mix knob.
+    module: 08-effects-and-modulation
+  - term: EQ
+    aliases: [equalizer, equaliser]
+    definition: >
+      An effect that turns up or down parts of a sound from low to high, to add boom, remove
+      mud, add bite or add air.
+    module: 08-effects-and-modulation
+  - term: Band
+    aliases: [EQ band, bands]
+    definition: >
+      One adjustable part of an EQ, centred on one area from low to high.
+    module: 08-effects-and-modulation
+  - term: Compressor
+    aliases: [compression]
+    definition: >
+      An effect that turns down the loud moments so loud and quiet parts sit closer
+      together, making a sound denser, steadier and often punchier.
+    module: 08-effects-and-modulation
+  - term: Threshold
+    definition: >
+      How loud a sound must get before a compressor starts turning it down. Lower threshold =
+      more compression.
+    module: 08-effects-and-modulation
+  - term: Ratio
+    definition: >
+      How hard a compressor pushes down sounds above the threshold. 2:1 is gentle, 8:1 is
+      strong.
+    module: 08-effects-and-modulation
+  - term: Reverb
+    definition: >
+      An effect that adds the sound of a room: a soft tail of reflections, from a small room
+      to a huge hall.
+    module: 08-effects-and-modulation
+  - term: Delay
+    aliases: [echo, echoes]
+    definition: >
+      An effect that repeats a sound as echoes, each one quieter, often timed to the beat.
+    module: 08-effects-and-modulation
+  - term: FX track
+    aliases: [effect track, return track]
+    definition: >
+      A track that holds a shared effect, such as one reverb used by many tracks through their
+      sends. New projects include one called FX 1.
+    module: 08-effects-and-modulation
+  - term: Send
+    aliases: [sends]
+    definition: >
+      A knob on a track that sends some of its sound to an FX track.
+    module: 08-effects-and-modulation
+  - term: Distortion
+    aliases: [drive, saturation]
+    definition: >
+      An effect that squashes a wave's shape, adding grit and harmonics: warm when gentle,
+      fuzzy and aggressive when pushed.
+    module: 08-effects-and-modulation
+  - term: Bit crushing
+    aliases: [bitcrushing, bit crush, bitcrusher]
+    definition: >
+      Lowering the digital quality of a sound on purpose for lo-fi, retro grit. Bitwig's
+      Bit-8 does this.
+    module: 08-effects-and-modulation
+  - term: Sidechain
+    aliases: [sidechaining, ducking, pump]
+    definition: >
+      Letting one sound control an effect on another, most often the kick briefly turning
+      down the bass or pads so they duck and swell: the dance-music pump.
+    module: 08-effects-and-modulation
+  - term: Mix
+    aliases: [mixing]
+    definition: >
+      The balance of all your tracks: how loud each is, where it sits left to right and how
+      bright and close it sounds. Mixing is making those choices.
+    module: 09-mixing-and-export
+  - term: Fader
+    aliases: [faders]
+    definition: >
+      The slider that sets a track's volume in the Mixer.
+    module: 09-mixing-and-export
+  - term: Masking
+    aliases: [mask]
+    definition: >
+      When two sounds share the same area from low to high and blur each other, so neither
+      is clear. Fixed by EQ carving or panning.
+    module: 09-mixing-and-export
+  - term: Limiter
+    aliases: [limiting]
+    definition: >
+      A very strong compressor, usually last on the master, that stops anything from going
+      over a ceiling. Bitwig's is Peak Limiter.
+    module: 09-mixing-and-export
+  - term: Exporting
+    aliases: [export, bouncing, bounce, rendering]
+    definition: >
+      Turning your project into an audio file you can play anywhere, with File > Export
+      Audio... (Ctrl+Shift+B).
+    module: 09-mixing-and-export
+  - term: WAV
+    aliases: [WAVE]
+    definition: >
+      A full-quality, uncompressed audio file format. Large, but best for archiving and
+      uploading.
+    module: 09-mixing-and-export
+  - term: MP3
+    definition: >
+      A small, compressed audio file format that plays almost everywhere. Good for sharing.
+    module: 09-mixing-and-export

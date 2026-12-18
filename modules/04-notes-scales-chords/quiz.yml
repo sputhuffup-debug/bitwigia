@@ -1,0 +1,114 @@
+module: 04-notes-scales-chords
+questions:
+  - id: q1
+    type: multiple_choice
+    objective: 1
+    question: Which of these is the same key on the keyboard as C sharp?
+    options:
+      - D flat
+      - C flat
+      - D sharp
+      - B sharp
+    answer: 0
+    explanation: >
+      Black keys borrow the name of a neighbour. The black key just above C is one key
+      higher than C (C sharp) and one key lower than D (D flat): two names for one key.
+    difficulty: easy
+  - id: q2
+    type: multiple_choice
+    objective: 2
+    question: C major and A minor use the same white keys. What makes them sound different?
+    options:
+      - Which note feels like home
+      - How fast you play them
+      - Which octave you play them in
+      - How loud the notes are
+    answer: 0
+    explanation: >
+      The two scales share every note, but C major treats C as home and A minor treats A as
+      home. Holding a different home note in the bass changes the whole mood from bright to
+      moody.
+    difficulty: medium
+  - id: q3
+    type: multiple_choice
+    objective: 3
+    question: Which three notes make an A minor chord?
+    options:
+      - A, C, E
+      - A, B, C
+      - A, D, E
+      - A, C#, E
+    answer: 0
+    explanation: >
+      A triad stacks every other note of the scale: A, skip B, C, skip D, E. A to C is the
+      narrow (minor) third, which gives the chord its soft, moody sound. A, C#, E would be A
+      major.
+    difficulty: easy
+  - id: q4
+    type: true_false
+    objective: 4
+    question: Dissonance is a mistake and should always be avoided.
+    answer: false
+    explanation: >
+      Dissonance creates tension, the feeling that something needs to happen next. When it
+      resolves into a consonant chord the listener feels release. Used a little at a time it
+      adds drama, colour and emotion.
+    difficulty: easy
+  - id: q5
+    type: multiple_choice
+    objective: 4
+    question: >
+      You end the chorus on a G chord in a song in C major, and it feels unfinished. Which
+      chord would make it feel like it has landed?
+    options:
+      - C major
+      - A minor
+      - D minor
+      - E minor
+    answer: 0
+    explanation: >
+      In C major the I chord (C) is home. The V chord (G) pulls strongly back towards it, so
+      ending on G leaves the listener hanging and moving to C closes the door.
+    difficulty: medium
+  - id: q6
+    type: ordering
+    objective: 4
+    question: Put the chords of the "pop four" progression in C major in order.
+    options:
+      - F
+      - C
+      - A minor
+      - G
+    answer: [1, 3, 2, 0]
+    explanation: >
+      The pop four is I - V - vi - IV, which in C major is C, G, Am, F. It moves from home to
+      lift, then to the aching minor chord and the open IV before looping back home.
+    difficulty: medium
+  - id: q7
+    type: multiple_choice
+    objective: 5
+    question: Which melody idea makes a phrase feel like a question that needs an answer?
+    options:
+      - Ending it on an unsettled note instead of the home note
+      - Playing every note at the same velocity
+      - Using only the home note
+      - Making every note one bar long
+    answer: 0
+    explanation: >
+      A phrase that stops on a note other than home, such as D in A minor, sounds open and
+      unfinished. The next phrase answers it by landing on the home note, like a conversation.
+    difficulty: medium
+  - id: q8
+    type: multiple_choice
+    objective: 2
+    question: Why is the pentatonic scale handy for beginners?
+    options:
+      - Its five notes leave out the ones that clash most, so almost nothing sounds wrong
+      - It has more notes than a major scale, so there are more choices
+      - It only works on black keys
+      - It makes every melody sound happy
+    answer: 0
+    explanation: >
+      The pentatonic scale drops the two notes that rub most easily against the chords. With
+      only A, C, D, E and G in A minor pentatonic, random notes still fit the song.
+    difficulty: easy
