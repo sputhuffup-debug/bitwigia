@@ -1,0 +1,11 @@
+module: 05-synthesis-basics
+shots:
+  - file: 01-polymer-sections.png
+    status: captured
+    setup: >
+      Instrument track with a fresh Polymer, oscillator switched to Sawtooth, an LFO
+      modulator added under the default Vibrato and collapsed.
+    frame: Crop to the Polymer device
+    annotate: >
+      Label the sections left to right: modulators, oscillator, sub and noise, filter, filter
+      envelope (FEG), amp envelope (ADSR), output

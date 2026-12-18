@@ -30,7 +30,7 @@ modules:
   - id: 05-synthesis-basics
     title: Synthesis Basics
     outcome: Shape a sound with oscillator, filter and envelope
-    status: planned
+    status: draft
   - id: 06-clips-and-arranging
     title: Clip Launcher and Arranging
     outcome: Sketch in clips, then arrange into a full song structure

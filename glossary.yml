@@ -507,7 +507,7 @@ terms:
       sounding pairs.
     module: 04-notes-scales-chords
   - term: Tension and release
-    aliases: [tension, release]
+    aliases: [tension]
     definition: >
       The feeling that music needs to move on (tension), followed by the relief when it lands
       (release). Dissonance resolving to consonance is the classic example.
@@ -523,3 +523,105 @@ terms:
       A step moves a melody to the next note of the scale (smooth); a leap jumps further
       (dramatic).
     module: 04-notes-scales-chords
+  - term: Synthesizer
+    aliases: [synth, synths]
+    definition: >
+      An instrument that builds sound from scratch instead of playing a recording. In
+      8-Track the main one is Polymer.
+    module: 05-synthesis-basics
+  - term: Oscillator
+    aliases: [oscillators]
+    definition: >
+      The part of a synth that makes the raw wave. Its shape sets the basic colour of the
+      sound.
+    module: 05-synthesis-basics
+  - term: Triangle wave
+    aliases: [triangle]
+    definition: >
+      A soft, hollow, flute-like wave shape.
+    module: 05-synthesis-basics
+  - term: Square wave
+    aliases: [square, pulse wave, pulse]
+    definition: >
+      A hollow, woody, retro wave shape. Narrowing it into a pulse makes it thinner and more
+      nasal.
+    module: 05-synthesis-basics
+  - term: Saw wave
+    aliases: [saw, sawtooth]
+    definition: >
+      A bright, buzzy wave full of harmonics. The classic starting point for leads, pads and
+      big basses.
+    module: 05-synthesis-basics
+  - term: Sub oscillator
+    aliases: [sub]
+    definition: >
+      A simple extra wave one or two octaves below the main sound that adds weight.
+    module: 05-synthesis-basics
+  - term: Noise
+    definition: >
+      A hiss with no pitch. A little adds breath and air; a lot makes wind, risers and crunch.
+    module: 05-synthesis-basics
+  - term: Filter
+    aliases: [filters]
+    definition: >
+      A tone control that removes part of the sound, such as the highs or the lows.
+    module: 05-synthesis-basics
+  - term: Low-pass filter
+    aliases: [low-pass, lowpass]
+    definition: >
+      A filter that lets the lows through and cuts the highs. Closing it makes a sound darker
+      and softer.
+    module: 05-synthesis-basics
+  - term: Cutoff
+    aliases: [cutoff frequency]
+    definition: >
+      The point where a filter starts cutting. On a low-pass filter, lower cutoff = darker,
+      higher cutoff = brighter.
+    module: 05-synthesis-basics
+  - term: Resonance
+    definition: >
+      A boost right at a filter's cutoff. A little adds a singing edge; a lot adds a
+      whistling, squelchy acid sound.
+    module: 05-synthesis-basics
+  - term: Envelope
+    aliases: [envelopes]
+    definition: >
+      A shape that changes something over the life of a note, most often its volume or a
+      filter's cutoff.
+    module: 05-synthesis-basics
+  - term: ADSR
+    aliases: [attack, decay, sustain, release]
+    definition: >
+      The four stages of an envelope. Attack: how fast it fades in. Decay: how fast it falls
+      after the peak. Sustain: the level while the key is held. Release: how long it fades
+      out after you let go.
+    module: 05-synthesis-basics
+  - term: FEG
+    aliases: [filter envelope]
+    definition: >
+      Polymer's filter envelope. It opens and closes the filter on every note, adding a
+      "wow" or "bow" shape.
+    module: 05-synthesis-basics
+  - term: Modulator
+    aliases: [modulators, modulation]
+    definition: >
+      In Bitwig, a helper that moves other controls automatically, such as an LFO or an
+      envelope. Add one with the + in a device's modulator slot.
+    module: 05-synthesis-basics
+  - term: LFO
+    aliases: [low-frequency oscillator]
+    definition: >
+      A slow, repeating wave used to move a control up and down: wobbles, sweeps, tremolo and
+      vibrato.
+    module: 05-synthesis-basics
+  - term: Detune
+    aliases: [detuning, unison]
+    definition: >
+      Playing copies of a sound slightly out of tune with each other, so they shimmer and
+      sound wider and fatter.
+    module: 05-synthesis-basics
+  - term: Glide
+    aliases: [portamento]
+    definition: >
+      A slide in pitch from one note to the next instead of a jump.
+    module: 05-synthesis-basics

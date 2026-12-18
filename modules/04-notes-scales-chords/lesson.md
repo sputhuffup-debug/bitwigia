@@ -121,7 +121,7 @@ make a wave that wobbles in and out. Your ear hears that wobble as tension.
 ![From sweet to spicy](figures/tension-meter.svg)
 
 Dissonance is not a mistake. It is how music creates **tension**, the feeling that something
-needs to happen next. When the rub resolves into a blend, you feel **release**. A song is a
+needs to happen next. When the rub resolves into a blend, you feel *release*. A song is a
 string of small tensions and releases.
 
 Some classic tension-and-release moves to try:
