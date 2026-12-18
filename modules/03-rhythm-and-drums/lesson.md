@@ -110,6 +110,9 @@ example making off-beat hi-hats softer, makes a programmed beat feel more human.
 3. Type `Drum Machine`. Click the **Drum Machine** device, then click **Show Presets for
    Drum Machine** in the panel on the right of the browser. The list now shows only
    ready-made drum kits for it.
+
+    ![The Pop-up Browser with Drum Machine selected and its Show Presets button](images/05-drum-machine-browser.png)
+
 4. Click a kit, then press **Enter** (or click **OK**) to add it to the track.
 5. In the Drum Machine, each filled slot shows the drum's name. Click the small preview
    button at the bottom of a slot to hear it. Find the kick, the snare or clap, and the
@@ -130,16 +133,20 @@ example making off-beat hi-hats softer, makes a programmed beat feel more human.
 3. If the clip is a different length, hover over its top right edge until the cursor
    changes, then drag the edge so the clip ends at bar 2.
 
+![An empty one-bar clip on the Drums track](images/06-empty-clip.png)
+
 ### 4. Open the clip in the Detail Editor
 
 1. Double-click the clip. The Detail Editor opens at the bottom of the window, focused on
    this clip. (Press **E** to show or hide it later.)
 2. Click the drum pads icon to switch to the drum-style editor. Now each row is named after
    a drum in your kit.
-3. Set the grid to sixteenth notes. Click the grid value at the bottom right of the editor
-   and turn off **Adaptive**. Then drag the value below it up or down until it reads
-   **1/16**. With Adaptive off, you can also press
-   **,** and **.** to step the grid down and up.
+3. Set the grid to sixteenth notes. Click the grid value at the bottom right of the editor.
+   A small **GRID** panel opens. Turn off **Adaptive**. Then drag the value below it until
+   it reads **1/16**: dragging up makes the grid finer, dragging down makes it coarser. With
+   Adaptive off, you can also press **,** and **.** to step the grid down and up.
+
+    ![The GRID panel with Adaptive off and the value at 1/16](images/07-grid-panel.png)
 
 ![The Detail Editor in drum mode with a 1/16 grid](images/02-detail-editor-drums.png)
 
