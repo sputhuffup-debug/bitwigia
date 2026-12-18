@@ -3,10 +3,10 @@ shots:
   - file: 01-audio-settings.png
     status: todo
     setup: >
-      Dashboard open on the Settings tab, Audio page. An output device selected.
+      Dashboard open on the Settings tab, Audio page. An audio device selected.
       Hide or blur any device names that identify personal hardware if needed.
     frame: Dashboard window
-    annotate: Highlight the Output Device setting and the Sample rate setting
+    annotate: Highlight the Device setting and the Sample rate setting
   - file: 02-test-tone.png
     status: todo
     setup: >

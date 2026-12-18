@@ -126,9 +126,10 @@ with it. You will choose a sample rate and bit depth again when you export in mo
 
 1. Open the Dashboard (click the Bitwig logo at the top centre of the window).
 2. Go to the **Settings** tab, then the **Audio** page.
-3. Check that an **Output Device** is selected. Bitwig makes no sound without one.
-4. Find the **Sample rate** setting on the same page and note its value.
-   <!-- VERIFY: exact label and where the sample rate control sits on the Audio page in 5.2.7 (guide only says the page includes "the Sample rate and Block size") -->
+3. At the top, under **Audio System**, check that a **Device** is selected. Bitwig makes no
+   sound without one.
+4. Just below, find the **Sample rate** setting, above **Block size**, and note its value.
+   If it says **Automatic**, Bitwig uses whatever rate your audio device is set to.
 5. Leave the Dashboard and go back to your project.
 
 ![The Audio page of the Dashboard settings](images/01-audio-settings.png)
@@ -139,16 +140,19 @@ with it. You will choose a sample rate and bit depth again when you export in mo
 2. Show the Device panel (press **D**, or click its footer icon).
 3. Click the **+** (Add Device) button in the Device panel. The Pop-up Browser opens.
    Usually you can just start typing to search.
-4. Type `Test Tone`. Pick the **Test Tone** device from the results to add it to the track.
-   <!-- VERIFY: Test Tone is included in the 8-Track edition. Also how a result is inserted from the Pop-up Browser (double-click, Enter?) -->
-5. Find the Test Tone's gain control and turn it well down before you play anything.
-   <!-- VERIFY: Test Tone parameter labels on the device in 5.2.7 (guide mentions Gain, Frequency, Mix and a shape selector) -->
+4. Type `Test Tone`. Click the **Test Tone** result, then press **Enter** (or click **OK**)
+   to add it to the track.
+5. The tone starts as soon as the device is added, even when playback is stopped. Its
+   **Gain** knob starts low, at about -30 dB. Keep it there for now.
+6. Look at the device. At the top is the **Waveform** selector (it starts on **Sine**).
+   Below it are three knobs: the frequency (it starts at **1000 Hz**), **Gain** and **Mix**.
 
 ![A Test Tone device on an audio track](images/02-test-tone.png)
 
 ### 3. Hear volume
 
-1. Press play. You should hear a steady tone and see the track's meter move.
+1. Listen. You should hear a steady tone and see the track's meter move. You do not need to
+   press play: Test Tone sounds all the time while it is switched on.
 2. Slowly raise the track's volume fader. The tone gets louder and the meter climbs.
 3. Double-click the fader to reset it to its default.
 4. Move the fader down by about 6 dB, then by about 1 dB. Notice which change you can hear.
@@ -167,7 +171,7 @@ with it. You will choose a sample rate and bit depth again when you export in mo
 1. Keep the frequency at 220 Hz.
 2. Switch the shape from **Sine** to **Saw Up**. Same pitch, but a buzzier, brighter sound.
    That extra brightness is the harmonics.
-3. Try **Square** and **Triangle**, then **White Noise**, which has no single pitch at all.
+3. Try **Square** and **Tri** (triangle), then **White Noise**, which has no single pitch at all.
 
 ### 6. Hear stereo
 
