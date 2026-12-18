@@ -14,7 +14,7 @@ modules:
   - id: 01-daw-basics
     title: Finding Your Way Around Bitwig
     outcome: Navigate Bitwig, create tracks, use the transport
-    status: planned
+    status: draft
   - id: 02-sound-fundamentals
     title: Sound and Audio Fundamentals
     outcome: Understand volume, frequency, stereo and sample rate in plain terms

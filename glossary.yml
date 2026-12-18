@@ -3,4 +3,129 @@
 # (as a term or an alias), and the site links it to the glossary page.
 #
 # Fields: term, definition, module (where it is first defined), aliases (optional)
-terms: []
+terms:
+  - term: DAW
+    aliases: [digital audio workstation]
+    definition: >
+      Digital audio workstation. A program for recording, writing, editing and
+      mixing music on a computer. Bitwig Studio is a DAW.
+    module: 01-daw-basics
+  - term: Project
+    definition: >
+      One piece of work in Bitwig, usually one song, saved as a single file.
+    module: 01-daw-basics
+  - term: Track
+    definition: >
+      A lane that holds one part of a song, such as drums or bass. Tracks are
+      stacked so all parts can play at the same time.
+    module: 01-daw-basics
+  - term: Instrument track
+    definition: >
+      A track that plays notes through a virtual instrument and turns them into sound.
+    module: 01-daw-basics
+  - term: Audio track
+    definition: >
+      A track that plays recorded sound, such as a vocal or a drum loop.
+    module: 01-daw-basics
+  - term: 8-Track
+    aliases: [Bitwig Studio 8-Track]
+    definition: >
+      The entry edition of Bitwig Studio. It limits a project to a small number of
+      tracks and includes a smaller set of devices than the paid editions.
+    module: 01-daw-basics
+  - term: Clip
+    definition: >
+      A block of music on a track. It holds notes (on an instrument track) or
+      recorded sound (on an audio track).
+    module: 01-daw-basics
+  - term: Arranger
+    aliases: [Arranger Timeline, Arranger Timeline Panel]
+    definition: >
+      The main area of the Bitwig window (in full, the Arranger Timeline Panel),
+      where time runs left to right and each track is a row. Used to lay out a
+      finished song.
+    module: 01-daw-basics
+  - term: Clip Launcher
+    definition: >
+      A grid of clip slots where clips can be started in any order, independent of
+      the timeline. Useful for sketching ideas and live performance.
+    module: 01-daw-basics
+  - term: Inspector
+    definition: >
+      The panel on the left of the Bitwig window. It shows details and settings for
+      whatever is selected.
+    module: 01-daw-basics
+  - term: Browser
+    definition: >
+      A panel on the right of the Bitwig window, used to find instruments,
+      effects and sounds.
+    module: 01-daw-basics
+  - term: Device panel
+    definition: >
+      A panel along the bottom of the Bitwig window that shows the instruments
+      and effects on the selected track.
+    module: 01-daw-basics
+  - term: Transport
+    definition: >
+      The row of controls near the top of the Bitwig window, under the project
+      tabs: play, stop, record, tempo, metronome and related settings.
+    module: 01-daw-basics
+  - term: Tempo
+    definition: >
+      The speed of the music, measured in beats per minute (BPM).
+    module: 01-daw-basics
+  - term: BPM
+    aliases: [beats per minute]
+    definition: >
+      Beats per minute. The unit for tempo. A higher number is faster.
+    module: 01-daw-basics
+  - term: Beat
+    definition: >
+      One steady pulse in music, the thing you tap your foot to.
+    module: 01-daw-basics
+  - term: Bar
+    aliases: [measure]
+    definition: >
+      A small group of beats, usually four. Bars are numbered along the top of the
+      Arranger and used to describe positions in a song.
+    module: 01-daw-basics
+  - term: Playhead
+    aliases: [Global Playhead]
+    definition: >
+      The vertical line that shows the current position in the song. It moves
+      right during playback.
+    module: 01-daw-basics
+  - term: Metronome
+    definition: >
+      A click that sounds on every beat to help you hear the tempo.
+    module: 01-daw-basics
+  - term: Track header
+    definition: >
+      The left end of a track's row, showing its name and basic controls. Click it
+      to select the track.
+    module: 01-daw-basics
+  - term: Dashboard
+    definition: >
+      Bitwig's start window, used to create, open and find recent projects.
+    module: 01-daw-basics
+  - term: Master track
+    definition: >
+      The one track in every project that all other tracks flow into. It is what
+      you finally hear. Its icon is a crown.
+    module: 01-daw-basics
+  - term: Footer
+    aliases: [window footer]
+    definition: >
+      The thin strip along the bottom of the Bitwig window. Its icons show and hide
+      panels, and it describes whatever the mouse is hovering over.
+    module: 01-daw-basics
+  - term: Play Start Marker
+    definition: >
+      The small blue triangle in the Beat Ruler that marks where playback will
+      start the next time you press play.
+    module: 01-daw-basics
+  - term: Beat Ruler
+    definition: >
+      The strip along the top of the Arranger that shows bar numbers. Single-click
+      it to move the Play Start Marker; click and drag it to zoom.
+    module: 01-daw-basics
