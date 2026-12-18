@@ -1,0 +1,38 @@
+module: 10-genre-tracks
+shots:
+  - file: 01-house-arrangement.png
+    status: todo
+    setup: >
+      The finished house project at 124 BPM: Drums, Bass, Stabs, Lead and Chops tracks,
+      arranged over 32 bars as in the lesson's table (drums from bar 1, bass from 9, stabs
+      and lead from 17, chops from 25). Arranger zoomed to show all 32 bars.
+    frame: Full Bitwig window
+    annotate: Mark the four 8-bar sections and the parts that enter in each
+  - file: 02-lofi-keys-chain.png
+    status: todo
+    setup: >
+      Lo-fi project at 85 BPM. Keys track selected, Device panel open showing the keys
+      instrument, then Filter with a lowered cutoff, then Bit-8.
+    frame: Crop to the Device panel
+    annotate: Highlight the Filter cutoff and the Bit-8 device
+  - file: 03-synthwave-arp-chain.png
+    status: captured
+    setup: >
+      Synthwave project at 100 BPM. Arp track selected, Device panel open showing
+      Arpeggiator first and Polymer after it, rate set to 1/16.
+    frame: Crop to the Device panel
+    annotate: Highlight the Arpeggiator, its rate and the device order
+  - file: 04-vocal-chop-sampler.png
+    status: captured
+    setup: >
+      Instrument track selected with a Sampler created by dragging an audio piece into its
+      empty Device panel. A Vocal Drum-Percussion sample stands in for a recorded chop.
+    frame: Crop to the Device panel with the Sampler
+    annotate: Highlight the sample name, the ROOT C3 field and the Repitch mode
+  - file: 05-event-pitch.png
+    status: captured
+    setup: >
+      A short audio piece selected in the Arranger, so the Inspector shows its Audio Event
+      settings and the Expressions section.
+    frame: Crop to the Inspector's Expressions section
+    annotate: Highlight the Pitch value and its -12, -1, +1 and +12 buttons

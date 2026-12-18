@@ -8,7 +8,7 @@ These rules come from the course seed (section 8) and apply to every session.
   `<!-- VERIFY: ... -->`.
 - Every lesson ends with hands-on exercises; every module has a quiz and a shot list.
 - Run `scripts/validate.py` before every commit; do not commit if it fails.
-- Keep v6-only content in module 10.
+- Keep v6-only content in module 11.
 - Commit one module at a time with a clear message, e.g. `Add module 03: rhythm and drums`.
 
 # Repo notes

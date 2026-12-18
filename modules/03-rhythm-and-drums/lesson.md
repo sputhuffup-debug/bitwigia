@@ -9,6 +9,7 @@ objectives:
   - Load a drum kit with Drum Machine and create a note clip
   - Program a drum pattern in the Detail Editor on a 1/16 grid
   - Use velocity to make a pattern feel more human
+  - Recognise and program the basic drum pattern of several genres
 bitwig_version: "5.2.7"
 edition: 8-Track
 ---
@@ -69,6 +70,111 @@ music. Clap along to almost any pop song and you will clap on 2 and 4.
 beat.
 
 Put them together with eighth-note hi-hats and you already have a complete house beat.
+
+### Drum patterns in different genres
+
+Most genres use the same few drums. What changes is the tempo and where the hits land. Once
+you can read a step chart, you can copy the feel of almost any style.
+
+In the charts below, each column is one sixteenth-note step, so one row is one bar. An `x`
+is a hit, `o` is an open hi-hat and `.` is silence.
+
+A hit that lands between the beats, where you would not expect it, is called
+**syncopation**. It makes a beat feel bouncy instead of square. Compare where the kicks fall
+in each chart.
+
+#### House and techno (120 to 130 BPM)
+
+Four on the floor, a clap on 2 and 4, and an open
+hi-hat on every off-beat, the "and" between beats. That off-beat hat is what makes house
+feel like it is pushing forward.
+
+```
+Step:   1 . . . 5 . . . 9 . . . 13. . .
+Kick:   x . . . x . . . x . . . x . . .
+Clap:   . . . . x . . . . . . . x . . .
+Hi-hat: . . o . . . o . . . o . . . o .
+```
+
+#### Rock and pop (90 to 140 BPM)
+
+The kick on beats 1 and 3, the snare on the backbeat, and
+eighth-note hi-hats. Adding an extra kick just before beat 3 is the most common variation.
+
+```
+Step:   1 . . . 5 . . . 9 . . . 13. . .
+Kick:   x . . . . . . . x . x . . . . .
+Snare:  . . . . x . . . . . . . x . . .
+Hi-hat: x . x . x . x . x . x . x . x .
+```
+
+#### Boom bap and lo-fi hip hop (80 to 95 BPM)
+
+A slow, heavy backbeat with syncopated kicks.
+These beats usually have **swing**: every second sixteenth is pushed a little late, so the
+groove lilts instead of marching. In Bitwig, swing is the Shuffle setting you meet in the
+exercises.
+
+```
+Step:   1 . . . 5 . . . 9 . . . 13. . .
+Kick:   x . . . . . . x . . x . . . . .
+Snare:  . . . . x . . . . . . . x . . .
+Hi-hat: x . x . x . x . x . x . x . x .
+```
+
+#### Trap (130 to 150 BPM, felt at half speed)
+
+The snare lands only on beat 3 of each bar,
+which makes the beat feel half as fast as the tempo. This is called **half-time**. Fast
+hi-hats on every sixteenth, with short bursts of even faster hits called rolls (`r`), keep
+it busy on top. The kick is sparse and syncopated.
+
+```
+Step:   1 . . . 5 . . . 9 . . . 13. . .
+Kick:   x . . . . . . . . . x . . . . .
+Snare:  . . . . . . . . x . . . . . . .
+Hi-hat: x x x x x x x x x x x x x x r r
+```
+
+#### Drum and bass (160 to 180 BPM)
+
+A fast **breakbeat**: a pattern built around a
+syncopated kick instead of four on the floor. The basic "two-step" puts the kick on 1 and on
+the "and" of 3, with the snare still on 2 and 4.
+
+```
+Step:   1 . . . 5 . . . 9 . . . 13. . .
+Kick:   x . . . . . . . . . x . . . . .
+Snare:  . . . . x . . . . . . . x . . .
+Hi-hat: x . x . x . x . x . x . x . x .
+```
+
+#### Synthwave and 80s pop (85 to 118 BPM)
+
+Plain and steady: the kick on 1 and 3, a big,
+roomy snare on 2 and 4, and sixteenth-note hi-hats. The character comes from the snare's
+long reverb, which you will add in module 08.
+
+```
+Step:   1 . . . 5 . . . 9 . . . 13. . .
+Kick:   x . . . . . . . x . . . . . . .
+Snare:  . . . . x . . . . . . . x . . .
+Hi-hat: x x x x x x x x x x x x x x x x
+```
+
+#### Reggaeton and dancehall (88 to 100 BPM)
+
+The "dembow" rhythm: four on the floor under a
+snare that plays a fixed, syncopated pattern, "boom, ch-boom, chick".
+
+```
+Step:   1 . . . 5 . . . 9 . . . 13. . .
+Kick:   x . . . x . . . x . . . x . . .
+Snare:  . . . x . . x . . . . x . . x .
+```
+
+Notice the family resemblance. Almost every chart has a snare or clap on beat 2, beat 4 or
+both. Genre lives mostly in the kick, the hi-hats and the tempo.
 
 ### Note clips and the Detail Editor
 
@@ -214,7 +320,7 @@ drag up or down.
 - 4/4 means four beats per bar. Beats split into eighths and sixteenths, and drum patterns
   usually sit on a 1/16 grid of 16 steps per bar.
 - The kick drives, the snare or clap marks the backbeat on 2 and 4, and the hi-hat keeps
-  time. Toms and cymbals add fills and accents.
+  time. Genres differ mostly in tempo, where the kicks land and what the hi-hats do.
 - Drum Machine holds a whole kit on one track. Double-click an empty lane to create a note
   clip, then double-click the clip to edit it.
 - In the Detail Editor's drum view on a 1/16 grid, double-click or use the Pen tool to add
