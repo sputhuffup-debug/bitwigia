@@ -8,9 +8,10 @@ shots:
     frame: Crop to the Export Audio dialog
     annotate: Highlight the format list, Tracks, Time Range and Open target folder when done
   - file: 02-mixer.png
-    status: todo
+    status: captured
     setup: >
-      The 64-bar song from module 06 with the Mixer panel open, faders balanced, hi-hats
-      panned slightly left and percussion slightly right, and Peak Limiter on the master.
-    frame: Crop to the Mixer panel
+      The 64-bar song from module 06 in the Mix view, faders balanced, Chords panned slightly
+      left and Lead slightly right, and Peak Limiter on the master. The empty space between
+      the track strips and the Master strip is cut out.
+    frame: Crop to the mixer strips
     annotate: Label a fader, a pan knob, the master track and its meter
