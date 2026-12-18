@@ -22,7 +22,7 @@ shots:
     frame: Mixer panel, "Tone" channel strip and the master channel strip
     annotate: Highlight the pan slider on the "Tone" channel
   - file: 04-master-meter.png
-    status: todo
+    status: captured
     setup: >
       Same project, Mix view, playback running. "Tone" fader raised so the master meter
       is just below the top. Peak hold readout visible.
