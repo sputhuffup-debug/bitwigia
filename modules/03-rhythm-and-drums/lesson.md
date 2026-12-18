@@ -34,7 +34,6 @@ A **time signature** says how many beats are in each bar. It is written like a f
 **4/4** means four beats per bar, and it is by far the most common in pop, rock, hip hop and
 dance music. You count it "1, 2, 3, 4, 1, 2, 3, 4". Bitwig shows the time signature in the
 transport, next to the tempo. Every new project starts in 4/4, and this course stays there.
-<!-- VERIFY: new 5.2.7 projects default to 4/4 -->
 
 ### Subdivisions
 
@@ -108,13 +107,18 @@ example making off-beat hi-hats softer, makes a programmed beat feel more human.
 
 1. Show the Device panel (press **D**).
 2. Click the **+** (Add Device) button. The Pop-up Browser opens.
-3. Type `Drum Machine`. Select the **Drum Machine** device, then click **Show Presets** near
-   the top of the browser to list ready-made drum kits for it.
-4. Pick a kit and add it to the track.
-   <!-- VERIFY: which Drum Machine kit presets ship with or are downloadable for 8-Track 5.2.7, and how a result is inserted from the Pop-up Browser (double-click, Enter?) -->
+3. Type `Drum Machine`. Click the **Drum Machine** device, then click **Show Presets for
+   Drum Machine** in the panel on the right of the browser. The list now shows only
+   ready-made drum kits for it.
+4. Click a kit, then press **Enter** (or click **OK**) to add it to the track.
 5. In the Drum Machine, each filled slot shows the drum's name. Click the small preview
    button at the bottom of a slot to hear it. Find the kick, the snare or clap, and the
    closed hi-hat.
+
+!!! note "No kits in the list?"
+    Drum kits come in sound packages. Open the Dashboard, go to the **Packages** tab and
+    install **Classic Drum Machines** (small) or **Acoustic Drums and Percussion** (large).
+    Then try again.
 
 ![A drum kit loaded in Drum Machine](images/01-drum-machine-kit.png)
 
@@ -122,10 +126,9 @@ example making off-beat hi-hats softer, makes a programmed beat feel more human.
 
 1. Make sure the Pointer tool is active (press **1**).
 2. In the Arranger, double-click in the `Drums` track's lane at bar 1. An empty note clip
-   appears.
-3. If the clip is not one bar long, hover over its top right edge until the cursor changes,
-   then drag the edge so the clip ends at bar 2.
-   <!-- VERIFY: default length of a clip created by double-clicking an empty Arranger lane in 5.2.7 -->
+   appears. It is one bar long, from bar 1 to bar 2.
+3. If the clip is a different length, hover over its top right edge until the cursor
+   changes, then drag the edge so the clip ends at bar 2.
 
 ### 4. Open the clip in the Detail Editor
 
@@ -171,8 +174,10 @@ loops it. Watch the cursor shape.
 
 ### 7. Add some feel with velocity
 
-1. In the Detail Editor, click **Velocity** in the list of note expressions.
-   <!-- VERIFY: where the expression list (Velocity, Chance, Gain, Pan...) sits in the Detail Editor in 5.2.7 and whether it needs to be shown first -->
+1. The note expressions are hidden at first. Click the **Show Note Expressions** button at
+   the bottom left of the Detail Editor. A small panel appears under the drum names with
+   **Velocity**, **Chance**, **Timbre**, **Pressure**, **Gain** and **Pan**. Click
+   **Velocity**.
 2. Hover over the velocity of the hi-hat on step 3 until a double-arrow cursor appears.
    Drag it down to about half.
 3. Do the same for the hi-hats on steps 7, 11 and 15 (the "and" between beats).

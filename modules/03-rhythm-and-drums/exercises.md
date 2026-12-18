@@ -78,5 +78,6 @@ Hi-hat: x . x . x . x . x . x . x . x .
 
 Open the **Play** menu in the transport and find the **Groove** section. Raise the
 **Shuffle** amount and listen to your hip hop beat. Shuffle only affects clips whose own
-Shuffle setting is on; look for it in the Inspector with the clip selected.
-<!-- VERIFY: location of the clip Shuffle toggle in the Inspector in 5.2.7 -->
+Shuffle setting is on. To check, select the clip in the Arranger and look in the Inspector
+on the left: the **Shuffle** button sits just below **Muted**, and it is orange when on. New
+clips have it on.
