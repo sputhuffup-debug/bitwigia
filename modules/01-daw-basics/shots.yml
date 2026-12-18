@@ -20,9 +20,9 @@ shots:
   - file: 03-add-track-menu.png
     status: captured
     setup: >
-      Same project. Click the Add menu (top right of the window, in the transport row)
-      so it is open.
-    frame: Top right of the window with the open Add menu
+      Same project. Click the Add button in the transport row, just left of Edit, so its
+      menu is open.
+    frame: Crop to the Add button and its open menu
     annotate: Highlight the Add Instrument Track menu item
   - file: 04-named-track.png
     status: captured
@@ -39,3 +39,36 @@ shots:
       asterisk on the project tab.
     frame: Full Bitwig window
     annotate: Highlight the project tab (name with no asterisk)
+  - file: 06-dashboard.png
+    status: captured
+    setup: >
+      Dashboard open on the User tab, Recent Projects page. The search box filtered to
+      "Module" so only the course project is listed (no personal project names).
+    frame: Crop to the Dashboard window
+    annotate: Highlight the New Project button and the Recent Projects page
+  - file: 07-footer.png
+    status: captured
+    setup: >
+      New project, Arrange view. Mouse resting over the empty Inspector so the footer shows
+      no hover hint.
+    frame: Crop to the footer strip, full window width
+    annotate: Highlight the i (Inspector) icon, the Device panel icon and the magnifying glass (Browser)
+  - file: 08-track-menu.png
+    status: captured
+    setup: >
+      New project. Right-click the Inst 1 track header so its menu is open.
+    frame: Crop to the track header and its open menu
+    annotate: Highlight Rename and the DELETE button
+  - file: 09-play-start-marker.png
+    status: captured
+    setup: >
+      Arranger zoomed out to show bars 1 to 6. Single-click in the top half of the Beat Ruler
+      at bar 5 so the Play Start Marker sits there.
+    frame: Crop to the Beat Ruler and the top of the Arranger
+    annotate: Highlight the blue Play Start Marker at bar 5
+  - file: 10-file-menu.png
+    status: captured
+    setup: >
+      Click FILE at the top left so the File menu is open.
+    frame: Crop to the open File menu
+    annotate: Highlight Save (Ctrl+S) and Close (Ctrl+W)

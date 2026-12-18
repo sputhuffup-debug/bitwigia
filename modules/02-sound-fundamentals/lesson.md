@@ -97,7 +97,7 @@ from a violin playing the same note.
 right, so sounds can appear to come from different places between your speakers.
 
 **Panning** means moving a sound to the left or right. Each track in Bitwig has a **pan**
-knob for this. In the middle, the sound comes equally from both sides.
+slider for this. In the middle, the sound comes equally from both sides.
 
 ### Digital audio: samples, sample rate and bit depth
 
@@ -142,6 +142,9 @@ with it. You will choose a sample rate and bit depth again when you export in mo
    Usually you can just start typing to search.
 4. Type `Test Tone`. Click the **Test Tone** result, then press **Enter** (or click **OK**)
    to add it to the track.
+
+    ![The Pop-up Browser with Test Tone found and selected](images/05-popup-browser.png)
+
 5. The tone starts as soon as the device is added, even when playback is stopped. Its
    **Gain** knob starts low, at about -30 dB. Keep it there for now.
 6. Look at the device. At the top is the **Waveform** selector (it starts on **Sine**).
@@ -172,6 +175,11 @@ with it. You will choose a sample rate and bit depth again when you export in mo
 2. Switch the shape from **Sine** to **Saw Up**. Same pitch, but a buzzier, brighter sound.
    That extra brightness is the harmonics.
 3. Try **Square** and **Tri** (triangle), then **White Noise**, which has no single pitch at all.
+
+To change the shape, click the **Waveform** selector at the top of the device and pick from
+the list.
+
+![The Test Tone's Waveform list](images/06-waveform-list.png)
 
 ### 6. Hear stereo
 

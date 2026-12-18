@@ -28,3 +28,24 @@ shots:
       11 and 15 at about half velocity.
     frame: Detail Editor panel
     annotate: Highlight the Velocity entry in the expression list and the lowered hi-hat velocities
+  - file: 05-drum-machine-browser.png
+    status: captured
+    setup: >
+      Drums track selected. Click + (Add Device), type "Drum Machine" and click the Drum
+      Machine device once so the right panel shows its details.
+    frame: Crop to the Pop-up Browser
+    annotate: Highlight the Drum Machine device and the Show Presets for Drum Machine button
+  - file: 06-empty-clip.png
+    status: captured
+    setup: >
+      Track renamed "Drums", Pointer tool (1). Double-click the Drums lane at bar 1 to make an
+      empty clip. Inspector shows the clip's settings.
+    frame: Crop to the Inspector, track headers and the Arranger up to bar 3
+    annotate: Highlight the clip from bar 1 to bar 2 and the Length field (1.0.0.00)
+  - file: 07-grid-panel.png
+    status: captured
+    setup: >
+      Clip open in the Detail Editor. Click the grid value at the bottom right, turn off
+      Adaptive and drag the value to 1/16. Hover the GRID heading so no tooltip shows.
+    frame: Crop to the bottom right of the Detail Editor with the grid panel open
+    annotate: Highlight the Adaptive button (off) and the 1/16 value

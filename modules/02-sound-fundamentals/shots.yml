@@ -28,3 +28,17 @@ shots:
       is just below the top. Peak hold readout visible.
     frame: Crop to the master channel strip and the "Tone" channel strip
     annotate: Highlight the master level meter and the peak hold readout
+  - file: 05-popup-browser.png
+    status: captured
+    setup: >
+      Audio track selected, Device panel open. Click the + (Add Device) button, type
+      "Test Tone" and click the result once so it is selected (not yet inserted).
+    frame: Crop to the Pop-up Browser
+    annotate: Highlight the search field, the Test Tone result and the OK button
+  - file: 06-waveform-list.png
+    status: captured
+    setup: >
+      Test Tone on the audio track. Click the Waveform selector at the top of the device so
+      its list is open.
+    frame: Crop to the Test Tone device and the open Waveform list
+    annotate: Highlight Sine, Tri, Square and Saw Up
