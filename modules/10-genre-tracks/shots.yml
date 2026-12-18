@@ -1,15 +1,15 @@
 module: 10-genre-tracks
 shots:
   - file: 01-house-arrangement.png
-    status: todo
+    status: captured
     setup: >
       The finished house project at 124 BPM: Drums, Bass, Stabs, Lead and Chops tracks,
       arranged over 32 bars as in the lesson's table (drums from bar 1, bass from 9, stabs
       and lead from 17, chops from 25). Arranger zoomed to show all 32 bars.
-    frame: Full Bitwig window
+    frame: Crop to the transport, track headers and Arranger
     annotate: Mark the four 8-bar sections and the parts that enter in each
   - file: 02-lofi-keys-chain.png
-    status: todo
+    status: captured
     setup: >
       Lo-fi project at 85 BPM. Keys track selected, Device panel open showing the keys
       instrument, then Filter with a lowered cutoff, then Bit-8.
