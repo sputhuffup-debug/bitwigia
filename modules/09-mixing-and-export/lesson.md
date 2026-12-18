@@ -105,7 +105,17 @@ can play anywhere.
 
 ## Walkthrough
 
+**What you will build:** a finished, balanced mix of your module 06 song, exported as a WAV
+file you can play anywhere. You will work in the order most producers do: levels first, then
+panning, then EQ, then depth, then the master, then export.
+
+Mix at a low, comfortable volume. Loud listening tires your ears fast and makes everything
+sound exciting, even when it is not balanced.
+
 ### 1. Reset and balance
+
+Most of a good mix is just the faders. Starting from silence and adding parts one at a time
+forces you to decide how loud each one really needs to be, instead of nudging everything up.
 
 1. Open a finished song from module 06. Click :bw-mixer-panel: in the footer to show the
    Mixer.
@@ -116,27 +126,57 @@ can play anywhere.
 
 ![The Mixer with faders and pan knobs](images/02-mixer.png)
 
+*Listen for:* each new part should make the mix feel fuller without making you lose track of
+the kick. If adding a part makes the kick disappear, that part is too loud or too boomy.
+
+*Leave headroom:* if the master meter hits the top, pull every fader down a little together
+rather than turning down the master.
+
 ### 2. Pan
+
+Panning spreads parts across the stereo field, so they stop standing on each other's toes.
+The heavy parts stay in the middle; the small, busy parts go to the sides.
 
 1. Leave kick, snare, bass and your lead in the centre.
 2. Turn the pan knob of the hi-hats a little to one side and the percussion a little to the
    other.
 3. If you have two pad or chord parts, pan them left and right.
 
+*Listen for:* on headphones, the mix should feel wider, with a clear gap in the middle where
+the kick, bass and lead live.
+
 ### 3. Carve with EQ
+
+Two parts that share the same frequencies blur into one. EQ cuts make room, so each part has
+its own lane. Here you cut, you do not boost.
 
 1. Solo the kick and bass with :bw-solo: and listen together. If they blur, put EQ-5 on the
    bass and cut a little where the kick booms.
 2. Put EQ-5 on every pad and chord track and cut their deepest lows.
 3. Un-solo and listen to the whole mix. Is every part still easy to hear?
 
+*Listen for:* after cutting the lows on pads and chords, the bass and kick suddenly sound
+tighter and clearer, even though you did not touch them.
+
+*Tip:* always judge EQ in the full mix. A sound can seem thin when soloed and still be
+perfect once everything plays.
+
 ### 4. Add depth
+
+A mix has a front and a back, like a stage. Dry, loud, bright parts feel close; wetter,
+quieter, darker parts feel far away. Using both makes the mix feel three-dimensional.
 
 1. Send pads and background parts to the reverb on FX 1 (module 08). Keep the lead, kick and
    bass mostly dry.
 2. Lower the volume of parts that should feel far away, and darken them a little with EQ.
 
+*Listen for:* the lead should feel like it is standing in front of the band, and the pads
+like a backdrop behind it.
+
 ### 5. Protect the master
+
+A limiter on the master is a safety net. It stops the loudest peaks from clipping and lets you
+bring the whole mix up to a healthy volume.
 
 1. Select the master track and show :bw-device-panel:.
 2. Add **Peak Limiter** as the last device. It has three knobs: **Input**, **Release** and
@@ -144,7 +184,13 @@ can play anywhere.
 3. Raise **Input** slowly until the mix gets louder and the limiter catches only the biggest
    peaks. If the drums start sounding flat, back off.
 
+*Listen for:* switch the limiter off and on at the same perceived volume. If the version with
+the limiter sounds squashed or the kick has lost its punch, you pushed it too hard.
+
 ### 6. Export
+
+Exporting turns your project into one audio file. Listening to it on other speakers is the
+real test of the mix, because nobody else will hear it on your setup.
 
 1. Choose **File > Export Audio...** (**Ctrl+Shift+B**).
 2. Under the formats, choose **WAVE** and also **MP3** if you want a small copy.
@@ -155,12 +201,19 @@ can play anywhere.
 
 ![The Export Audio dialog](images/01-export-audio.png)
 
+*If the file is silent or too short:* check that the time range is **Arrangement** and that
+your tracks play from the Arranger, not the Launcher (module 06).
+
+**Checkpoint:** a WAV file of your song that sounds balanced on at least two different
+speakers. Save the project as `Module 09 Mix`, and write down one thing you would change on
+the next mix.
+
 !!! play "Play around"
     - **Quiet mix test.** Turn your speakers right down. Can you still hear the kick, bass
       and lead? If one disappears, it needs more level or more space.
-    - **Mono check.** Collapse the mix to mono (one speaker) and listen. Panned parts that
-      vanish might need EQ room instead of panning room.
-      <!-- VERIFY: a way to listen in mono in 8-Track 5.2.7 -->
+    - **Mono check.** Put a **Tool** device last on the master and turn its **Width** knob
+      to 0%. The mix is now mono. Panned parts that vanish might need EQ room instead of
+      panning room. Set Width back to 100% when you are done.
     - **Reference track.** Import a song you love into a spare track and compare it with
       your mix at the same volume. Brighter? More bass? Wider?
     - **Car test.** Export, then play it in the car or on a cheap speaker. Every mix sounds
