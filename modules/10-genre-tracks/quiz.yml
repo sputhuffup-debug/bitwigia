@@ -31,23 +31,6 @@ questions:
       House bass bounces between the kicks: kick, bass, kick, bass. Keeping the bass off the
       kick also stops the two low sounds from fighting and keeps the low end clean.
     difficulty: easy
-  - id: q3
-    type: multiple_choice
-    objective: 2
-    question: >
-      A bass plays steady eighth notes that jump between a note and the same note one
-      octave higher. Which genre does that pattern suggest?
-    options:
-      - Synthwave
-      - Drum and bass
-      - Lo-fi hip hop
-      - Trap
-    answer: 0
-    explanation: >
-      The driving octave bass is a synthwave signature. Drum and bass uses long, slow notes,
-      lo-fi uses warm held roots, and trap uses long, booming 808 notes that start with the
-      kick.
-    difficulty: medium
   - id: q4
     type: true_false
     objective: 2
@@ -91,23 +74,6 @@ questions:
       timing, so turning Shuffle off or snapping everything to the grid would make it
       stiffer, not warmer.
     difficulty: medium
-  - id: q7
-    type: multiple_choice
-    objective: 4
-    question: >
-      8-Track has no Chorus effect. What does the lesson use on the synthwave pad to get a
-      similar swirling movement?
-    options:
-      - Phaser or Flanger at a low mix
-      - Bit-8 at full mix
-      - Peak Limiter
-      - EQ-DJ
-    answer: 0
-    explanation: >
-      Phaser and Flanger both add slow, sweeping movement, which is close to what a chorus
-      does. Used at a low mix, they make a pad feel wider and more alive without changing its
-      notes.
-    difficulty: medium
   - id: q8
     type: ordering
     objective: 5
@@ -123,3 +89,36 @@ questions:
       piece into an empty Device panel makes a Sampler, and notes in a clip then play it,
       with C3 at the original pitch and other keys higher or lower.
     difficulty: medium
+  - id: q9
+    type: multiple_choice
+    objective: 6
+    question: >
+      You are writing a hook over an F major chord (F, A and C). Which note is the safest
+      choice for the longest note of the bar?
+    options:
+      - A
+      - B
+      - G
+      - E
+    answer: 0
+    explanation: >
+      Long notes sound settled when they belong to the chord underneath, and A is part of F
+      major. The other notes can still work as short passing notes on the way to a chord note.
+    difficulty: medium
+  - id: q10
+    type: multiple_choice
+    objective: 6
+    question: >
+      Your track has a great four-bar loop, but it gets boring after a minute. What does the
+      lesson suggest first?
+    options:
+      - Make a second version of your parts and take some parts away for a while
+      - Add new parts until all 8 tracks are full
+      - Make the whole track louder with Peak Limiter
+      - Start a new project with a better loop
+    answer: 0
+    explanation: >
+      Small variations keep a repeated idea fresh, and removing parts creates contrast, so
+      their return feels big. Adding more on top or turning it up does not give the listener
+      any change.
+    difficulty: easy

@@ -210,3 +210,39 @@ shots:
       A clip holding the lo-fi chop chart from step 4e (C3, D3, E3) in a two-bar clip. Piano roll view, 1/16 grid.
     frame: Crop to the Detail Editor
     annotate: None needed
+  - file: 35-own-chords.png
+    status: captured
+    setup: >
+      A clip holding the example chords from step 5c (Am, F, G, Em, close together). Piano roll view, 1/16 grid.
+    frame: Crop to the Detail Editor
+    annotate: None needed
+  - file: 36-own-bass.png
+    status: captured
+    setup: >
+      A clip holding the example bass from step 5d (A1, F1, G1, E1). Piano roll view, 1/16 grid.
+    frame: Crop to the Detail Editor
+    annotate: None needed
+  - file: 37-own-hook-rhythm.png
+    status: captured
+    setup: >
+      A clip holding the one-note rhythm from step 5e (E5) in a one-bar clip. Piano roll view, 1/16 grid.
+    frame: Crop to the Detail Editor
+    annotate: None needed
+  - file: 38-own-hook.png
+    status: captured
+    setup: >
+      A clip holding the finished example hook from step 5e (A4 to G5). Piano roll view, 1/16 grid.
+    frame: Crop to the Detail Editor
+    annotate: None needed
+  - file: 39-own-fill.png
+    status: captured
+    setup: >
+      A clip holding the drum fill from step 5f. Acoustic Drums Kit 1 Processed loaded. Drum editor view, 1/16 grid.
+    frame: Crop to the Detail Editor
+    annotate: None needed
+  - file: 40-own-arrangement.png
+    status: captured
+    setup: >
+      The example song laid out as in the table in step 5g, with the final chord at bar 65.
+    frame: Crop to the Arranger tracks
+    annotate: None needed

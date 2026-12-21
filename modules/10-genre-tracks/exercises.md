@@ -63,6 +63,29 @@ tracks. Save often.
 - [ ] The flipped version clearly sounds like house.
 - [ ] You can explain which three changes made the biggest difference.
 
+## Exercise 6: One rhythm, three hooks
+
+1. Over your own four chords, write a one-bar rhythm on a single note.
+2. Copy it to four bars and turn it into a hook, using the three rules from section 5e.
+3. Make two more hooks with the *same* rhythm and different notes.
+4. Wait ten minutes, then keep the one you can still hum.
+
+**Done when:**
+
+- [ ] You have three hooks that share one rhythm.
+- [ ] The first and longest note of every bar belong to that bar's chord.
+
+## Exercise 7: The second track
+
+1. Write another track with the steps in section 5. Pick a different mood from last time.
+2. Do not look at any of my examples.
+3. Export it, even if you are not happy with it.
+
+**Done when:**
+
+- [ ] You have two finished audio files that you wrote yourself.
+- [ ] You can name one thing the second track does better than the first.
+
 ## Challenge (optional)
 
 Pick a genre that is not in this module, such as trap, drum and bass or reggaeton. Use the

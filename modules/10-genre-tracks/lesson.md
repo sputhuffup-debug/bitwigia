@@ -9,6 +9,7 @@ objectives:
   - Build an instrumental house track from an empty project within 8 tracks
   - Build a lo-fi hip hop track and a synthwave track from an empty project
   - Record your voice, cut it into vocal chops and play them with Sampler
+  - Write, arrange and export a track of your own from an empty project
 bitwig_version: "5.2.7"
 edition: 8-Track
 ---
@@ -22,10 +23,10 @@ edition: 8-Track
 
 ## Why this matters
 
-Up to now you have learned one skill at a time. This module puts them together. You will
+Up to now you have learned one skill at a time, and this module puts them together. You will
 build three short instrumental tracks from an empty project, each in a different genre. Along
-the way you will learn what makes a genre sound like itself, so you can make music in any
-style you like.
+the way you will learn what makes a genre sound like itself. Then you will put the recipes
+away and write a track of your own.
 
 ## Concepts
 
@@ -298,7 +299,7 @@ Am and F, one per bar.
 
 **What you will build:** three short finished tracks, one each of house, lo-fi hip hop and
 synthwave, plus vocal chops made from your own voice. Every note is written out for you, so
-you can copy first and get creative later.
+you can copy first. Then, in section 5, you write a full track of your own.
 
 Work like the pros do: get the drums and bass grooving first, then add harmony, then the hook,
 and only then arrange. If the first two parts do not make you nod your head, more parts will
@@ -972,6 +973,296 @@ semitone. **+12** and **-12** move it one octave.
 **Checkpoint:** a Chops track playing in at least one of your projects. Save each project
 again. You now have three finished sketches in three genres, all made from scratch.
 
+### 5. Write your own track
+
+So far you have copied my notes. Now you choose them. The clicks are the same ones you have
+used all module. What is new is *deciding*.
+
+**What you will build:** a finished track of your own, about 64 bars long, with a beginning, a
+quiet middle, a big return and a real ending.
+
+Each step gives you a simple rule and a few choices. It also shows what I picked, under **My
+example**. If you get stuck, copy my example for that step and carry on. You can change it
+later.
+
+!!! tip "Finished beats perfect"
+    Give yourself about 15 minutes per step. Your first track is not supposed to be your best
+    one. It is supposed to be *done*, because finishing teaches you things that starting
+    never will.
+
+#### 5a. Decide before you click
+
+An empty project is scary because anything is possible. Make three quick choices and most of
+that goes away.
+
+1. Pick a mood from the table. Go with your first reaction.
+
+    | Mood | Tempo | Chords, one per bar | Beat (module 03) |
+    |------|-------|---------------------|------------------|
+    | Rainy and thoughtful | 80 to 88 | Fmaj7 Em7 Dm7 Cmaj7 | Boom bap |
+    | Driving at night | 95 to 105 | Am G F G | Synthwave |
+    | Hopeful but tense | 115 to 122 | Am F G Em | House |
+    | Sunny and open | 120 to 126 | C G Am F | House |
+
+2. Create a new project and set the tempo.
+3. Save it under a name that describes the mood, such as `Last Bus Home`. A name gives you
+   something to aim at.
+4. Play one song you love that has this mood. Write down three things you notice, such as
+   "quiet start" or "the bass is simple".
+
+**My example:** hopeful but tense, 118 BPM, Am F G Em, house beat.
+
+#### 5b. Start with a borrowed beat
+
+Nobody owns a kick on every beat. Borrow the groove and save your ideas for the parts people
+hum.
+
+1. Make a `Drums` track and load a kit.
+2. Build the beat for your mood as a one-bar clip. Section 1b, 2b or 3b shows each step.
+3. Repeat it to bar 9 (move 5), so you have something to play along with.
+4. Change *one* thing. Move a kick, drop a hat or add a soft extra snare. Now it is yours.
+
+*Listen for:* does your head move? If not, check the tempo first. A few BPM up or down can
+wake a beat up.
+
+#### 5c. Choose your chords
+
+1. Add a track named `Chords` (move 1). Pick a soft sound from *Pad* or *Electric Piano*.
+2. Make a four-bar clip at bar 1 (move 2) and draw your four chords as long notes.
+3. Play it. The chords may jump around, because each one starts from its own root.
+4. Smooth them out. Move single notes up or down by an octave (**Up** or **Down** 12 times)
+   until each chord sits close to the one before it. It is the same chord with its notes in a
+   new order.
+
+**My example:** notice that every note only moves a little, or not at all.
+
+| Bar | Chord | Notes, from low to high |
+|-----|-------|-------------------------|
+| 1 | A minor | A3 C4 E4 |
+| 2 | F major | A3 C4 F4 |
+| 3 | G major | B3 D4 G4 |
+| 4 | E minor | B3 E4 G4 |
+
+![Four chords that sit close together: Am, F, G, Em](images/35-own-chords.png)
+
+*Listen for:* a smooth set of chords sounds like one person breathing. A jumpy set sounds like
+someone climbing over furniture.
+
+*If none of the progressions feel right:* swap the order of two bars, or play one chord for two
+bars. Stop as soon as you want to hear it again.
+
+#### 5d. Write the bass
+
+You need only two rules. Play the *root* of each chord, the note it is named after. Then
+choose a rhythm that fits around the kick.
+
+1. Add a `Bass` track (move 1) with a *Synth Bass* preset, and make a four-bar clip.
+2. In bar 1, put the root somewhere between C1 and C2.
+3. Pick a rhythm:
+    - *Between the kicks* bounces, like house.
+    - *With the kick* hits hard, like hip hop.
+    - *Steady eighths* drive, like synthwave.
+4. Copy the bar and move it to each new root (move 4).
+5. Take one note away. Basslines often get better when they get emptier.
+
+**My example:** one long note with the kick, then three short bounces.
+
+```
+Step:   1 . . . 5 . . . 9 . . . 13. . .
+Bar 1:  A - - . . . A . . . A . . . A .
+Bar 2:  F - - . . . F . . . F . . . F .
+Bar 3:  G - - . . . G . . . G . . . G .
+Bar 4:  E - - . . . E . . . E . . . E .
+```
+
+![The example bass over four bars: A, F, G, E](images/36-own-bass.png)
+
+To build it, draw bar 1 on A1. Copy it and press **Down** 4. Copy again and press **Up** 2. Copy
+once more and press **Down** 3.
+
+**Checkpoint:** drums, chords and bass loop together, and you would listen for a minute
+without getting annoyed. Save.
+
+#### 5e. Find a hook, rhythm first
+
+Do not hunt for clever notes. Most hooks are a catchy *rhythm* with simple notes on top.
+
+1. Loop the track and tap or mumble a rhythm over it. "Da, da, da-daaa" is perfect. Nobody is
+   listening.
+2. Add a `Lead` track (move 1) and make a four-bar clip.
+3. Draw your rhythm in bar 1 using **one single note**. Four or five hits is plenty. Leave some
+   steps empty at the end.
+
+    ```
+    Step:   1 . . . 5 . . . 9 . . . 13. . .
+    Bar 1:  E . . E . . E . E - - - . . . .
+    ```
+
+    ![A hook rhythm on one repeated note](images/37-own-hook-rhythm.png)
+
+4. Is it catchy on one note? If it is, the hook will work. If not, fix the rhythm before
+   you touch the notes.
+5. Copy bar 1 to all four bars.
+6. Now move notes up and down, using these three rules:
+    - Put the **first** note and the **longest** note of each bar on a note from that bar's
+      chord.
+    - Let the short notes in between step to a neighbour.
+    - End bar 4 on a note that makes you want to hear bar 1 again.
+
+**My example:** the rhythm never changes. Only the notes do.
+
+```
+Step:   1 . . . 5 . . . 9 . . . 13. . .
+Bar 1:  E . . E . . D . C - - - . . . .
+Bar 2:  C . . C . . D . A - - - . . . .
+Bar 3:  D . . D . . E . G - - - . . . .
+Bar 4:  E . . E . . D . B - - - . . . .
+```
+
+![The finished hook: the same rhythm, with new notes in each bar](images/38-own-hook.png)
+
+Use A4, B4, C5, D5, E5 and G5. Check bar 2 against the rules: the chord is F major, which is F,
+A and C. The first note is C and the longest is A. Both belong to the chord.
+
+*The hum test:* stop playback, make a cup of tea, then try to hum your hook. If you can, keep
+it. If you cannot, use fewer notes.
+
+!!! flavor "Do the sounds suit each other?"
+    Play everything at once and ask three questions.
+
+    - *Can I hear each part?* If two parts blur, they live in the same place. Move one up or
+      down an octave.
+    - *Is only one part the star?* A bright lead wants soft chords. Bright chords want a
+      simple, round lead.
+    - *Do they share a mood?* A warm piano and a razor-sharp lead can feel like two different
+      songs. Try three other presets before you change any notes.
+
+#### 5f. Make a second version of each part
+
+This is the step that turns a loop into a song. Your ear gets tired of anything it hears
+unchanged for too long. You do not need new ideas, only *variations* on the ones you have.
+
+Call the clips you have **A**. Now make a **B** for the hook and the drums:
+
+1. In the Arranger, click the Lead clip and press **Ctrl+C**.
+2. Click an empty spot on the same track, further right at bar 70, and press **Ctrl+V**. Bar 70
+   is your parking space.
+3. Open the copy and change *one* thing. For a hook, change the last bar.
+
+    ```
+    Step:   1 . . . 5 . . . 9 . . . 13. . .
+    Bar 4:  E . . E . . G . E - - - - - - -
+    ```
+
+    This ending reaches up to G and then holds a long E, so it feels braver than the first one.
+
+4. Do the same for the drums, but make a **fill**: one bar that breaks the pattern and says
+   "something is coming".
+
+    ```
+    Step:   1 . . . 5 . . . 9 . . . 13. . .
+    Kick:   x . . . x . . . . . . . . . . .
+    Snare:  . . . . x . . . x . x . x x x x
+    Hi-hat: . . o . . . o . . . . . . . . .
+    ```
+
+    ![A one-bar drum fill: the kick stops and the snare speeds up](images/39-own-fill.png)
+
+*Listen for:* in the fill, the kick drops out halfway and the snare speeds up. It should feel
+like running up to a jump.
+
+More easy ways to make a B:
+
+- Move the hook up one octave.
+- Take out every second bass note.
+- Turn long chords into short stabs, using the house rhythm from section 1d.
+
+!!! tip "Want a different key?"
+    Do it now, while you have few clips. Open each Chords, Bass and Lead clip, press **Ctrl+A**
+    and press **Up** the *same* number of times in each one. Twice moves the whole song from A
+    minor to B minor. Leave the drums alone, because their rows are drums, not notes.
+
+#### 5g. Lay out the song
+
+Your three earlier tracks only ever added parts. This one also takes them away. The quiet
+section in the middle is what makes the return feel huge.
+
+| Bars | Section | Drums | Bass | Chords | Lead |
+|------|---------|-------|------|--------|------|
+| 1 to 8 | Intro | | | A | |
+| 9 to 16 | Groove | A | A | A | |
+| 17 to 32 | Main part | A, fill in bar 32 | A | A | A |
+| 33 to 40 | Breakdown | fill in bar 40 | | A | A |
+| 41 to 56 | Big return | A | A | A | B |
+| 57 to 64 | Outro | A | A | | |
+| 65 | The end | | one note | one chord | |
+
+Build it one track at a time, from top to bottom.
+
+1. **Drums:** drag the clip to bar 9 and set its bottom right edge to bar 32. Copy the clip to
+   bar 41 and repeat it to bar 65. Paste the fill at bar 32 and again at bar 40.
+2. **Bass:** drag the clip to bar 9 and repeat it to bar 33. Copy it to bar 41 and repeat it to
+   bar 65.
+3. **Chords:** repeat the clip from bar 1 to bar 57.
+4. **Lead:** drag hook A to bar 17 and repeat it to bar 41. Drag hook B from its parking space to
+   bar 41 and repeat it to bar 57.
+5. Delete anything still sitting at bar 70, or it will end up in your export.
+
+*If a clip refuses to land on bar 32 or 40:* you are zoomed out too far, so clips snap to every
+second bar. Zoom in until the ruler shows every bar number, then drag again.
+
+![A full song layout: intro, groove, main part, breakdown, big return and outro](images/40-own-arrangement.png)
+
+Now sit back and play it from bar 1 without touching anything. Note the bar number whenever you
+get bored. That is where something should change.
+
+*Listen for:* bar 33. When the drums vanish, the hook should suddenly feel lonely. Then the
+fill rolls in at bar 40, and bar 41 should feel like the lights coming on.
+
+#### 5h. Give it a real ending
+
+A track that just stops sounds like a mistake. The simplest ending is to go home.
+
+1. At bar 65, make a one-bar clip on the Chords track. Draw your *home* chord, held for the whole
+   bar. If your chords use only the white keys and feel dark, home is A minor. If they feel
+   sunny, it is C major. If you changed key in 5f, move this chord up by the same amount.
+2. Do the same on the Bass track with one long home note.
+3. Play from bar 61.
+
+*Listen for:* a feeling of landing. If it still feels like it is asking a question, check that
+the bass plays the chord's root.
+
+#### 5i. Polish and export
+
+You already know these moves. Keep each one short, and resist rewriting the song.
+
+1. **Build a wave.** On Chords, automate the filter so it opens slowly over bars 1 to 8 (module
+   06, step 6).
+2. **Make room for the kick.** For a dance track, add the sidechain pump to the bass (module 08,
+   step 7). For a slow track, skip it.
+3. **Add space.** Put a little **Reverb** on Chords and **Delay+** on Lead. Leave the bass and
+   kick dry.
+4. **Balance.** Pull all the faders down. Bring up the kick, then bass, then lead, then chords
+   (module 09, step 1).
+5. **Protect.** Add **Peak Limiter** last on the master track (module 09, step 5).
+6. **Export.** Choose **File > Export Audio...** and set the time range to **Arrangement**
+   (module 09, step 6).
+7. Listen on your phone tomorrow, not tonight. Write down one thing to do better in the *next*
+   track, then leave this one alone.
+
+**Checkpoint:** an audio file of a track that did not exist until you wrote it. You are not
+copying any more. You are a producer.
+
+!!! note "Stuck? Try one of these"
+    - *Everything sounds boring:* mute the part you are proudest of. Sometimes it is in the
+      way.
+    - *I cannot find a hook:* use only A, C and E. Three notes, one good rhythm.
+    - *It sounds messy:* mute parts until it sounds good, then bring them back one at a time.
+    - *I keep changing sounds:* choose one, then do not open the browser again until 5i.
+    - *I only have a loop:* skip ahead to 5g and lay it out anyway. Holes in the song tell you
+      what is missing.
+    - *I hate it today:* save it, sleep, and listen again. Tired ears are unkind.
+
 !!! play "Play around"
     - *Genre swap.* Take the house project, drop the tempo to 85 and swap in the boom bap
       beat. Keep the chords. Is it lo-fi now?
@@ -994,6 +1285,8 @@ again. You now have three finished sketches in three genres, all made from scrat
   filter or vary the rhythm every eight bars.
 - **Chops out of key.** Repitch chops to notes in the key. If one sounds wrong, move it up or
   down one semitone until it fits.
+- **Living in the loop.** Polishing four bars for weeks feels like work, but it is not a song.
+  Lay it out early, even if it is rough.
 - **Loud vocal recordings that clip.** Watch the audio track's meter while you record and stay
   well below the top (module 02).
 
@@ -1006,7 +1299,7 @@ again. You now have three finished sketches in three genres, all made from scrat
 - Leads and chords also follow genre habits: stabs in house, soft jazzy keys in lo-fi,
   arpeggios and pads in synthwave, short falling loops in trap, long smooth notes in drum and
   bass, and question-and-answer hooks in pop.
-- A short track builds up over 32 bars by adding one part at a time, and all of it fits within
-  8 tracks.
-- Vocal chops are short pieces of your own voice, played with Sampler or repitched with the
-  Pitch buttons, and they add a human sound without lyrics.
+- A short track builds up by adding one part at a time within 8 tracks. Vocal chops, short
+  pieces of your own voice played with Sampler, add a human sound without lyrics.
+- To write your own track, decide the mood first, find the hook's rhythm before its notes, make a
+  second version of each part, and take parts away so their return feels big.
