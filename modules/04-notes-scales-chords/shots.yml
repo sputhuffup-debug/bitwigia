@@ -8,3 +8,21 @@ shots:
       Detail Editor with the note names visible on the keyboard at the left.
     frame: Crop to the Detail Editor
     annotate: Label each bar with its chord name
+  - file: 02-pop-four.png
+    status: captured
+    setup: >
+      A clip holding C, G, Am and F triads, one bar each, in a four-bar clip. Piano roll view.
+    frame: Crop to the Detail Editor
+    annotate: None needed
+  - file: 03-steps-and-leaps.png
+    status: captured
+    setup: >
+      A clip holding the Steps and leaps figure's melody in a two-bar clip. Piano roll view.
+    frame: Crop to the Detail Editor
+    annotate: None needed
+  - file: 04-question-and-answer.png
+    status: captured
+    setup: >
+      A clip holding the Question and answer figure's melody in a two-bar clip. Piano roll view.
+    frame: Crop to the Detail Editor
+    annotate: None needed
