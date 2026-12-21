@@ -1,7 +1,7 @@
 ---
 id: 10-genre-tracks
 title: Building Tracks in Three Genres
-duration_minutes: 180
+duration_minutes: 240
 prerequisites: [01-daw-basics, 02-sound-fundamentals, 03-rhythm-and-drums]
 objectives:
   - Describe the tempo, drums, bass and lead parts that define a genre
@@ -240,38 +240,143 @@ Arp:   A C E a A C E a A C E a A C E a
 
 ![Synthwave arpeggio in the piano roll: A minor climbing in sixteenths](images/15-arp-synthwave.png)
 
+The next three leads are longer than one bar, so each row of the chart is one bar. Play the
+rows in order, from top to bottom.
+
 #### Trap
 
 A dark bell, pluck or piano plays a short two-bar loop high above the 808. The melody repeats
 almost unchanged for the whole song, so it must be catchy.
+
+```
+Step:   1 . . . 5 . . . 9 . . . 13. . .
+Bar 1:  E . . E . . D . C . . . B . . .
+Bar 2:  C . . C . . B . A - - - . . . .
+```
+
+![Trap bell loop in the piano roll: it falls from E5 to A4 over two bars](images/16-lead-trap.png)
+
+The tune only ever falls, from E5 down to A4. That is where the dark mood comes from. The gaps
+matter too: they leave room for the fast hi-hats. Try a *Bell* preset in Polymer.
 
 #### Drum and bass
 
 Wide pads and short stabs float over the drums at half speed. Leads, when there are any, are
 long and smooth to contrast with the busy beat.
 
+```
+Step:   1 . . . 5 . . . 9 . . . 13. . .
+Bar 1:  E - - - - - - - - - - - D - - -
+Bar 2:  C - - - - - - - B - - - - - - -
+```
+
+![Drum and bass lead in the piano roll: four long notes over two bars](images/17-lead-drum-and-bass.png)
+
+Four notes in two whole bars, while the drums race past underneath. It feels like watching
+clouds from a fast train. Use E5, D5, C5 and B4 with plenty of reverb.
+
 #### Pop and most other genres
 
 A hook, repeated. Writers often use call and response: two bars that ask, two bars that
 answer, then the whole four bars again.
 
+```
+Step:   1 . . . 5 . . . 9 . . . 13. . .
+Bar 1:  E . E . G . E . D . C . . . . .
+Bar 2:  D . D . E . G . D - - - . . . .
+Bar 3:  E . E . G . E . D . C . . . . .
+Bar 4:  D . D . E . D . C - - - . . . .
+```
+
+![Pop hook in the piano roll: four bars, with bars 1 and 3 the same](images/18-lead-pop.png)
+
+Bars 1 and 3 are the same, so your ear learns the tune quickly. Bar 2 stops on D, which feels
+like a question. Bar 4 stops on C, which feels like the answer. Play it over the chords C, G,
+Am and F, one per bar.
+
 ## Walkthrough
 
 **What you will build:** three short finished tracks, one each of house, lo-fi hip hop and
-synthwave, plus vocal chops made from your own voice. Each one is a recipe you can reuse:
-once you know what makes a genre tick, you can start any new track in that style in minutes.
+synthwave, plus vocal chops made from your own voice. Every note is written out for you, so
+you can copy first and get creative later.
 
 Work like the pros do: get the drums and bass grooving first, then add harmony, then the hook,
 and only then arrange. If the first two parts do not make you nod your head, more parts will
 not fix it.
 
 !!! note "Before you start"
-    This module uses skills from every earlier module. If a step mentions something you do not
-    know yet, the earlier module named in brackets explains it. Each track is 32 bars long:
-    about one minute.
+    Each track is 32 bars long: about one minute. You do not have to do all three in one
+    sitting. One track is a great evening. Stop at any checkpoint, save, and come back.
 
-All three tracks use the key of A minor and only the white keys of the keyboard, so you do
-not need to worry about wrong notes.
+All three tracks are in A minor and use only the white keys, so it is hard to play a wrong
+note.
+
+### Five moves you will use in every track
+
+You will repeat the same five moves again and again. Read them once now. Come back here
+whenever a step says "move 2" and you are not sure what to click.
+
+#### Move 1: Add a track with a sound
+
+1. Right-click the empty space below the track headers and choose **Add Instrument Track**.
+2. Right-click the new header, choose **Rename**, type the name and press **Enter**.
+3. Press **D** to show the Device panel, then click :bw-add-device:. The Pop-up Browser opens.
+4. Type `Polymer`.
+5. On the left, find the list of categories: *Bell*, *Lead*, *Pad*, *Synth Bass* and so on.
+   Click the one the step asks for. If the list is hidden, click **Category** first. You may
+   need to scroll down to find *Synth Bass*.
+6. Click a preset name, then click **OK**.
+
+![The Pop-up Browser with Polymer typed in and the Synth Bass category selected](images/19-polymer-presets.png)
+
+*If a preset named in this lesson is not in your list:* pick another from the same category.
+The notes matter more than the exact sound.
+
+#### Move 2: Make a four-bar clip
+
+1. Press **1** for :bw-pointer:.
+2. Double-click the track's empty lane at bar 1. A one-bar clip appears.
+3. Hover over the clip's **top** right edge until the cursor changes. Drag it right to bar 5.
+   The clip now covers bars 1, 2, 3 and 4.
+4. Double-click the clip to open it in :bw-detail-editor:.
+5. Check that the grid value at the bottom right says **1/16**. If not, click it, turn off
+   **Adaptive** and set it to **1/16** (module 03).
+
+#### Move 3: Copy a chart into the piano roll
+
+1. Find the note's row using the keyboard on the left. C2, C3 and C4 are labelled. Scroll up
+   or down if the row you need is out of view.
+2. Count the steps from the left edge of the bar. Each beat is four steps, so step 5 is where
+   beat 2 starts.
+3. Double-click the box to add a note.
+4. For a long note, drag the note's right edge until it covers all of its `-` steps.
+5. Added a wrong one? Click it and press **Delete**, or press **Ctrl+Z**.
+
+*To check a note's name:* click the note and look at **Key** in the Inspector on the left.
+
+#### Move 4: Copy a bar and move it to a new chord
+
+This move saves you a lot of clicking. You draw one bar, and Bitwig makes the others.
+
+1. In the piano roll, press on an empty spot at the very start of bar 1, above the notes. Drag
+   down and right to the end of bar 1, so the whole bar lights up.
+2. Press **Ctrl+D**. A copy appears in the next bar, already selected.
+3. Press the **Down** or **Up** arrow key. Each press moves the copy by one **semitone**, the
+   smallest step on the keyboard.
+
+![Bar 1 selected from edge to edge, ready to copy](images/20-select-a-bar.png)
+
+*If the copy lands in the wrong place:* you selected the notes but not the whole bar. Bitwig
+puts the copy right after whatever you selected. Press **Ctrl+Z** and drag again, from the
+bar's left edge to its right edge.
+
+#### Move 5: Repeat a clip along the timeline
+
+1. In the Arranger, hover over the clip's **bottom** right edge until the loop cursor appears.
+2. Drag right to the bar where the part should stop.
+
+*Top edge or bottom edge?* The top edge makes the clip *longer*, with empty space to fill. The
+bottom edge makes it *repeat*.
 
 ### 1. House track (124 BPM)
 
@@ -279,93 +384,331 @@ House lives on its four-on-the-floor kick and its off-beat bass. The kick says "
 the bass in the gaps between kicks makes the groove bounce. Get those two right and the track
 already works.
 
+**The plan:** five tracks, built in this order: Drums, Bass, Stabs, Lead, Vocal chops.
 
-Plan: five tracks. Drums, Bass, Stabs, Lead and Vocal chops.
+#### 1a. Set up the project
 
-1. Create a new project. Set the tempo to `124`.
-2. **Drums.** Rename the instrument track to `Drums` and load a kit into Drum Machine
-   (module 03). Make a one-bar clip with the house beat from module 03: kick on every beat,
-   clap on 2 and 4, open hi-hat on the off-beats. Loop it to bar 33.
-3. **Bass.** Add an instrument track named `Bass`. Add **Polymer** and pick a bass preset:
-   click Polymer in the Pop-up Browser, then **Show Presets for Polymer**, and try names that
-   sound like a bass.
-4. Make a four-bar clip on the Bass track. Program the house off-beat bass from the chart in
-   Concepts, one root note per bar: A in bar 1, F in bar 2, C in bar 3, G in bar 4. Play the
-   notes around the C2 octave.
-5. **Stabs.** Add an instrument track named `Stabs` with a Polymer preset that sounds like a
-   short chord or pluck. Program these chords as short stabs, using the house chord rhythm:
+1. Create a new project.
+2. Double-click the tempo in the transport, type `124` and press **Enter**.
+3. Save it straight away as `Module 10 House`. Then press **Ctrl+S** after every part you
+   finish.
 
-    | Bar | Chord | Notes |
-    |-----|-------|-------|
-    | 1 | A minor | A C E |
-    | 2 | F major | F A C |
-    | 3 | C major | C E G |
-    | 4 | G major | G B D |
+#### 1b. Build the drums
 
-6. **Lead.** Add an instrument track named `Lead`. Write a one-bar hook using only the notes
-   A, C, D and E. Repeat it for four bars, changing just the last note of bar 4.
-7. **Space.** Add **Reverb** to the Stabs track after Polymer so the stabs sound roomy
-   (module 08).
-8. **Arrange.** Copy the clips so the track builds up over 32 bars:
+The drums come first because everything else has to lock to them.
 
-    | Bars | Playing |
-    |------|---------|
-    | 1 to 8 | Drums only |
-    | 9 to 16 | Drums, Bass |
-    | 17 to 24 | Drums, Bass, Stabs, Lead |
-    | 25 to 32 | Drums, Bass, Stabs, Lead, Vocal chops (section 4) |
+1. Rename the instrument track to `Drums` and load a kit into Drum Machine (module 03).
+2. Double-click the lane at bar 1 to make a one-bar clip. Leave it one bar long.
+3. Double-click the clip, then click the drum pads icon to see one row per drum.
+4. Add the **kick** on steps 1, 5, 9 and 13. Play it. *You should hear:* a steady thump on
+   every beat.
+5. Add the **clap** on steps 5 and 13. No clap in your kit? Use the snare.
+6. Add the **open hi-hat** on steps 3, 7, 11 and 15.
 
-9. Save the project as `Module 10 House`.
+    ```
+    Step:   1 . . . 5 . . . 9 . . . 13. . .
+    Kick:   x . . . x . . . x . . . x . . .
+    Clap:   . . . . x . . . . . . . x . . .
+    Hi-hat: . . o . . . o . . . o . . . o .
+    ```
+
+    ![The house beat in the drum editor](images/21-house-drums.png)
+
+7. Repeat the clip all the way to bar 33 (move 5). That gives you 32 bars of drums.
+8. Click in the top half of the Beat Ruler at bar 1 and press **Space**.
+
+*Listen for:* "boom, tss, boom, tss". The open hat should feel like it lifts you off the
+ground between the kicks.
+
+*If it feels stiff or wrong:* check the hats first. If they sit on steps 1, 5, 9 and 13 they
+hide behind the kick, and the bounce disappears.
+
+#### 1c. Add the bass
+
+1. Add a track named `Bass` (move 1). Choose the category *Synth Bass* and try the preset
+   `101 Thick`.
+2. Make a four-bar clip at bar 1 (move 2).
+3. Scroll down in the piano roll until you see C1 and C2. The bass lives down there.
+4. In bar 1, add a short note on **A1** at steps 3, 7, 11 and 15. A1 is the white key two
+   below C2.
+5. Select the whole of bar 1 and press **Ctrl+D** (move 4). Press **Down** 4 times. Bar 2 is
+   now **F1**.
+6. Press **Ctrl+D** again. Press **Up** 7 times. Bar 3 is now **C2**.
+7. Press **Ctrl+D** once more. Press **Down** 5 times. Bar 4 is now **G1**.
+
+    ```
+    Step:   1 . . . 5 . . . 9 . . . 13. . .
+    Bar 1:  . . A . . . A . . . A . . . A .
+    Bar 2:  . . F . . . F . . . F . . . F .
+    Bar 3:  . . C . . . C . . . C . . . C .
+    Bar 4:  . . G . . . G . . . G . . . G .
+    ```
+
+    ![Four bars of house bass: A, F, C, G](images/22-house-bass.png)
+
+8. Click :bw-solo: on Drums and on Bass, and play from bar 1.
+
+*Why those counts:* A down to F is 4 semitones, F up to C is 7, and C down to G is 5. You do
+not need to memorise that. It is just how far apart the keys are.
+
+*Listen for:* kick, bass, kick, bass. The bass should land in the gaps, never on top of a
+kick. That push and pull is the house bounce.
+
+*If the low end sounds like mud:* the bass notes are too long. Drag their right edges back so
+each one is a single step. If the bass drowns the kick, lower the volume slider in the Bass
+track's header.
+
+**Checkpoint:** drums and bass make you nod. Do not go on until they do.
+
+#### 1d. Add the chord stabs
+
+Stabs are the chords played short and punchy. They add the feeling on top of the groove.
+
+1. Click :bw-solo: on Drums and Bass again to turn solo off.
+2. Add a track named `Stabs` (move 1). Choose the category *Plucks* and try `Saw Pluck`.
+3. Make a four-bar clip at bar 1 (move 2).
+4. In bar 1, add a short note on **A3** at steps 3, 7, 11, 14 and 16. That is the stab rhythm.
+5. Add the same five steps on **C4**, then on **E4**. Three notes stacked up make the chord A
+   minor.
+
+    ```
+    Step:   1 . . . 5 . . . 9 . . . 13. . .
+    Chord:  . . x . . . x . . . x . . x . x
+    ```
+
+6. Play it. Then fill the other three bars with the same rhythm and these chords:
+
+    | Bar | Chord | Notes | Quick way to get there |
+    |-----|-------|-------|------------------------|
+    | 1 | A minor | A3 C4 E4 | Draw it by hand |
+    | 2 | F major | F3 A3 C4 | Copy bar 1, **Down** 4, then fix the middle note (step 7) |
+    | 3 | C major | C4 E4 G4 | Copy bar 2, **Up** 7 |
+    | 4 | G major | G3 B3 D4 | Copy bar 3, **Down** 5 |
+
+7. *The fix in bar 2:* after moving the copy down, its middle notes sit on a black key, G#3.
+   Drag a box around just those five middle notes and press **Up** once. They move to A3.
+   Then select the whole of bar 2 again before you copy it to bar 3.
+
+![House stabs over four bars: Am, F, C, G](images/23-house-stabs.png)
+
+!!! flavor "You just turned minor into major"
+    Moving that one middle note is the whole difference between a minor chord and a major
+    one. Press **Down** and **Up** on it while the clip plays. Down is moody. Up is sunny.
+
+*Listen for:* the last two stabs, on steps 14 and 16, tumble into the next bar. That little
+stumble keeps the loop rolling.
+
+#### 1e. Write the hook
+
+The lead is the part people hum. It uses only A, C, D and E, which sit well over all four chords.
+
+1. Add a track named `Lead` (move 1). Choose the category *Lead* and try `2020 Lead`.
+2. Make a four-bar clip at bar 1 (move 2).
+3. Copy bar 1 of this chart. Use **A4** for the A, and **C5**, **D5** and **E5** just above it.
+4. Copy bar 1 to bars 2, 3 and 4: select the whole bar, then press **Ctrl+D** three times. Do
+   not press any arrow keys this time.
+5. In bar 4, drag the very last note down from C5 to **A4**.
+
+    ```
+    Step:   1 . . . 5 . . . 9 . . . 13. . .
+    Bar 1:  A . . C . . D . E - . . D . C .
+    Bar 2:  A . . C . . D . E - . . D . C .
+    Bar 3:  A . . C . . D . E - . . D . C .
+    Bar 4:  A . . C . . D . E - . . D . A .
+    ```
+
+    ![The house hook: the same bar four times with a new last note](images/24-house-hook.png)
+
+*Listen for:* bars 1 to 3 feel like they are waiting for something. The A at the end of bar 4
+feels like coming home.
+
+*If the lead shouts over everything:* lower its volume slider until you can still hear the
+clap clearly.
+
+#### 1f. Add some space
+
+Right now everything sounds like it is pressed against your nose. Reverb moves the stabs back
+into a room.
+
+1. Click the `Stabs` header and press **D**.
+2. Click :bw-add-device: to the **right** of Polymer. Type `Reverb`, click it and click **OK**.
+3. Turn the Reverb's **Mix** all the way down. Play the track, then raise it slowly.
+4. Stop when you notice the room. Then turn it back a little.
+
+*Listen for:* the stabs should have a soft tail, but you should still hear each hit clearly.
+
+#### 1g. Arrange it
+
+You have a four-bar loop with everything playing. Now you decide *when* each part arrives.
+Holding parts back is what makes them exciting.
+
+| Bars | Playing | Feeling |
+|------|---------|---------|
+| 1 to 8 | Drums | "Something is coming" |
+| 9 to 16 | Drums, Bass | The groove arrives |
+| 17 to 24 | Drums, Bass, Stabs, Lead | Hands in the air |
+| 25 to 32 | Everything, plus Vocal chops (section 4) | The peak |
+
+1. **Drums:** already done. They run from bar 1 to bar 33.
+2. **Bass:** drag the clip right until it starts at bar 9. Then repeat it to bar 33 (move 5).
+3. **Stabs:** drag the clip to bar 17. Repeat it to bar 33.
+4. **Lead:** drag the clip to bar 17. Repeat it to bar 33.
+5. Leave bars 25 to 32 free for the chops. You will make them in section 4.
+6. Play the whole thing from bar 1 without touching anything.
+
+*Not sure where a clip starts?* Click it and read **Position** in the Inspector. `9.1.1.00`
+means the start of bar 9.
 
 ![The house track arranged over 32 bars](images/01-house-arrangement.png)
 
-*Listen for:* after step 4, solo Drums and Bass. The bass should land between the kicks, never
-on top of them: kick, bass, kick, bass. That push and pull is the house bounce. When the stabs
-come in at bar 17, the track should feel like it lifts.
+*Listen for:* the moment at bar 17. The track should feel like it lifts. If it does not, turn
+the Stabs up a little, or mute the drums for the last beat of bar 16.
 
-**Checkpoint:** 32 bars that build from drums alone to the full track.
+**Checkpoint:** 32 bars that build from drums alone to the full track. Save. You made a house
+track!
 
 ### 2. Lo-fi hip hop track (85 BPM)
 
 Lo-fi is about mood, not perfection. Lazy swing, jazzy chords and a worn, dusty sound make it
 feel like an old record playing in the next room. Here the "mistakes" are the point.
 
+**The plan:** four tracks, built in this order: Drums, Keys, Bass, Vocal chops.
 
-Plan: four tracks. Drums, Bass, Keys and Vocal chops.
+#### 2a. Set up the project
 
-1. Create a new project. Set the tempo to `85`.
-2. **Drums.** Load a kit and program the boom bap beat from module 03. Keep the hi-hats soft
-   and lower the velocity of every second one. Turn up the **Shuffle** amount in the
-   **Groove** section of the **Play** menu until the beat sways (module 03 exercises).
-3. **Keys.** Add an instrument track named `Keys` with a soft keys or electric piano preset.
-   Program these four chords, one per bar, held for the whole bar:
+1. Create a new project and set the tempo to `85`.
+2. Save it as `Module 10 Lofi`.
 
-    | Bar | Chord | Notes |
-    |-----|-------|-------|
-    | 1 | Fmaj7 | F A C E |
-    | 2 | Em7 | E G B D |
-    | 3 | Dm7 | D F A C |
-    | 4 | Cmaj7 | C E G B |
+#### 2b. Build a lazy beat
 
-4. Drag a few chord notes a little to the right so they start just after the beat. Lower some
-   velocities. Small imperfections make it feel played by hand.
-5. **Bass.** Add a track named `Bass` with a warm, round bass preset. Play the lo-fi bass
-   pattern from Concepts: the root of each chord (F, E, D, C), held almost to the end of the
-   bar.
-6. **Lo-fi sound.** On the Keys track, add **Filter** after the instrument and lower its
-   cutoff until the keys sound muffled, like an old record. Then add **Bit-8** and turn it
-   down until you only just hear the grit (module 08).
-7. **Arrange.** 8 bars of keys alone, then 24 bars of everything. Let the vocal chops from
-   section 4 take the melody in bars 17 to 32.
-8. Save the project as `Module 10 Lofi`.
+1. Rename the instrument track to `Drums` and load a kit. A dusty or acoustic one suits this
+   style.
+2. Make a one-bar clip and open it. Click the drum pads icon.
+3. Add the **kick** on steps 1, 8 and 11. The kick on step 8 comes a touch before beat 3. That
+   is the stumble that makes it hip hop.
+4. Add the **snare** on steps 5 and 13.
+5. Add the **closed hi-hat** on every second step: 1, 3, 5, 7, 9, 11, 13 and 15.
+
+    ```
+    Step:   1 . . . 5 . . . 9 . . . 13. . .
+    Kick:   x . . . . . . x . . x . . . . .
+    Snare:  . . . . x . . . . . . . x . . .
+    Hi-hat: x . x . x . x . x . x . x . x .
+    ```
+
+    ![The lo-fi beat in the drum editor](images/25-lofi-drums.png)
+
+6. Soften the hats. Click **Show Note Expressions** at the bottom left, choose **Velocity**,
+   and drag the hats on steps 3, 7, 11 and 15 down to about half.
+7. Open the **Play** menu. Under **Groove**, raise **Shuffle** while the beat plays. Stop when
+   it sways.
+8. Repeat the clip to bar 33 (move 5).
+
+*Listen for:* the beat leans back in its chair. Your head should nod slowly, not bounce.
+
+*If Shuffle does nothing:* click the drum clip and check that its **Shuffle** button in the
+Inspector is orange. Shuffle moves the "in between" steps, so listen to the kick on step 8.
+
+#### 2c. Play the chords
+
+These chords have four notes instead of three. The extra note adds that wistful, late-night
+colour.
+
+1. Add a track named `Keys` (move 1). Choose the category *Electric Piano* and try
+   `Cosy Sofa Keys`.
+2. Make a four-bar clip at bar 1 (move 2).
+3. In bar 1, add **F3**, **A3**, **C4** and **E4** on step 1. Drag each note's right edge to
+   the end of the bar. Notice the pattern: every *second* white key.
+4. Do the same in the other bars. Each chord is the same shape, one white key lower:
+
+    | Bar | Chord | Notes, from low to high |
+    |-----|-------|-------------------------|
+    | 1 | Fmaj7 | F3 A3 C4 E4 |
+    | 2 | Em7 | E3 G3 B3 D4 |
+    | 3 | Dm7 | D3 F3 A3 C4 |
+    | 4 | Cmaj7 | C3 E3 G3 B3 |
+
+    ![Lo-fi chords stepping down one white key per bar](images/14-chords-lofi.png)
+
+5. Play it. *You should hear:* four soft chords walking slowly down a staircase.
+
+#### 2d. Make the chords human
+
+A real player never hits four keys at exactly the same moment. Two tiny changes fix that.
+
+1. Press **,** twice to make the grid finer. It should now read **1/64**.
+2. In each bar, pick one or two of the upper notes. Drag them one small box to the right.
+   Leave the lowest note where it is.
+3. Press **.** twice to go back to **1/16**.
+4. Use **Velocity** again. Make the lowest note of each chord a little softer, and vary the
+   others so no two are quite the same.
+
+*Listen for:* the chords should roll open like a hand strumming, not thud like a door.
+
+*If it sounds clumsy:* you moved a note too far. One small box is enough.
+
+#### 2e. Add the bass
+
+The bass plays long, warm notes. Near the end of each bar it steps down to meet the next
+chord, like someone reaching for a door handle early.
+
+1. Add a track named `Bass` (move 1). Choose the category *Synth Bass* and look for something
+   round and soft, not buzzy. Try `Fat Bottom Bass`.
+2. Make a four-bar clip at bar 1 and scroll down until you see C1.
+3. Copy the chart. Use **F1**, **E1**, **D1** and **C1**. These are four white keys in a row.
+
+    ```
+    Step:   1 . . . 5 . . . 9 . . . 13. . .
+    Bar 1:  F - - - - - - F - - - - - - E -
+    Bar 2:  E - - - - - - E - - - - - - D -
+    Bar 3:  D - - - - - - D - - - - - - C -
+    Bar 4:  C - - - - - - C - - - - - - E -
+    ```
+
+    ![Lo-fi bass: long notes with a short step at the end of each bar](images/26-lofi-bass.png)
+
+4. Play drums, keys and bass together.
+
+*Listen for:* the second bass note lands together with the kick on step 8. They should feel
+like one instrument.
+
+*If you can hardly hear the bass:* small speakers cannot play notes this low. Try headphones,
+or select all the notes with **Ctrl+A** and press **Up** 12 times to raise them one octave.
+
+#### 2f. Make it sound old
+
+This is where it turns from "keyboard demo" into lo-fi.
+
+1. Click the `Keys` header and press **D**.
+2. Click :bw-add-device: to the right of Polymer and add **Filter**. It starts quite closed,
+   so the keys may nearly vanish.
+3. Play, and slowly raise the Filter's cutoff until the keys come back but still sound
+   muffled, as if from the next room.
+4. Click :bw-add-device: to the right of Filter and add **Bit-8**.
+5. Turn Bit-8's **Mix** all the way down, then raise it until you only *just* hear some grit.
 
 ![The lo-fi keys track with Filter and Bit-8 after the instrument](images/02-lofi-keys-chain.png)
 
-*Listen for:* with Shuffle up, the hi-hats lean back and the beat sways instead of marching.
-With the Filter and Bit-8 on the keys, they should sound warm and a little far away, never
-harsh. If they sound broken, turn Bit-8 down until you only just notice it.
+*Listen for:* warm and a little far away, never harsh. If it sounds broken, turn down the
+Bit-8 **Mix**. If it sounds dull, open the Filter a bit.
 
-**Checkpoint:** a 32-bar loop that you would happily leave playing in the background.
+#### 2g. Arrange it
+
+| Bars | Playing | Feeling |
+|------|---------|---------|
+| 1 to 8 | Keys | Rain on the window |
+| 9 to 16 | Keys, Drums, Bass | The beat drops in |
+| 17 to 32 | Everything, plus Vocal chops (section 4) | Settled and dreamy |
+
+1. **Keys:** repeat the clip to bar 33 (move 5).
+2. **Drums:** drag the clip so it starts at bar 9. It is now too long, so drag its bottom right
+   edge back to bar 33.
+3. **Bass:** drag the clip to bar 9 and repeat it to bar 33.
+4. Leave space from bar 17 for the chops.
+
+![The lo-fi track arranged over 32 bars, with chops from bar 17](images/27-lofi-arrangement.png)
+
+**Checkpoint:** a 32-bar loop that you would happily leave playing in the background. Save.
 
 ### 3. Synthwave track (100 BPM)
 
@@ -373,38 +716,154 @@ Synthwave borrows from 1980s film soundtracks: driving octave bass, big roomy sn
 shimmering pads and arpeggios that never stop moving. Bright synths over a steady pulse give
 it that night-drive feeling.
 
+**The plan:** five tracks, built in this order: Drums, Bass, Pad, Arp, Lead.
 
-Plan: five tracks. Drums, Bass, Pad, Arp and Lead.
+#### 3a. Set up the project
 
-1. Create a new project. Set the tempo to `100`.
-2. **Drums.** Program the synthwave beat from module 03: kick on 1 and 3, snare on 2 and 4,
-   sixteenth hi-hats. Add **Reverb** to the Drums track and raise its mix until the snare
-   sounds big and roomy.
-3. **Bass.** Add a track named `Bass` with a Polymer bass preset. Program the synthwave octave
-   bass: eighth notes alternating between the root and the octave above, following A, F, C, G,
-   one chord per bar.
-4. **Pad.** Add a track named `Pad` with a soft, slow Polymer pad preset. Hold the house
-   chords from section 1 (Am, F, C, G), each for a whole bar.
-5. **Arp.** Add a track named `Arp`. Add the **Arpeggiator** first, then Polymer after it, so
-   the arpeggiator feeds the synth. Hold the same chords, one per bar. The arpeggiator turns
-   each chord into a run of single notes. Check that its rate (the **1/16** field at the
-   top of the device) is set to sixteenth notes; that is the default.
-6. **Shimmer.** 8-Track has no Chorus effect. Add **Phaser** or **Flanger** to the Pad track
-   at a low mix for a similar slow, swirling movement.
-7. **Lead.** Add a track named `Lead` with a bright lead preset. Write a call-and-response
-   melody: bar 1 plays a short phrase that ends on C, bar 2 answers and ends on A. Repeat for
-   bars 3 and 4 with a small change.
-8. **Arrange.** Pad and Arp alone for 8 bars, add Drums and Bass for bars 9 to 16, add the
-   Lead for bars 17 to 32.
-9. Save the project as `Module 10 Synthwave`.
+1. Create a new project and set the tempo to `100`.
+2. Save it as `Module 10 Synthwave`.
+
+#### 3b. Build the big drums
+
+1. Rename the instrument track to `Drums`, load a kit and make a one-bar clip.
+2. Add the **kick** on steps 1 and 9.
+3. Add the **snare** on steps 5 and 13.
+4. Add the **closed hi-hat** on all sixteen steps. With the Pen (press **3**) one click adds
+   one note. Press **1** when you are done.
+
+    ```
+    Step:   1 . . . 5 . . . 9 . . . 13. . .
+    Kick:   x . . . . . . . x . . . . . . .
+    Snare:  . . . . x . . . . . . . x . . .
+    Hi-hat: x x x x x x x x x x x x x x x x
+    ```
+
+    ![The synthwave beat in the drum editor](images/28-synthwave-drums.png)
+
+5. Click the `Drums` header, press **D** and add **Reverb** after Drum Machine.
+6. Set the Reverb to **Hall**. Turn **Mix** all the way down, then raise it until the snare
+   blooms.
+7. Repeat the clip to bar 33 (move 5).
+
+*Listen for:* a snare that sounds like it was hit in an empty arena.
+
+*If the kick turns to fog:* there is too much reverb. Lower **Mix** until the kick is solid
+again.
+
+#### 3c. Add the engine: octave bass
+
+1. Add a track named `Bass` (move 1). Choose *Synth Bass* and try `101 Thick`.
+2. Make a four-bar clip at bar 1 and scroll down until you see C1 and C2.
+3. In bar 1, add a short **A1** on steps 1, 5, 9 and 13.
+4. Add a short **A2**, one octave higher, on steps 3, 7, 11 and 15. Play it: low, high, low,
+   high.
+5. Use move 4 for the rest, just like the house bass. Select bar 1, **Ctrl+D**, **Down** 4
+   times. Then **Ctrl+D**, **Up** 7 times. Then **Ctrl+D**, **Down** 5 times.
+
+    ```
+    Step:   1 . . . 5 . . . 9 . . . 13. . .
+    Bar 1:  A . a . A . a . A . a . A . a .
+    Bar 2:  F . f . F . f . F . f . F . f .
+    Bar 3:  C . c . C . c . C . c . C . c .
+    Bar 4:  G . g . G . g . G . g . G . g .
+    ```
+
+    ![Synthwave octave bass over four bars](images/29-synthwave-bass.png)
+
+*Listen for:* a motor. Drums and bass alone should already feel like headlights on a dark
+road.
+
+#### 3d. Lay down the pad
+
+1. Add a track named `Pad` (move 1). Choose the category *Pad* and try `Glass Pad`.
+2. Make a four-bar clip at bar 1.
+3. Add these chords. Put each note on step 1 and drag it to the end of the bar. They are the
+   same chords as the house stabs, but held.
+
+    | Bar | Chord | Notes |
+    |-----|-------|-------|
+    | 1 | A minor | A3 C4 E4 |
+    | 2 | F major | F3 A3 C4 |
+    | 3 | C major | C4 E4 G4 |
+    | 4 | G major | G3 B3 D4 |
+
+    ![Synthwave pad: four long chords](images/30-synthwave-pad.png)
+
+4. Add **Phaser** after Polymer. Turn its **Mix** down, then raise it until the pad starts to
+   swirl slowly. (8-Track has no Chorus effect. Phaser gives you a similar shimmer.)
+
+*Listen for:* the pad is the sky behind the car. You should miss it when it is muted, but not
+notice it much when it plays.
+
+#### 3e. Let the Arpeggiator play for you
+
+You do not have to draw a single new note here.
+
+1. Add a track named `Arp` (move 1). Choose the category *Plucks* and try `Saw Pluck`.
+2. In the Device panel, click :bw-add-device: to the **left** of Polymer. Add
+   **Arpeggiator**. It must come *before* the synth, because it changes the notes that the
+   synth receives.
+3. Copy the pad's chords. In the Arranger, click the Pad clip and press **Ctrl+C**.
+4. Click the Arp track's empty lane at bar 1 and press **Ctrl+V**.
+5. Check that the Arpeggiator's rate reads **1/16**. That is the default.
+6. Press **Space**.
 
 ![The Arp track with Arpeggiator in front of Polymer](images/03-synthwave-arp-chain.png)
 
-*Listen for:* the arp and the octave bass both run in steady notes, so together they make a
-constant forward pulse. The reverb on the drums should make the snare sound like it was hit
-in a big hall.
+*You should hear:* the long chords have turned into a stream of quick single notes.
+
+*If you still hear long chords:* the Arpeggiator is on the wrong side. Drag it by its title to
+the left of Polymer.
+
+*If the arp hurts your ears:* lower its volume slider. It should sparkle, not poke.
+
+#### 3f. Write the lead
+
+This melody is a conversation. Bar 1 asks, bar 2 answers. Bar 3 asks again with more feeling,
+and bar 4 leaves the door open so the loop wants to start over.
+
+1. Add a track named `Lead` (move 1). Choose the category *Lead* and try `Lazer Lead`.
+2. Make a four-bar clip at bar 1.
+3. Copy the chart one bar at a time, and play it after each bar. Use **C5**, **D5**, **E5** and
+   **G5**. The A in bar 2 is the one *below* C5: **A4**.
+
+    ```
+    Step:   1 . . . 5 . . . 9 . . . 13. . .
+    Bar 1:  E - - - D . E . C - - - - - - -
+    Bar 2:  C . D . C . . . A - - - - - - -
+    Bar 3:  E - - - D . E . G - - - - - - -
+    Bar 4:  E . D . C . . . D - - - - - - -
+    ```
+
+    ![Synthwave lead: two questions and two answers](images/31-synthwave-lead.png)
+
+4. Add **Delay+** after Polymer. Turn **Mix** down, then raise it until you hear soft echoes in
+   the gaps.
+
+*Listen for:* bar 2 lands on A and rests. Bar 3 climbs to G, the highest note of the tune.
+That is the moment to turn it up.
+
+#### 3g. Arrange it
+
+| Bars | Playing | Feeling |
+|------|---------|---------|
+| 1 to 8 | Pad, Arp | City lights in the distance |
+| 9 to 16 | Pad, Arp, Drums, Bass | Engine on |
+| 17 to 32 | Everything | Open road |
+
+1. **Pad and Arp:** repeat both clips to bar 33 (move 5).
+2. **Drums:** drag the clip to bar 9. Drag its bottom right edge back to bar 33.
+3. **Bass:** drag the clip to bar 9 and repeat it to bar 33.
+4. **Lead:** drag the clip to bar 17 and repeat it to bar 33.
+5. Play it from the top.
+
+![The synthwave track arranged over 32 bars](images/32-synthwave-arrangement.png)
+
+*Listen for:* the arp and the bass both run in steady notes, so together they make a constant
+forward pulse. When the drums hit at bar 9, the track should feel like it pulls away.
 
 **Checkpoint:** 32 bars that build from pad and arp to the full track with a lead on top.
+Save.
 
 ### 4. Vocal chops
 
@@ -412,47 +871,113 @@ Vocal chops add a human touch without lyrics. Short slices of "ooh" and "ah" tur
 instrument that sounds like a voice but plays like a synth, which is why chops are all over
 house and lo-fi.
 
-
 You need a microphone for this section. A headset or laptop microphone is fine. If you have
 none, use one of Bitwig's **Vocal Drum-Percussion** samples instead: search for `vocal` in the
-Browser and skip to step 4.
+Browser, and in section 4c drag that sample in instead of your own recording.
 
-1. Add an audio track named `Vox`. Arm it for recording with :bw-arm: in its track header. With the track selected, the Inspector shows its input near the bottom
-   (**Stereo In** by default). Make sure it is the input your microphone is connected to.
-2. Press :bw-record: in the transport. Sing or hum a few long, steady sounds with no words:
-   "ooh", "ah", "mm". Hold each one for about a bar, at different pitches. Stop recording.
-3. Open the recording in :bw-detail-editor:. Right-click an empty spot and choose
-   :bw-knife-tool: from the row of tools at the top of the menu. Click inside the audio to cut
-   it into short pieces, each about one beat long. Switch back to :bw-pointer: (press **1**).
-4. Add an instrument track named `Chops`. Show its Device panel. Drag your favourite piece
-   from the Arranger into the empty Device panel. Bitwig creates a **Sampler** with that
-   piece loaded.
-5. Make a clip on the Chops track and play the piece with notes. **C3** plays it at its
-   original pitch. Higher notes play it higher, lower notes lower.
-6. Program a short rhythm of chops, for example on the off-beats in the house track or as a
-   slow melody in the lo-fi track. Use only the notes A, C, D, E and G so the chops fit the
-   key.
-7. To change a single cut piece in the Arranger without Sampler, select it and use the
-   **Pitch** buttons in the Inspector's **Expressions** section: **+1** and **-1** move it
-   one semitone, **+12** and **-12** one octave.
-8. Add **Reverb** and **Delay+** after Sampler. Chops sound best with a little space around
-   them.
+Open `Module 10 House` first. You will add the chops there.
+
+#### 4a. Record your voice
+
+You do not need to be a singer. One steady "ooh" is enough.
+
+1. Add an audio track named `Vox`.
+2. Click the `Vox` header. The Inspector shows its input near the bottom (**Stereo In** by
+   default). Make sure it is the input your microphone is connected to.
+3. Click :bw-arm: in the track header to arm it.
+4. Put on headphones, so the microphone does not pick up the track.
+5. Make a sound and watch the meter. It should move clearly but stay well below the top.
+6. Press :bw-record: in the transport. Sing or hum a few long, steady sounds with no words:
+   "ooh", "ah", "mm". Hold each one for about a bar, at different pitches.
+7. Press **Space** to stop. Click :bw-arm: again to turn it off.
+
+*If nothing was recorded:* check that :bw-arm: was on and that the input is the right one.
+
+#### 4b. Cut out the best bits
+
+1. Double-click the recording to open it in :bw-detail-editor:.
+2. Listen through it. Pick the moment that sounds steadiest.
+3. Right-click an empty spot and choose :bw-knife-tool: from the row of tools at the top of
+   the menu.
+4. Click just after the sound starts, then click again about one beat later. You have cut out
+   one piece.
+5. Cut two or three more pieces from other sounds.
+6. Press **1** to go back to :bw-pointer:.
+
+*Listen for:* the best chops are short, steady and in tune. A click at the start or a breath at
+the end will stand out. Cut it tighter or pick another piece.
+
+#### 4c. Turn a piece into an instrument
+
+1. Add an instrument track named `Chops`, but do not load a sound. Click its header and press
+   **D**.
+2. Drag your favourite piece from the Arranger into the empty Device panel. Bitwig creates a
+   **Sampler** with that piece loaded.
 
 ![A vocal chop loaded in Sampler on an instrument track](images/04-vocal-chop-sampler.png)
 
+Now your voice is a keyboard. **C3** plays it exactly as you sang it. Higher keys play it
+higher, lower keys lower.
+
+#### 4d. Play the chops in the house track
+
+1. On the Chops track, double-click the lane at bar 25 to make a one-bar clip. Open it.
+2. Copy this chart, using **C3**, **D3** and **E3**:
+
+    ```
+    Step:  1 . . . 5 . . . 9 . . . 13. . .
+    Chop:  . . E . . E . . D . . . C . . .
+    ```
+
+    ![The house chop pattern in the piano roll](images/33-house-chops.png)
+
+3. Play from bar 25. Does your voice fit the track?
+4. *If it sounds sour:* you probably did not sing a C, and that is normal. Press **Ctrl+A** to
+   select all the chop notes, then press **Up** or **Down** one step at a time while it plays.
+   Stop when it clicks into place. The rhythm stays the same.
+5. Repeat the clip to bar 33 (move 5).
+6. Add **Reverb** and **Delay+** after Sampler. Raise each **Mix** only a little.
+
+*Listen for:* the chops should peek out between the kicks, like someone singing along at the
+back of the room.
+
+#### 4e. Play slower chops in the lo-fi track
+
+1. Save the house track and open `Module 10 Lofi`.
+2. Make a `Chops` track the same way. Record a new "ooh" here, or use a Bitwig vocal sample.
+3. At bar 17, make a clip and drag its **top** right edge so it is two bars long.
+4. Copy this chart, using **C3**, **D3** and **E3**. Long notes suit the lazy mood.
+
+    ```
+    Step:   1 . . . 5 . . . 9 . . . 13. . .
+    Bar 1:  E - - - . . . . D - - - . . . .
+    Bar 2:  C - - - - - - - . . . . . . . .
+    ```
+
+    ![The lo-fi chop pattern in the piano roll](images/34-lofi-chops.png)
+
+5. Move all the notes up or down until they fit, as in 4d. Then repeat the clip to bar 33.
+
+*Why half of bar 2 is empty:* the silence lets the chords breathe. In lo-fi, the gaps are part
+of the melody.
+
+#### 4f. Change one piece without Sampler
+
+You can also repitch a single cut piece right in the audio editor. Click the piece and use the
+**Pitch** buttons in the Inspector's **Expressions** section. **+1** and **-1** move it one
+semitone. **+12** and **-12** move it one octave.
+
 ![The Pitch buttons for a single audio event in the Inspector](images/05-event-pitch.png)
 
-*Listen for:* the best chops are short, steady and in tune. A piece with a click at the start
-or a breath at the end will stand out; cut it tighter or pick another piece.
-
-**Checkpoint:** a Chops track playing in at least one of your three projects. Save each
-project again. You now have three finished sketches in three genres, all made from scratch.
+**Checkpoint:** a Chops track playing in at least one of your projects. Save each project
+again. You now have three finished sketches in three genres, all made from scratch.
 
 !!! play "Play around"
     - *Genre swap.* Take the house project, drop the tempo to 85 and swap in the boom bap
       beat. Keep the chords. Is it lo-fi now?
     - *Steal the bass.* Put the synthwave octave bass under the house track. Disco!
     - *Chop the lead.* Replace the lead in any track with vocal chops playing the same notes.
+    - *Rewrite one bar.* Keep bars 1 to 3 of any lead and invent your own bar 4.
     - *Strip it back.* Mute everything except bass and drums. Is the groove still there?
       If not, fix the groove before adding more.
     - *Make a hybrid.* Lo-fi chords, house drums, synthwave arp. Name your new genre.
@@ -479,7 +1004,8 @@ project again. You now have three finished sketches in three genres, all made fr
 - Bass patterns differ by genre: off-beat in house, rolling in techno, long and warm in lo-fi,
   driving octaves in synthwave, long 808s in trap and slow notes in drum and bass.
 - Leads and chords also follow genre habits: stabs in house, soft jazzy keys in lo-fi,
-  arpeggios and pads in synthwave, short repeated loops in trap.
+  arpeggios and pads in synthwave, short falling loops in trap, long smooth notes in drum and
+  bass, and question-and-answer hooks in pop.
 - A short track builds up over 32 bars by adding one part at a time, and all of it fits within
   8 tracks.
 - Vocal chops are short pieces of your own voice, played with Sampler or repitched with the

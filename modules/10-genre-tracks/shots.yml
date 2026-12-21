@@ -6,7 +6,7 @@ shots:
       The finished house project at 124 BPM: Drums, Bass, Stabs, Lead and Chops tracks,
       arranged over 32 bars as in the lesson's table (drums from bar 1, bass from 9, stabs
       and lead from 17, chops from 25). Arranger zoomed to show all 32 bars.
-    frame: Crop to the transport, track headers and Arranger
+    frame: Crop to the Arranger tracks
     annotate: Mark the four 8-bar sections and the parts that enter in each
   - file: 02-lofi-keys-chain.png
     status: captured
@@ -94,5 +94,119 @@ shots:
     status: captured
     setup: >
       A clip holding the Synthwave arp chart (A3 C4 E4 A4) in a one-bar clip. Piano roll view, 1/16 grid.
+    frame: Crop to the Detail Editor
+    annotate: None needed
+  - file: 16-lead-trap.png
+    status: captured
+    setup: >
+      A clip holding the Trap lead chart (A4 to E5) in a two-bar clip. Piano roll view, 1/16 grid.
+    frame: Crop to the Detail Editor
+    annotate: None needed
+  - file: 17-lead-drum-and-bass.png
+    status: captured
+    setup: >
+      A clip holding the Drum and bass lead chart (B4 to E5) in a two-bar clip. Piano roll view, 1/16 grid.
+    frame: Crop to the Detail Editor
+    annotate: None needed
+  - file: 18-lead-pop.png
+    status: captured
+    setup: >
+      A clip holding the Pop hook chart (C5 to G5) in a four-bar clip. Piano roll view, 1/16 grid.
+    frame: Crop to the Detail Editor
+    annotate: None needed
+  - file: 19-polymer-presets.png
+    status: captured
+    setup: >
+      Pop-up Browser opened on an instrument track, Polymer typed in the search field, Category set to Synth Bass.
+    frame: Crop to the Pop-up Browser
+    annotate: None needed
+  - file: 20-select-a-bar.png
+    status: captured
+    setup: >
+      A clip holding one bar of house bass in a four-bar clip, with the whole of bar 1 box-selected. Piano roll view, 1/16 grid.
+    frame: Crop to the Detail Editor
+    annotate: None needed
+  - file: 21-house-drums.png
+    status: captured
+    setup: >
+      A clip holding the house beat from step 1b in a one-bar clip; the clap part is on the Snare row. Acoustic Drums Kit 1 Processed loaded. Drum editor view, 1/16 grid.
+    frame: Crop to the Detail Editor
+    annotate: None needed
+  - file: 22-house-bass.png
+    status: captured
+    setup: >
+      A clip holding the four-bar house bass from step 1c (A1, F1, C2, G1). Piano roll view, 1/16 grid.
+    frame: Crop to the Detail Editor
+    annotate: None needed
+  - file: 23-house-stabs.png
+    status: captured
+    setup: >
+      A clip holding the four-bar stabs from step 1d (Am, F, C, G). Piano roll view, 1/16 grid.
+    frame: Crop to the Detail Editor
+    annotate: None needed
+  - file: 24-house-hook.png
+    status: captured
+    setup: >
+      A clip holding the four-bar hook from step 1e. Piano roll view, 1/16 grid.
+    frame: Crop to the Detail Editor
+    annotate: None needed
+  - file: 25-lofi-drums.png
+    status: captured
+    setup: >
+      A clip holding the lo-fi beat from step 2b in a one-bar clip. Acoustic Drums Kit 1 Processed loaded. Drum editor view, 1/16 grid.
+    frame: Crop to the Detail Editor
+    annotate: None needed
+  - file: 26-lofi-bass.png
+    status: captured
+    setup: >
+      A clip holding the four-bar lo-fi bass from step 2e (F1, E1, D1, C1). Piano roll view, 1/16 grid.
+    frame: Crop to the Detail Editor
+    annotate: None needed
+  - file: 27-lofi-arrangement.png
+    status: captured
+    setup: >
+      An arrangement of the lo-fi track: Keys from bar 1, Drums and Bass from bar 9, Chops from bar 17, all to bar 33.
+    frame: Crop to the Arranger tracks
+    annotate: None needed
+  - file: 28-synthwave-drums.png
+    status: captured
+    setup: >
+      A clip holding the synthwave beat from step 3b in a one-bar clip. Acoustic Drums Kit 1 Processed loaded. Drum editor view, 1/16 grid.
+    frame: Crop to the Detail Editor
+    annotate: None needed
+  - file: 29-synthwave-bass.png
+    status: captured
+    setup: >
+      A clip holding the four-bar octave bass from step 3c. Piano roll view, 1/16 grid.
+    frame: Crop to the Detail Editor
+    annotate: None needed
+  - file: 30-synthwave-pad.png
+    status: captured
+    setup: >
+      A clip holding the four held pad chords from step 3d (Am, F, C, G). Piano roll view, 1/16 grid.
+    frame: Crop to the Detail Editor
+    annotate: None needed
+  - file: 31-synthwave-lead.png
+    status: captured
+    setup: >
+      A clip holding the four-bar lead from step 3f. Piano roll view, 1/16 grid.
+    frame: Crop to the Detail Editor
+    annotate: None needed
+  - file: 32-synthwave-arrangement.png
+    status: captured
+    setup: >
+      An arrangement of the synthwave track: Pad and Arp from bar 1, Drums and Bass from bar 9, Lead from bar 17, all to bar 33.
+    frame: Crop to the Arranger tracks
+    annotate: None needed
+  - file: 33-house-chops.png
+    status: captured
+    setup: >
+      A clip holding the house chop chart from step 4d (C3, D3, E3) in a one-bar clip. Piano roll view, 1/16 grid.
+    frame: Crop to the Detail Editor
+    annotate: None needed
+  - file: 34-lofi-chops.png
+    status: captured
+    setup: >
+      A clip holding the lo-fi chop chart from step 4e (C3, D3, E3) in a two-bar clip. Piano roll view, 1/16 grid.
     frame: Crop to the Detail Editor
     annotate: None needed
