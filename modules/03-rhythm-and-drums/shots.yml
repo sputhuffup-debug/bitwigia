@@ -49,3 +49,45 @@ shots:
       Adaptive and drag the value to 1/16. Hover the GRID heading so no tooltip shows.
     frame: Crop to the bottom right of the Detail Editor with the grid panel open
     annotate: Highlight the Adaptive button (off) and the 1/16 value
+  - file: 08-pattern-house.png
+    status: captured
+    setup: >
+      A clip holding the "House and techno" chart programmed in a one-bar clip. Acoustic Drums Kit 1 Processed loaded, drum editor view, 1/16 grid.
+    frame: Crop to the Detail Editor
+    annotate: None needed
+  - file: 09-pattern-rock.png
+    status: captured
+    setup: >
+      A clip holding the "Rock and pop" chart programmed in a one-bar clip. Acoustic Drums Kit 1 Processed loaded, drum editor view, 1/16 grid.
+    frame: Crop to the Detail Editor
+    annotate: None needed
+  - file: 10-pattern-boom-bap.png
+    status: captured
+    setup: >
+      A clip holding the "Boom bap and lo-fi" chart programmed in a one-bar clip. Acoustic Drums Kit 1 Processed loaded, drum editor view, 1/16 grid.
+    frame: Crop to the Detail Editor
+    annotate: None needed
+  - file: 11-pattern-trap.png
+    status: captured
+    setup: >
+      A clip holding the "Trap" chart programmed in a one-bar clip. Acoustic Drums Kit 1 Processed loaded, drum editor view, 1/16 grid.
+    frame: Crop to the Detail Editor
+    annotate: None needed
+  - file: 12-pattern-drum-and-bass.png
+    status: captured
+    setup: >
+      A clip holding the "Drum and bass" chart programmed in a one-bar clip. Acoustic Drums Kit 1 Processed loaded, drum editor view, 1/16 grid.
+    frame: Crop to the Detail Editor
+    annotate: None needed
+  - file: 13-pattern-synthwave.png
+    status: captured
+    setup: >
+      A clip holding the "Synthwave and 80s" chart programmed in a one-bar clip. Acoustic Drums Kit 1 Processed loaded, drum editor view, 1/16 grid.
+    frame: Crop to the Detail Editor
+    annotate: None needed
+  - file: 14-pattern-reggaeton.png
+    status: captured
+    setup: >
+      A clip holding the "Reggaeton and dancehall" chart programmed in a one-bar clip. Acoustic Drums Kit 1 Processed loaded, drum editor view, 1/16 grid.
+    frame: Crop to the Detail Editor
+    annotate: None needed

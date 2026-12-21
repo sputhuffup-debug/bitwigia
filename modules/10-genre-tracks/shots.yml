@@ -36,3 +36,63 @@ shots:
       settings and the Expressions section.
     frame: Crop to the Inspector's Expressions section
     annotate: Highlight the Pitch value and its -12, -1, +1 and +12 buttons
+  - file: 06-bass-house.png
+    status: captured
+    setup: >
+      A clip holding the "House" bass chart programmed in a one-bar clip (A is A1, a is A2). Piano roll view, 1/16 grid.
+    frame: Crop to the Detail Editor
+    annotate: None needed
+  - file: 07-bass-techno.png
+    status: captured
+    setup: >
+      A clip holding the "Techno" bass chart programmed in a one-bar clip (A is A1, a is A2). Piano roll view, 1/16 grid.
+    frame: Crop to the Detail Editor
+    annotate: None needed
+  - file: 08-bass-lofi.png
+    status: captured
+    setup: >
+      A clip holding the "Lo-fi and boom bap" bass chart programmed in a one-bar clip (A is A1, a is A2). Piano roll view, 1/16 grid.
+    frame: Crop to the Detail Editor
+    annotate: None needed
+  - file: 09-bass-synthwave.png
+    status: captured
+    setup: >
+      A clip holding the "Synthwave" bass chart programmed in a one-bar clip (A is A1, a is A2). Piano roll view, 1/16 grid.
+    frame: Crop to the Detail Editor
+    annotate: None needed
+  - file: 10-bass-trap.png
+    status: captured
+    setup: >
+      A clip holding the "Trap" bass chart programmed in a one-bar clip (A is A1, a is A2). Piano roll view, 1/16 grid.
+    frame: Crop to the Detail Editor
+    annotate: None needed
+  - file: 11-bass-drum-and-bass.png
+    status: captured
+    setup: >
+      A clip holding the "Drum and bass" bass chart programmed in a one-bar clip (A is A1, a is A2). Piano roll view, 1/16 grid.
+    frame: Crop to the Detail Editor
+    annotate: None needed
+  - file: 12-bass-reggaeton.png
+    status: captured
+    setup: >
+      A clip holding the "Reggaeton" bass chart programmed in a one-bar clip (A is A1, a is A2). Piano roll view, 1/16 grid.
+    frame: Crop to the Detail Editor
+    annotate: None needed
+  - file: 13-chords-house.png
+    status: captured
+    setup: >
+      A clip holding the House chord rhythm as A minor stabs (A3 C4 E4) in a one-bar clip. Piano roll view, 1/16 grid.
+    frame: Crop to the Detail Editor
+    annotate: None needed
+  - file: 14-chords-lofi.png
+    status: captured
+    setup: >
+      A clip holding Fmaj7, Em7, Dm7 and Cmaj7, one bar each, in a four-bar clip. Piano roll view.
+    frame: Crop to the Detail Editor
+    annotate: None needed
+  - file: 15-arp-synthwave.png
+    status: captured
+    setup: >
+      A clip holding the Synthwave arp chart (A3 C4 E4 A4) in a one-bar clip. Piano roll view, 1/16 grid.
+    frame: Crop to the Detail Editor
+    annotate: None needed

@@ -92,6 +92,14 @@ A hit that lands between the beats, where you would not expect it, is called
 **syncopation**. It makes a beat feel bouncy instead of square. Compare where the kicks fall
 in each chart.
 
+Under each chart you will see the same beat in Bitwig's drum editor, so you know what to
+aim for. Three things to look for:
+
+- Each row is a drum, named on the left. The kick is at the bottom, so the rows run the other
+  way up from the chart.
+- Each vertical line is one step. Each block is one hit, or one `x`.
+- The numbers along the top are the beats: 1.1, 1.2, 1.3 and 1.4 are steps 1, 5, 9 and 13.
+
 #### House and techno (120 to 130 BPM)
 
 Four on the floor, a clap on 2 and 4, and an open
@@ -105,10 +113,15 @@ Clap:   . . . . x . . . . . . . x . . .
 Hi-hat: . . o . . . o . . . o . . . o .
 ```
 
+![House beat in the drum editor: the clap part is on the Snare row](images/08-pattern-house.png)
+
+This kit has no clap, so the snare plays that part. The open hi-hat has its own row, *HH
+Open*, just above *HH Closed*.
+
 #### Rock and pop (90 to 140 BPM)
 
 The kick on beats 1 and 3, the snare on the backbeat, and
-eighth-note hi-hats. Adding an extra kick just before beat 3 is the most common variation.
+eighth-note hi-hats. Adding an extra kick just after beat 3 is the most common variation.
 
 ```
 Step:   1 . . . 5 . . . 9 . . . 13. . .
@@ -116,6 +129,8 @@ Kick:   x . . . . . . . x . x . . . . .
 Snare:  . . . . x . . . . . . . x . . .
 Hi-hat: x . x . x . x . x . x . x . x .
 ```
+
+![Rock beat in the drum editor](images/09-pattern-rock.png)
 
 #### Boom bap and lo-fi hip hop (80 to 95 BPM)
 
@@ -131,6 +146,8 @@ Snare:  . . . . x . . . . . . . x . . .
 Hi-hat: x . x . x . x . x . x . x . x .
 ```
 
+![Boom bap beat in the drum editor](images/10-pattern-boom-bap.png)
+
 #### Trap (130 to 150 BPM, felt at half speed)
 
 The snare lands only on beat 3 of each bar,
@@ -145,6 +162,11 @@ Snare:  . . . . . . . . x . . . . . . .
 Hi-hat: x x x x x x x x x x x x x x r r
 ```
 
+![Trap beat in the drum editor, with the hi-hat roll as four short notes at the end](images/11-pattern-trap.png)
+
+See the last four hi-hats? They are half as long as the others. That is the roll: two quick
+hits in the space of one step.
+
 #### Drum and bass (160 to 180 BPM)
 
 A fast **breakbeat**: a pattern built around a
@@ -157,6 +179,8 @@ Kick:   x . . . . . . . . . x . . . . .
 Snare:  . . . . x . . . . . . . x . . .
 Hi-hat: x . x . x . x . x . x . x . x .
 ```
+
+![Drum and bass two-step in the drum editor](images/12-pattern-drum-and-bass.png)
 
 #### Synthwave and 80s pop (85 to 118 BPM)
 
@@ -171,6 +195,8 @@ Snare:  . . . . x . . . . . . . x . . .
 Hi-hat: x x x x x x x x x x x x x x x x
 ```
 
+![Synthwave beat in the drum editor](images/13-pattern-synthwave.png)
+
 #### Reggaeton and dancehall (88 to 100 BPM)
 
 The "dembow" rhythm: four on the floor under a
@@ -181,6 +207,8 @@ Step:   1 . . . 5 . . . 9 . . . 13. . .
 Kick:   x . . . x . . . x . . . x . . .
 Snare:  . . . x . . x . . . . x . . x .
 ```
+
+![Dembow beat in the drum editor](images/14-pattern-reggaeton.png)
 
 Notice the family resemblance. Almost every chart has a snare or clap on beat 2, beat 4 or
 both. Genre lives mostly in the kick, the hi-hats and the tempo.

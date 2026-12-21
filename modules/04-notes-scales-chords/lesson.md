@@ -162,6 +162,11 @@ Some progressions to steal (all on white keys):
 
 ![The pop four in C](figures/progression-pop.svg)
 
+Here it is in Bitwig's piano roll. Each stack of three blocks is one chord, held for one bar.
+Higher notes sit higher up.
+
+![The pop four in the piano roll: C, G, Am, F, one bar each](images/02-pop-four.png)
+
 Each chord has a job:
 
 - The I chord (C) is *home*: rested, finished.
@@ -188,7 +193,11 @@ ideas go a long way:
 
 ![Steps and leaps](figures/melody-steps-leaps.svg)
 
+![The same melody in the piano roll: steps in bar 1, a leap in bar 2](images/03-steps-and-leaps.png)
+
 ![Question and answer](figures/melody-question-answer.svg)
+
+![The same melody in the piano roll: the question in bar 1, the answer in bar 2](images/04-question-and-answer.png)
 
 ## Walkthrough
 

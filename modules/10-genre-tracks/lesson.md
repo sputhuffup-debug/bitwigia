@@ -106,6 +106,10 @@ The charts work like the drum charts in module 03. Each column is one sixteenth-
 A letter is the note to play. A lowercase letter is the same note one octave higher. A `-`
 means "keep holding the note".
 
+Under each chart is the same part in Bitwig's piano roll. Higher notes sit higher up, and a
+longer block is a longer note. The numbers along the top are the beats: 1.1, 1.2, 1.3 and 1.4
+are steps 1, 5, 9 and 13. The kick is not shown, because it lives on your drum track.
+
 #### House (120 to 128 BPM)
 
 Short bass notes land on the off-beats, between the kicks. Kick, bass, kick, bass. This
@@ -116,6 +120,8 @@ Step:  1 . . . 5 . . . 9 . . . 13. . .
 Kick:  x . . . x . . . x . . . x . . .
 Bass:  . . A . . . A . . . A . . . A .
 ```
+
+![House off-beat bass in the piano roll](images/06-bass-house.png)
 
 #### Techno (125 to 140 BPM)
 
@@ -128,6 +134,8 @@ Kick:  x . . . x . . . x . . . x . . .
 Bass:  . A A A . A A A . A A A . A A A
 ```
 
+![Techno rolling bass in the piano roll](images/07-bass-techno.png)
+
 #### Lo-fi and boom bap hip hop (80 to 95 BPM)
 
 A warm bass plays long root notes that follow the chords, often landing with the kick and
@@ -139,6 +147,8 @@ Kick:  x . . . . . . x . . x . . . . .
 Bass:  F - - - - - - F - - - - - - E -
 ```
 
+![Lo-fi bass in the piano roll: long notes, then a step down to E](images/08-bass-lofi.png)
+
 #### Synthwave (85 to 118 BPM)
 
 A driving bass plays steady eighth notes, often jumping between the root and the octave above.
@@ -148,6 +158,8 @@ It sounds like a motor running under the song.
 Step:  1 . . . 5 . . . 9 . . . 13. . .
 Bass:  A . a . A . a . A . a . A . a .
 ```
+
+![Synthwave octave bass in the piano roll](images/09-bass-synthwave.png)
 
 #### Trap (130 to 150 BPM, half-time)
 
@@ -161,6 +173,8 @@ Kick:  x . . . . . . . . . x . . . . .
 Bass:  A - - - - - - - - - C - - - - -
 ```
 
+![Trap 808 bass in the piano roll: two long notes](images/10-bass-trap.png)
+
 #### Drum and bass (160 to 180 BPM)
 
 Long, slow bass notes move at half the speed of the drums, often one note per bar. This
@@ -171,6 +185,8 @@ Step:  1 . . . 5 . . . 9 . . . 13. . .
 Bass:  A - - - - - - - - - - - - - - -
 ```
 
+![Drum and bass sub in the piano roll: one note for the whole bar](images/11-bass-drum-and-bass.png)
+
 #### Reggaeton (88 to 100 BPM)
 
 The bass copies the kick and the dembow snare rhythm, so the whole groove moves as one.
@@ -180,6 +196,8 @@ Step:  1 . . . 5 . . . 9 . . . 13. . .
 Kick:  x . . . x . . . x . . . x . . .
 Bass:  A . . A . . A . A . . A . . A .
 ```
+
+![Reggaeton bass in the piano roll](images/12-bass-reggaeton.png)
 
 ### Lead and chord patterns in different genres
 
@@ -193,12 +211,21 @@ Step:   1 . . . 5 . . . 9 . . . 13. . .
 Chords: . . x . . . x . . . x . . x . x
 ```
 
+![House chord stabs in the piano roll, using A minor](images/13-chords-house.png)
+
+Here the chord is A minor: A, C and E stacked up and played together.
+
 #### Lo-fi hip hop
 
 Soft electric piano or keys play jazzy chords. These are usually four-note chords, such as
 Fmaj7 or Dm7, which sound richer and softer than three-note chords. Chords are played a little
 late and a little uneven, like a real player. Melodies are short and sparse, and vocal chops often
 take the lead.
+
+![Lo-fi seventh chords in the piano roll: Fmaj7, Em7, Dm7, Cmaj7, one bar each](images/14-chords-lofi.png)
+
+One chord per bar: Fmaj7, Em7, Dm7, Cmaj7. Four blocks in a stack means four notes in the
+chord.
 
 #### Synthwave
 
@@ -210,6 +237,8 @@ response with the arpeggio.
 Step:  1 . . . 5 . . . 9 . . . 13. . .
 Arp:   A C E a A C E a A C E a A C E a
 ```
+
+![Synthwave arpeggio in the piano roll: A minor climbing in sixteenths](images/15-arp-synthwave.png)
 
 #### Trap
 
