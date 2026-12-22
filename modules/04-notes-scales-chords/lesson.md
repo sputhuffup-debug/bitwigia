@@ -17,9 +17,12 @@ edition: 8-Track
 <!-- Checked in Bitwig Studio 8-Track 5.2.7: the Detail Editor and Pen tool (key 3) from
      module 03, the On-screen Keyboard button in the footer, Polymer presets in the
      Electric Piano, Pad and Lead categories of the Pop-up Browser, and the Key Filter and
-     Note Transpose devices in the device list. Caps Lock note input, record arm with the Global Record button, the Play menu's
-     Pre-roll setting, Quantize... with Start Amount, and adding a Generic MIDI Keyboard under
-     Dashboard > Settings > Controllers are from the Bitwig Studio 5 User Guide. -->
+     Note Transpose devices in the device list. Caps Lock note input (A to K = C1 to C2, W E T Y U
+     = black keys, X and Z change octave), recording on an armed track with a one-bar pre-roll
+     (Play menu > Recording Settings > Pre-roll None/1/2/4 plus a metronome toggle), Record
+     quantization Off to 1/4, and right-click > Quantize > Quantize (Q) / Quantize... (Alt+Q)
+     with Start Amount and OK. Adding a Generic MIDI Keyboard under Dashboard > Settings >
+     Controllers is from the Bitwig Studio 5 User Guide (no MIDI keyboard here to test). -->
 
 ## Why this matters
 
@@ -338,13 +341,24 @@ melody that an hour of clicking never would. Here you record a new part by playi
 **Choose your keyboard:**
 
 - *No MIDI keyboard:* press **Caps Lock**. Your computer keyboard now plays notes on the
-  selected instrument track, using the letters in the top two rows. While Caps Lock is on,
-  most of Bitwig's shortcuts stop working, so press it again when you finish.
-  <!-- VERIFY: which letter plays which note with Caps Lock on, and the keys that change octave -->
+  selected instrument track. While Caps Lock is on, most of Bitwig's shortcuts stop working,
+  so press it again when you finish.
 - *A MIDI keyboard:* plug it in. Press a key with an instrument track selected. If the track's
   meter moves, you are ready. If not, open the Dashboard, go to **Settings**, then
   **Controllers**. Click **Add**, choose **Generic**, then **MIDI Keyboard**, and pick your
   keyboard as its input.
+
+With Caps Lock on, the middle row of letters is the white keys and the row above is the black
+keys, laid out like a piano:
+
+```
+Black keys:    W   E       T   Y   U
+White keys:  A   S   D   F   G   H   J   K
+Notes:       C   D   E   F   G   A   B   C
+```
+
+It starts low, at C1. Press **X** twice to move up two octaves to C3, where this module's notes
+sit. **Z** moves down an octave.
 
 Then record:
 
@@ -353,9 +367,10 @@ Then record:
 2. Mute the `Lead` track, so your new part has room.
 3. Turn on :bw-metronome:. If the loop feels fast, lower the tempo for now. Recorded notes
    stay on the right beats when you raise it again.
-4. Open the **Play** menu. In its **Settings** section, set the **Pre-roll** to one bar and
-   turn on its metronome. Bitwig will now count you in for one bar before it records.
-   <!-- VERIFY: the exact Pre-roll control and its values in the Play menu's Settings section -->
+4. Click **PLAY** at the left of the transport to open the Play menu. In its **Recording
+   Settings** section, click **1** next to **Pre-roll**, and click the small metronome button
+   at the end of that row so it lights up. Bitwig will now count you in for one bar before it
+   records.
 5. Click :bw-arm: in the `Played` track's header.
 6. Click the top half of the Beat Ruler at bar 1. Click :bw-record: in the transport, then
    :bw-play:.
@@ -373,11 +388,12 @@ are free.
 
 1. Double-click the new clip to open it in :bw-detail-editor:, and press **Ctrl+A** to select
    every note.
-2. Right-click one of the notes and choose **Quantize**, then **Quantize...**. A small panel of
-   settings opens.
-   <!-- VERIFY: that Quantize... is in the right-click menu of selected notes in 5.2.7 -->
-3. Set **Start Amount** to about 50%, then click **Apply**. Each note moves halfway to the grid.
-4. Play it. Too loose? Run Quantize again. Each time, the notes move closer to the grid.
+2. Right-click one of the notes and choose **Quantize**, then **Quantize...**. The Quantize
+   window opens.
+3. Double-click **Start Amount**, type `50` and press **Enter**. Then click **OK**. Each note
+   moves halfway to the grid.
+4. Play it. Too loose? Right-click again and choose **Quantize**, then plain **Quantize** (or
+   press **Q**). It repeats your last settings, and each time the notes move closer to the grid.
 
 ![The Quantize options in the right-click menu of a selected note](images/06-quantize-menu.png)
 
@@ -386,6 +402,9 @@ around 50% it is tight but still sounds like a person played it. Trust your ears
 numbers.
 
 *If shortcuts stop working:* Caps Lock is still on. Press it once.
+
+*Tip:* the Play menu's **Record quantization** row can snap notes to the grid while you record.
+Leave it on **Off** for now, so you hear the difference Quantize makes.
 
 **Checkpoint:** a part you played in, tidied with Quantize, playing along with your loop. Save
 the project again.
