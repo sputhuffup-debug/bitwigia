@@ -717,6 +717,12 @@ terms:
       A knob's movement recorded on the timeline, so it moves by itself every time the song
       plays. Shown in a track's automation lanes.
     module: 06-clips-and-arranging
+  - term: Subtractive arranging
+    aliases: [subtractive arrangement]
+    definition: >
+      Arranging a song by copying the full loop across the whole length, then removing
+      parts to make each section, instead of adding parts one by one.
+    module: 06-clips-and-arranging
   - term: Audio event
     aliases: [audio events, event, events]
     definition: >

@@ -1,7 +1,7 @@
 ---
 id: 06-clips-and-arranging
 title: Clip Launcher and Arranging
-duration_minutes: 75
+duration_minutes: 95
 prerequisites: [01-daw-basics, 03-rhythm-and-drums, 04-notes-scales-chords]
 objectives:
   - Sketch ideas as clips and scenes in the Clip Launcher
@@ -9,6 +9,7 @@ objectives:
   - Name the common song sections and the job each one does
   - Build energy with adding, removing and changing parts
   - Join sections with transitions such as fills, drop-outs and filter sweeps
+  - Follow a typical producer workflow, from loop to finished arrangement
 bitwig_version: "5.2.7"
 edition: 8-Track
 ---
@@ -108,6 +109,46 @@ breakdown: all automation.
 
 In the Arranger, each track can show automation lanes under it. A line in a lane shows the
 knob's value over time, and you draw or drag its points.
+
+### How producers actually work
+
+There is no single right way to make a track. But ask around the Bitwig community, and in
+forums, tutorials and interviews, and most producers describe a similar path. It is worth
+copying until you find your own.
+
+![Six stages from set-up to export](figures/workflow.svg)
+
+1. *Set up fast.* Same tracks every time: drums, bass, chords, lead. Many producers keep an
+   empty starting project with these ready, so they can make music within a minute.
+2. *Make one great loop.* Build the busiest, most exciting 8 bars first: the drop or chorus.
+   Jam it in the Launcher, or draw it straight on the timeline.
+3. *Arrange.* Stretch the loop into a song (see below).
+4. *Add the details.* Fills, risers, filter sweeps, vocal chops, little surprises.
+5. *Mix later.* Balance levels and tone in a separate session, ideally the next day, with
+   fresh ears.
+6. *Export and listen away from the computer.* In the car, on a phone, on headphones. Make
+   notes, fix them, export again.
+
+The big idea is to split *creative* work from *technical* work. Writing is quick and
+messy. Mixing is slow and careful. Trying to do both at once is how a loop turns into three
+hours of tweaking one hi-hat.
+
+**Subtractive arranging** is the most common way to escape the loop. Instead of adding parts
+one by one, copy your full loop across the whole song length, then *take things away* to
+make each section. The intro loses the drums, the breakdown loses everything but the chords,
+and so on. It is much easier to remove than to invent.
+
+Some producers never touch the Clip Launcher and work only on the timeline. Others jam for
+an hour in the Launcher before arranging anything. Both are fine. The steps are the same.
+
+!!! flavor "Habits that finish tracks"
+    - *Set a timer.* Give the loop one session. When time is up, move on to arranging, even
+      if the loop is not perfect.
+    - *Keep a reference track.* A finished song you love in the same style. Flip back to
+      it to check your energy, length and sound.
+    - *Save versions.* Use Save As with a number (`My Track v2`, `v3`) before big
+      changes, so you can always go back.
+    - *Finish, then improve.* A finished rough track teaches you more than a perfect loop.
 
 ## Walkthrough
 
@@ -221,7 +262,27 @@ is the classic way to raise tension: the chords get brighter and brighter until 
 open, until they are fully bright on the first beat of the drop.
 
 **Checkpoint:** a 64-bar song that plays start to finish on its own, with a build that lifts
-into the drop. Save it as `Module 06 Song`; you will mix this one in module 09.
+into the drop. Save it as `Module 06 Song`; you will mix this one in module 09. Step 7 makes
+a second version with a different method.
+
+### 7. Arrange by subtracting
+
+Now try the community's favourite way to arrange. You will build the same kind of song as
+in step 4, but starting full and taking away. Compare which way felt easier.
+
+1. Save your song, then use **Save As** to make a copy named `Module 06 Subtract`.
+2. Delete everything in the Arranger except your fullest section (your drop).
+3. Select all the drop's clips, right-click and click **DUPL.** until they fill bars 1 to 64.
+   Every bar of the song now plays everything.
+4. Go section by section and delete what does not belong. Use the step 4 table as your guide:
+   the intro keeps only the chords, the breakdown keeps chords and lead, and so on.
+5. Re-add the transitions from step 5 and the sweep from step 6.
+
+*Listen for:* every section already sounds like part of the same song, because it is made of
+the same material. That is why so many producers work this way.
+
+*If a section sounds empty:* bring one part back, or keep a quieter version of the drums
+(only hi-hats, say) instead of removing them completely.
 
 !!! play "Play around"
     - **Subtract, don't add.** Copy your drop, then make a breakdown from it by muting
@@ -243,6 +304,8 @@ into the drop. Save it as `Module 06 Song`; you will mix this one in module 09.
   away right before the big moment.
 - **Sections that do not line up.** Keep sections to multiples of 4 or 8 bars so they land on
   the downbeat.
+- **Mixing while writing.** Tweaking EQ on a four-bar loop kills momentum. Get the song
+  arranged first; mix it in a separate session.
 - **Launcher clips overriding the Arranger.** If a track ignores your arrangement, switch its
   playback back to the Arranger Timeline.
 
@@ -255,3 +318,5 @@ into the drop. Save it as `Module 06 Song`; you will mix this one in module 09.
   energy curve.
 - Energy comes from adding and removing parts, changing patterns and opening filters, joined
   by transitions such as fills, drop-outs and sweeps.
+- Most producers make one great loop, arrange it by copying and taking away, add details,
+  then mix later with fresh ears.

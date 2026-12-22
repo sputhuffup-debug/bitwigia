@@ -93,3 +93,18 @@ questions:
       If everything plays from the start, there is no way to raise the energy later. Holding
       parts back lets each new section feel like a step up.
     difficulty: medium
+  - id: q8
+    type: multiple_choice
+    objective: 6
+    question: You have a great 8-bar drop and nothing else. What do many producers do next?
+    options:
+      - Copy the drop across the whole song, then remove parts to make each section
+      - Spend the evening perfecting the mix of the 8 bars
+      - Start a new loop in a new project
+      - Add a new instrument every bar until the song is finished
+    answer: 0
+    explanation: >
+      Subtractive arranging starts full and takes away: the intro loses the drums, the
+      breakdown keeps only chords, and so on. Every section is built from the same material,
+      so it sounds like one song. Mixing comes later, with fresh ears.
+    difficulty: medium
