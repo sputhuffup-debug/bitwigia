@@ -1,7 +1,7 @@
 ---
 id: 05-synthesis-basics
 title: Synthesis Basics
-duration_minutes: 75
+duration_minutes: 95
 prerequisites: [02-sound-fundamentals, 04-notes-scales-chords]
 objectives:
   - Choose an oscillator shape in Polymer to set the basic colour of a sound
@@ -9,6 +9,7 @@ objectives:
   - Shape how a note starts and ends with an ADSR envelope
   - Add movement with an LFO modulator, detune and glide
   - Build a bass, a pad, a pluck and a lead from Polymer's default sound
+  - Choose presets that fit a part's job, by browsing with Live Preview while the loop plays
 bitwig_version: "5.2.7"
 edition: 8-Track
 ---
@@ -19,7 +20,12 @@ edition: 8-Track
      oscillator menu (Sine, Triangle, Pulse, Sawtooth, Union, Phase-1, Swarm, Bite), filter
      menu (Low-pass LD, Sallen-Key, SVF, Comb, Low-pass MG, XP, Vowels, Fizz), the default
      Vibrato modulator, and adding an LFO modulator with the + slot and mapping it by
-     clicking its arrow and dragging a knob (status "LFO Mapped to Cutoff Frequency"). -->
+     clicking its arrow and dragging a knob (status "LFO Mapped to Cutoff Frequency").
+     Also checked: the Pop-up Browser's Category list for Polymer (Bell, Lead, Pad and so on,
+     about 200 presets in all), the info panel with description and tags, the Live Preview
+     tick box (on by default: clicking a preset loads it at once, Down arrow steps to the
+     next one, Cancel puts the old sound back), clicking the preset name in a device's
+     header to reopen the browser, and the eight preset knobs under "Perform". -->
 
 ## Why this matters
 
@@ -137,6 +143,44 @@ beat against each other, which makes the sound wider and fatter.
 
 **Glide** (also called portamento) makes the pitch slide from one note to the next instead
 of jumping. It is the secret of rubbery 80s and acid basslines.
+
+### Choosing sounds
+
+A **preset** is a saved sound: every knob in a device, set by someone and given a name.
+Polymer alone comes with about 200 of them. That is a lot of choice, so you need a way to
+pick quickly.
+
+Start with the part's job. Every sound in a track has a **sound role**: it lives at the
+bottom, in the middle or on top.
+
+![Three lanes: bottom, middle and top](figures/sound-roles.svg)
+
+- *Bottom:* bass and kick. Their job is weight and groove.
+- *Middle:* chords, pads, keys and the snare. Their job is harmony and colour.
+- *Top:* leads, plucks, bells and hats. Their job is sparkle and the hook people hum.
+
+Then ask three quick questions about each sound:
+
+- *How low or high does it play?* A bass preset played high sounds thin. A pad played
+  low turns to mud.
+- *Short or long?* Short sounds (plucks, stabs) leave gaps and feel bouncy. Long sounds
+  (pads, drones) fill space and feel smooth.
+- *Bright or dark?* Bright sounds step forward. Dark sounds sit back.
+
+The secret is contrast. If your chords are a long, soft pad, make the lead short and
+bright. Two sounds that are both long, bright and in the middle will fight.
+
+Always choose with the loop playing. A preset that sounds huge on its own can swamp
+everything else. A preset that sounds plain alone often sits perfectly in the mix.
+
+!!! flavor "Same notes, different mood"
+    Keep your chord clip and swap only the preset:
+
+    - *Electric Piano:* warm and laid back. Lo-fi, soul, late night.
+    - *Pad:* dreamy and wide. Ambient, synthwave, film.
+    - *Plucks:* bouncy and bright. House, pop, tropical.
+    - *Bell:* sparkly and cold. Trap melodies, music-box moods.
+    - *Organ:* churchy or groovy. Gospel chords, old-school house.
 
 ## Walkthrough
 
@@ -266,6 +310,46 @@ uses sounds you built yourself.
       (a buzzy wobble). Same sound, totally different mood.
     - **Swarm it.** Switch the oscillator to Swarm on a chord. Instant trance pad.
 
+### 7. Choose sounds for your loop
+
+You do not have to build every sound from scratch. Pros start from presets all the time.
+The skill is picking one fast and making it fit. In this step you choose a pad and a lead
+for your loop, using the browser while the music plays.
+
+1. Open your `Module 05 Loop` and press **Play**. Leave it looping for this whole step.
+2. Add an instrument track for the part you are choosing. Name it `Pad`.
+3. Show :bw-device-panel: and click :bw-add-device:. The Pop-up Browser opens.
+4. Type `Polymer`. In the categories on the left, click **Pad**.
+5. Click a preset name. Check that **Live Preview** at the bottom right is ticked: the
+   preset loads at once, so you can hear it in the next loop round.
+6. Press the **Down** arrow key to step to the next preset. Each one loads as you go. Read
+   the short description on the right: it often tells you what the sound is for.
+7. When one fits, click **OK**. To give up and keep what you had, click **Cancel**.
+
+![The Pop-up Browser with Live Preview on: the selected preset is already in the device below](images/02-live-preview.png)
+
+*Listen for:* does the pad fill the gap between bass and melody, or does it bury them?
+A pad that hides your chords' rhythm is too loud or too long. Try one with a softer attack
+or a darker tone.
+
+Now tweak instead of browsing forever:
+
+1. Look at the left of the loaded preset. Under **Perform** there are eight big knobs.
+   The sound designer picked these as the most useful moves for this sound, such as
+   *Cutoff*, *Attack* and *Release* on Glass Pad.
+2. Turn each one slowly while the loop plays. Keep the moves that help.
+3. Changed your mind later? Click the preset's name at the top left of the device. The
+   browser opens again on the same list, ready to swap.
+
+Repeat for the lead: a new track named `Lead`, category **Lead**. Pick something that
+contrasts with the pad: if the pad is long and soft, choose a short, bright lead.
+
+*If a preset is silent or odd:* some presets react to the mod wheel or to how hard you
+play. Try another one, or play a long note in the middle of the keyboard.
+
+**Checkpoint:** your loop has a bass, chords, a pad and a lead, and each one sits in its
+own lane: bottom, middle or top. You chose each preset in three tries or fewer. Save it.
+
 ## Common mistakes
 
 - **Huge resonance at high volume.** Resonance can whistle loudly. Turn it up slowly and keep
@@ -277,6 +361,10 @@ uses sounds you built yourself.
 - **Slow attack on rhythmic parts.** A slow attack makes plucks and basses lag behind the
   beat. Keep attack near zero for anything that needs to hit on time.
 - **Changing ten things at once.** Move one knob, listen, then move the next.
+- **Browsing forever.** Scrolling through 200 presets is not making music. Give each part
+  three tries, pick the best, then tweak its eight Perform knobs.
+- **Choosing sounds in silence.** A preset that wows you alone may not fit the loop. Always
+  choose with the music playing.
 
 ## Recap
 
@@ -285,3 +373,5 @@ uses sounds you built yourself.
 - The ADSR envelope decides how a note starts, holds and fades: plucks, pads and punchy
   basses are just different envelope shapes.
 - Modulators such as an LFO, plus detune and glide, add movement and width.
+- Choose presets by their job (bottom, middle or top) with the loop playing, and make
+  neighbouring sounds contrast.

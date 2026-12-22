@@ -58,6 +58,20 @@ Start every exercise from a fresh Polymer (not a preset) so you know every chang
 
 - [ ] Your version is recognisably in the same family as the preset.
 
+## Exercise 6: Three tries
+
+1. Loop your `Module 05 Loop`.
+2. For each part (bass, chords, lead), open the Pop-up Browser with Live Preview on and
+   audition presets from one fitting category. Stop after three tries and keep the best.
+3. Turn the eight Perform knobs on each choice until it sits in its lane.
+4. Swap only the chords' preset between Electric Piano, Pad and Plucks. Write one word for
+   the mood each gives.
+
+**Done when:**
+
+- [ ] Each part has a preset you chose in three tries or fewer.
+- [ ] You can name the mood change from swapping the chord sound alone.
+
 ## Challenge (optional)
 
 Design a whole kit of sounds for a 16-bar loop using only Polymer: a deep bass, a pluck that

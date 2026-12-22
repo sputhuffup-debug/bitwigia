@@ -625,6 +625,18 @@ terms:
     definition: >
       A slide in pitch from one note to the next instead of a jump.
     module: 05-synthesis-basics
+  - term: Preset
+    aliases: [presets]
+    definition: >
+      A saved sound: every setting of a device stored under a name, ready to load and
+      tweak.
+    module: 05-synthesis-basics
+  - term: Sound role
+    aliases: [sound roles]
+    definition: >
+      The job a sound does in a track: weight at the bottom (bass, kick), harmony in the
+      middle (chords, pads) or sparkle on top (leads, hats).
+    module: 05-synthesis-basics
   - term: Scene
     aliases: [scenes]
     definition: >
