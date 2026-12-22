@@ -76,7 +76,7 @@ if it sounds good, it is good.
 ## Exercise 7: Short, long, copy
 
 1. Make your chord clip two bars long.
-2. In bar 1, make every chord short (staccato). Ctrl+drag bar 1 to bar 2.
+2. In bar 1, make every chord short (staccato). Copy bar 1 to bar 2 (Ctrl+D or Ctrl+drag).
 3. In bar 2, make the chords long (legato) with **Ctrl+Right** or by dragging their ends.
 4. Loop it and listen to how the feel changes halfway through.
 

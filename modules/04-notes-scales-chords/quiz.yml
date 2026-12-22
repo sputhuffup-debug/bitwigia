@@ -73,17 +73,17 @@ questions:
   - id: q6
     type: multiple_choice
     objective: 7
-    question: You wrote a great bar of chords and want the same notes in bar 2. What is the most reliable way in Bitwig's Detail Editor?
+    question: You select only the notes in bar 1 and press Ctrl+D, but the copy starts off the beat. Why?
     options:
-      - Select the notes, hold Ctrl and drag them so the first copy sits on the bar 2 line
-      - Draw every note again by hand in bar 2
-      - Press Ctrl+D, which always puts the copy on the next bar line
-      - Make every note longer until it reaches bar 2
+      - Bitwig put the copy right after the last selected note ends, not on the bar line
+      - Ctrl+D always moves notes to a random place
+      - The clip is too short to hold any copies
+      - Ctrl+D changes the notes' length instead of copying them
     answer: 0
     explanation: >
-      Ctrl+drag copies the selected notes and snaps them to the grid, so you can drop them
-      exactly on the bar line while the originals stay put. Ctrl+D puts the copy right after
-      the last note ends, which may not be the bar line.
+      With only notes selected, Ctrl+D places the copy straight after the last note ends.
+      Select the whole bar from edge to edge first, or hold Ctrl and drag the notes onto the
+      bar 2 line, and the copy lands exactly on the beat.
     difficulty: medium
   - id: q7
     type: multiple_choice
