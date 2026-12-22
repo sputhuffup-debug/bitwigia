@@ -9,3 +9,13 @@ shots:
     annotate: >
       Label the sections left to right: modulators, oscillator, sub and noise, filter, filter
       envelope (FEG), amp envelope (ADSR), output
+  - file: 02-live-preview.png
+    status: captured
+    setup: >
+      Instrument track with an empty device chain. Pop-up Browser opened from the chain's +,
+      "Polymer" typed, Pad category selected, Bell Birds clicked with Live Preview ticked, so
+      the preset is already loaded in the Device panel below.
+    frame: Crop to the Pop-up Browser and the Device panel under it
+    annotate: >
+      Point out the Pad category, the description and tags on the right, the Live Preview tick
+      box, and the eight Perform knobs on the loaded preset

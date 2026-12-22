@@ -484,6 +484,26 @@ def fig_unison():
     return svg.done()
 
 
+def fig_sound_roles():
+    svg = Svg(900, 380, "Three jobs in a track: low, middle and top")
+    heading(svg, "Every sound has a job", "Pick one sound for each lane, and make neighbours different: long next to short, dark next to bright")
+    x, w, lane_h = 150, 710, 80
+    lanes = [("top", "sparkle and hooks", ["lead", "hats", "pluck", "bell"], TEAL),
+             ("middle", "harmony and colour", ["chords", "pad", "keys", "snare"], ORANGE),
+             ("bottom", "weight and groove", ["bass", "kick", "sub"], PINK)]
+    for i, (name, feel, parts, col) in enumerate(lanes):
+        y = 86 + i * (lane_h + 10)
+        svg.rect(x, y, w, lane_h, PANEL, 8)
+        svg.rect(x, y, 6, lane_h, col, 3)
+        svg.text(x - 14, y + 36, name, 17, TEXT, "end", 800)
+        svg.text(x - 14, y + 56, feel, 11, MUTED, "end", 400, True)
+        for j, part in enumerate(parts):
+            px = x + 40 + j * 165
+            svg.rect(px, y + 22, 130, 36, col, 18, opacity=0.85)
+            svg.text(px + 65, y + 46, part, 15, "#1d1f21", "middle", 800)
+    return svg.done()
+
+
 # --------------------------------------------------------------------------
 # Module 06: arranging
 # --------------------------------------------------------------------------
@@ -772,6 +792,7 @@ FIGURES = {
         "adsr": fig_adsr,
         "lfo": fig_lfo,
         "unison": fig_unison,
+        "sound-roles": fig_sound_roles,
     },
     "06-clips-and-arranging": {
         "energy-curve": fig_energy_curve,

@@ -84,18 +84,19 @@ questions:
     difficulty: medium
   - id: q7
     type: multiple_choice
-    objective: 4
-    question: What does glide (portamento) do?
+    objective: 6
+    question: Your chords are a long, soft pad. Which lead preset will stand out best on top of them?
     options:
-      - Slides the pitch smoothly from one note to the next
-      - Makes every note fade in slowly
-      - Adds an octave-lower wave
-      - Stacks detuned copies of the sound
+      - A short, bright pluck or lead played higher up
+      - Another long, soft pad in the same range
+      - A deep bass preset played in the same range as the pad
+      - Any preset, as long as it sounds big on its own
     answer: 0
     explanation: >
-      Glide makes the pitch slide between notes instead of jumping. It works best when notes
-      overlap, and it gives basses and leads a rubbery, vocal feel.
-    difficulty: easy
+      Contrast lets sounds share a track. A short, bright sound on top steps forward from a
+      long, soft pad in the middle. Two long, soft sounds in the same range fight, and a
+      preset that sounds huge alone can swamp the loop.
+    difficulty: medium
   - id: q8
     type: multiple_choice
     objective: 5
