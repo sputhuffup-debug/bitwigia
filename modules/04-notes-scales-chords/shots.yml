@@ -26,3 +26,17 @@ shots:
       A clip holding the Question and answer figure's melody in a two-bar clip. Piano roll view.
     frame: Crop to the Detail Editor
     annotate: None needed
+  - file: 05-record-notes.png
+    status: todo
+    setup: >
+      Module 04 Loop open with a "Played" instrument track (Polymer Electric Piano) armed and
+      the transport's Record button lit, just after recording a few bars of notes.
+    frame: Crop to the transport, track headers and Arranger
+    annotate: Circle the track's record arm button and the transport's Record button
+  - file: 06-quantize-menu.png
+    status: todo
+    setup: >
+      The recorded clip open in the Detail Editor with all notes selected, the right-click
+      menu open on a note and its Quantize submenu showing Quantize and Quantize...
+    frame: Crop to the Detail Editor and the menu
+    annotate: None needed

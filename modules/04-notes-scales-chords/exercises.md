@@ -60,6 +60,19 @@ if it sounds good, it is good.
 - [ ] Someone could hum your melody back after hearing it twice.
 - [ ] The final note feels like home.
 
+## Exercise 6: Play it, then fix it
+
+1. Record yourself playing the chords of your progression, one chord per bar, with a MIDI
+   keyboard or Caps Lock on.
+2. Copy the clip twice. Quantize one copy with a **Start Amount** of 100% and the other with
+   50%.
+3. Play the three versions back to back: as played, half quantized and fully quantized.
+
+**Done when:**
+
+- [ ] You can say which version sounds the most human and which the most tight.
+- [ ] You turned Caps Lock off again afterwards.
+
 ## Challenge (optional)
 
 Write a 16-bar loop with bass, chords and a melody in A minor using one of the progressions

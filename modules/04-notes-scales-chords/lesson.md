@@ -1,7 +1,7 @@
 ---
 id: 04-notes-scales-chords
 title: Notes, Scales and Chords
-duration_minutes: 75
+duration_minutes: 95
 prerequisites: [01-daw-basics, 02-sound-fundamentals, 03-rhythm-and-drums]
 objectives:
   - Find any note on the keyboard and in Bitwig's piano roll
@@ -9,6 +9,7 @@ objectives:
   - Build major and minor chords and hear why they feel happy or sad
   - Write a chord progression and hear how chords create tension and release
   - Write a short melody using steps, leaps and question-and-answer phrases
+  - Play notes in from a MIDI keyboard or the computer keyboard, record them and tidy them with Quantize
 bitwig_version: "5.2.7"
 edition: 8-Track
 ---
@@ -16,7 +17,9 @@ edition: 8-Track
 <!-- Checked in Bitwig Studio 8-Track 5.2.7: the Detail Editor and Pen tool (key 3) from
      module 03, the On-screen Keyboard button in the footer, Polymer presets in the
      Electric Piano, Pad and Lead categories of the Pop-up Browser, and the Key Filter and
-     Note Transpose devices in the device list. -->
+     Note Transpose devices in the device list. Caps Lock note input, record arm with the Global Record button, the Play menu's
+     Pre-roll setting, Quantize... with Start Amount, and adding a Generic MIDI Keyboard under
+     Dashboard > Settings > Controllers are from the Bitwig Studio 5 User Guide. -->
 
 ## Why this matters
 
@@ -199,6 +202,25 @@ ideas go a long way:
 
 ![The same melody in the piano roll: the question in bar 1, the answer in bar 2](images/04-question-and-answer.png)
 
+### Playing notes in
+
+So far you have drawn every note with the mouse. You can also *play* them, and Bitwig
+records what you play as notes in a clip.
+
+A **MIDI keyboard** is a piano-style keyboard that plugs into your computer, usually by USB.
+It makes no sound itself. It tells Bitwig which keys you press and how hard, and Bitwig's
+instrument makes the sound. No MIDI keyboard? Your computer keyboard can stand in for one.
+
+Nobody plays perfectly in time. **Quantize** moves recorded notes towards the nearest grid
+line, so a shaky performance lands on the beat. You choose how far: all the way sounds
+tight and machine-like, part of the way keeps a human feel.
+
+!!! flavor "Drawn or played?"
+    - *Drawn* notes are perfectly even. Great for tight electronic parts and hard rhythms.
+    - *Played* notes lean, rush and drag a little, and every key is a bit louder or softer.
+      That wobble is what makes chords and melodies feel alive.
+    - Most producers do both: play the idea in, then tidy it up by hand.
+
 ## Walkthrough
 
 **What you will build:** a four-bar loop with chords, a bass line and a short melody, all in
@@ -219,8 +241,7 @@ feels. Bright synths can hide clashes; electric piano shows them.
 3. Type `Polymer`. In the categories on the left, click **Electric Piano** and pick any
    preset. Press **Enter**.
 4. Click :bw-keyboard: at the right end of the footer to show the On-screen Keyboard. Click its
-   keys to hear notes.
-   <!-- VERIFY: whether the On-screen Keyboard can be played with the computer keyboard, and which keys -->
+   keys to hear notes. In step 7 you will also play notes from your computer keyboard.
 
 *Try it:* click C, then the white key two to its right (E), then two more (G). One at a time
 they are just notes. Hold that shape in your head: in step 4 you will stack them.
@@ -309,6 +330,66 @@ Shorten it, or move it to a note in the chord (for C: C, E or G).
 **Checkpoint:** a four-bar loop with chords, bass and a melody that sounds like it ends. Save
 the project as `Module 04 Loop`; module 05 gives these parts sounds of your own.
 
+### 7. Play it in
+
+Drawing is precise, but playing is how ideas arrive. Ten seconds of noodling often finds a
+melody that an hour of clicking never would. Here you record a new part by playing it.
+
+**Choose your keyboard:**
+
+- *No MIDI keyboard:* press **Caps Lock**. Your computer keyboard now plays notes on the
+  selected instrument track, using the letters in the top two rows. While Caps Lock is on,
+  most of Bitwig's shortcuts stop working, so press it again when you finish.
+  <!-- VERIFY: which letter plays which note with Caps Lock on, and the keys that change octave -->
+- *A MIDI keyboard:* plug it in. Press a key with an instrument track selected. If the track's
+  meter moves, you are ready. If not, open the Dashboard, go to **Settings**, then
+  **Controllers**. Click **Add**, choose **Generic**, then **MIDI Keyboard**, and pick your
+  keyboard as its input.
+
+Then record:
+
+1. Open `Module 04 Loop` and add an instrument track named `Played` with a Polymer
+   **Electric Piano** preset.
+2. Mute the `Lead` track, so your new part has room.
+3. Turn on :bw-metronome:. If the loop feels fast, lower the tempo for now. Recorded notes
+   stay on the right beats when you raise it again.
+4. Open the **Play** menu. In its **Settings** section, set the **Pre-roll** to one bar and
+   turn on its metronome. Bitwig will now count you in for one bar before it records.
+   <!-- VERIFY: the exact Pre-roll control and its values in the Play menu's Settings section -->
+5. Click :bw-arm: in the `Played` track's header.
+6. Click the top half of the Beat Ruler at bar 1. Click :bw-record: in the transport, then
+   :bw-play:.
+7. Wait for the count-in, then play. Keep it simple: use only A, C, D, E and G, the A minor
+   pentatonic notes, over the loop.
+8. Click :bw-stop: to stop. Your playing appears as a new note clip.
+
+![A recording on an armed track, with the transport's Record button lit](images/05-record-notes.png)
+
+*Listen for:* the feeling, not the mistakes. If one bar is great and the rest is not, keep the
+clip and delete the bad notes later. If it is all wrong, press **Ctrl+Z** and go again. Takes
+are free.
+
+**Tidy the timing:**
+
+1. Double-click the new clip to open it in :bw-detail-editor:, and press **Ctrl+A** to select
+   every note.
+2. Right-click one of the notes and choose **Quantize**, then **Quantize...**. A small panel of
+   settings opens.
+   <!-- VERIFY: that Quantize... is in the right-click menu of selected notes in 5.2.7 -->
+3. Set **Start Amount** to about 50%, then click **Apply**. Each note moves halfway to the grid.
+4. Play it. Too loose? Run Quantize again. Each time, the notes move closer to the grid.
+
+![The Quantize options in the right-click menu of a selected note](images/06-quantize-menu.png)
+
+*Listen for:* at 100% every note lands exactly on the grid, and the part can sound stiff. At
+around 50% it is tight but still sounds like a person played it. Trust your ears over the
+numbers.
+
+*If shortcuts stop working:* Caps Lock is still on. Press it once.
+
+**Checkpoint:** a part you played in, tidied with Quantize, playing along with your loop. Save
+the project again.
+
 !!! play "Play around"
     - **Swap the home.** Move your chord clip so the progression starts on Am instead of C:
       Am - F - C - G. Same chords, sadder story.
@@ -331,6 +412,10 @@ the project as `Module 04 Loop`; module 05 gives these parts sounds of your own.
 
 ## Common mistakes
 
+- **Forgetting Caps Lock.** If shortcuts suddenly do nothing, you left
+  Caps Lock on after playing notes with the computer keyboard.
+- **Quantizing everything to 100%.** It fixes the timing and removes the feel. Start at about
+  half and listen.
 - **Bass too high, chords too low.** Keep the bass in its own space, roughly C1 to C2, and
   chords around C3. If they overlap, the low end gets muddy.
 - **Melody fighting the chords.** Long melody notes on a note that rubs with the chord sound
@@ -352,4 +437,5 @@ the project as `Module 04 Loop`; module 05 gives these parts sounds of your own.
 - Consonance blends, dissonance rubs. Tension that resolves into release is what makes music
   move.
 - Progressions such as C - G - Am - F give each chord a job, and good melodies use steps, a few
-  leaps and question-and-answer phrases.
+  leaps and question-and-answer phrases. You can draw them, or play them in and tidy them with
+  Quantize.
