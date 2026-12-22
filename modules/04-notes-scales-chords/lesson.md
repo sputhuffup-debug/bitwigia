@@ -1,7 +1,7 @@
 ---
 id: 04-notes-scales-chords
 title: Notes, Scales and Chords
-duration_minutes: 95
+duration_minutes: 115
 prerequisites: [01-daw-basics, 02-sound-fundamentals, 03-rhythm-and-drums]
 objectives:
   - Find any note on the keyboard and in Bitwig's piano roll
@@ -10,6 +10,7 @@ objectives:
   - Write a chord progression and hear how chords create tension and release
   - Write a short melody using steps, leaps and question-and-answer phrases
   - Play notes in from a MIDI keyboard or the computer keyboard, record them and tidy them with Quantize
+  - Make notes shorter or longer, and copy a bar of notes to the next bar
 bitwig_version: "5.2.7"
 edition: 8-Track
 ---
@@ -22,7 +23,12 @@ edition: 8-Track
      (Play menu > Recording Settings > Pre-roll None/1/2/4 plus a metronome toggle), Record
      quantization Off to 1/4, and right-click > Quantize > Quantize (Q) / Quantize... (Alt+Q)
      with Start Amount and OK. Adding a Generic MIDI Keyboard under Dashboard > Settings >
-     Controllers is from the Bitwig Studio 5 User Guide (no MIDI keyboard here to test). -->
+     Controllers is from the Bitwig Studio 5 User Guide (no MIDI keyboard here to test).
+     Note editing, also checked: dragging a note's right end changes its length;
+     Ctrl+Right / Ctrl+Left make selected notes one grid step longer or shorter; Ctrl+drag
+     copies selected notes (snapped to the grid, originals stay); Ctrl+D puts the copy
+     straight after the last selected note ends, not on the next bar line; dragging down on
+     the editor's ruler zooms out; the clip's Length in the Inspector sets its length. -->
 
 ## Why this matters
 
@@ -224,6 +230,28 @@ tight and machine-like, part of the way keeps a human feel.
       That wobble is what makes chords and melodies feel alive.
     - Most producers do both: play the idea in, then tidy it up by hand.
 
+### Note length: short and long
+
+How long a note lasts changes its feel as much as which note it is.
+
+- **Staccato** means short and detached. Short notes leave gaps, so the part bounces and
+  feels light. Think funky bass, plucked chords and house stabs.
+- **Legato** means long and joined up. Each note runs into the next, so the part flows and
+  feels smooth. Think pads, soulful chords and singing leads.
+
+![Short notes in bar 1, the same notes made longer in bar 2](images/08-note-lengths.png)
+
+!!! flavor "Length is a mood knob"
+    - Chop chords down to short stabs: instant *bounce* and *groove*.
+    - Stretch a bass line so each note touches the next: *rolling*, smooth and heavy.
+    - Make a melody's last note long: it *lands*, like a full stop.
+    - Leave a gap before the drop: the silence makes the next hit feel *bigger*.
+
+### Copying a bar
+
+Most music repeats. A beat or riff plays, then plays again, maybe with one change at the
+end. So producers rarely draw a part twice. They write one bar, copy it, then change the copy.
+
 ## Walkthrough
 
 **What you will build:** a four-bar loop with chords, a bass line and a short melody, all in
@@ -409,6 +437,50 @@ Leave it on **Off** for now, so you hear the difference Quantize makes.
 **Checkpoint:** a part you played in, tidied with Quantize, playing along with your loop. Save
 the project again.
 
+### 8. Shape and copy your notes
+
+Your notes are written. Now edit them like a producer: set their length, then copy a good bar
+instead of drawing it again. These moves work on any clip, drawn or recorded.
+
+**Make the clip longer first.** Copies need room to land.
+
+1. Click the clip once in the Arranger. In :bw-inspector: on the left, find **Length**.
+2. Double-click it, type `2.0.0.00` and press **Enter**. The clip is now two bars long.
+3. In the Detail Editor, drag *down* on the ruler (the bar numbers along the top) to zoom out
+   until you see both bars. Drag up to zoom back in.
+
+**Make notes shorter or longer:**
+
+1. Press **1** for :bw-pointer: and click a note to select it. To pick several, drag a box
+   around them, or press **Ctrl+A** for all of them.
+2. Hover over the right end of a note and drag right to make it longer, left to make it
+   shorter. Every selected note changes together.
+3. Or use the keyboard: **Ctrl+Right** makes the selected notes one grid step longer,
+   **Ctrl+Left** one step shorter.
+
+*Listen for:* chords made short start to bounce. The same chords made long turn into a smooth
+wash. Try both on your loop and keep the one that suits the mood.
+
+**Copy a bar to the next bar:**
+
+1. Select every note in bar 1 (drag a box around them).
+2. Hold **Ctrl**, click one of the selected notes and drag right. Let go when the first copy
+   sits on the bar 2 line. The copies snap to the grid, and the originals stay where they
+   were.
+3. Change one or two notes in the copy, such as the last note, so bar 2 *answers* bar 1.
+
+![Four notes in bar 1, copied to bar 2 with Ctrl+drag](images/07-copy-notes.png)
+
+*Careful with Ctrl+D:* in the Detail Editor, **Ctrl+D** puts the copy straight after the last
+selected note *ends*, not on the next bar line. If your last note stops early, the copy lands
+off the beat. Ctrl+drag lets you put it exactly where you want.
+
+*If the copy lands in the wrong place:* press **Ctrl+Z** and drag again, slower. Watch the
+grid lines, not the mouse.
+
+**Checkpoint:** a two-bar clip where bar 2 is a copy of bar 1 with a small change, and at
+least one part where you changed the note lengths on purpose. Save the project.
+
 !!! play "Play around"
     - **Swap the home.** Move your chord clip so the progression starts on Am instead of C:
       Am - F - C - G. Same chords, sadder story.
@@ -440,6 +512,8 @@ the project again.
 - **Melody fighting the chords.** Long melody notes on a note that rubs with the chord sound
   like a mistake. Land long notes on chord notes.
 - **Too many notes.** A melody with a note on every step has no room to breathe. Leave gaps.
+- **Drawing the same bar twice.** Copy it with Ctrl+drag, then change the copy. It is
+  faster, and the two bars stay perfectly in time.
 - **Never resolving.** Tension is great, but if nothing ever lands, the music feels lost.
   End sections on the home chord.
 - **Mixing scales by accident.** Stick to white keys until your ear can tell when a black key
@@ -457,4 +531,4 @@ the project again.
   move.
 - Progressions such as C - G - Am - F give each chord a job, and good melodies use steps, a few
   leaps and question-and-answer phrases. You can draw them, or play them in and tidy them with
-  Quantize.
+  Quantize. Then set note lengths and copy good bars instead of drawing them twice.

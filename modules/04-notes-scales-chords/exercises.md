@@ -73,6 +73,18 @@ if it sounds good, it is good.
 - [ ] You can say which version sounds the most human and which the most tight.
 - [ ] You turned Caps Lock off again afterwards.
 
+## Exercise 7: Short, long, copy
+
+1. Make your chord clip two bars long.
+2. In bar 1, make every chord short (staccato). Ctrl+drag bar 1 to bar 2.
+3. In bar 2, make the chords long (legato) with **Ctrl+Right** or by dragging their ends.
+4. Loop it and listen to how the feel changes halfway through.
+
+**Done when:**
+
+- [ ] Bar 2 is a copy of bar 1 that landed exactly on the bar line.
+- [ ] You can describe the difference between the short and long bar in one word each.
+
 ## Challenge (optional)
 
 Write a 16-bar loop with bass, chords and a melody in A minor using one of the progressions

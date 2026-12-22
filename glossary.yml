@@ -912,3 +912,12 @@ terms:
       Moving recorded notes towards the nearest grid line so they land in time. Partial
       quantizing tightens the timing but keeps a human feel.
     module: 04-notes-scales-chords
+  - term: Staccato
+    definition: >
+      Short, detached notes with gaps between them. They make a part bounce and feel light.
+    module: 04-notes-scales-chords
+  - term: Legato
+    definition: >
+      Long, joined-up notes where each one runs into the next. They make a part flow and
+      feel smooth.
+    module: 04-notes-scales-chords
