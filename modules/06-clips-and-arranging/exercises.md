@@ -57,6 +57,19 @@ layout, not the sounds.
 
 - [ ] You picked the version that makes you most want the drop to come back.
 
+## Exercise 6: Loop to song in one sitting
+
+1. Set a timer for 30 minutes. Make the best 8-bar loop you can with drums, bass and chords.
+2. When the timer ends, stop tweaking. Copy the loop across 64 bars.
+3. Set a new 30-minute timer. Delete parts to make an intro, verse, build, drop, breakdown
+   and outro.
+4. Export nothing and mix nothing today. Listen once tomorrow and write down three fixes.
+
+**Done when:**
+
+- [ ] You have a full-length rough song made from one loop.
+- [ ] You have a short list of fixes written the next day.
+
 ## Challenge (optional)
 
 Arrange a full two to three minute track using only 8 tracks. Use at least three different

@@ -40,3 +40,17 @@ shots:
       menu open on a note and its Quantize submenu showing Quantize and Quantize...
     frame: Crop to the Detail Editor and the menu
     annotate: None needed
+  - file: 07-copy-notes.png
+    status: captured
+    setup: >
+      A two-bar clip with four short notes on the beats of bar 1, all selected and copied to
+      bar 2 with Ctrl+drag. Editor zoomed out so both bars show.
+    frame: Crop to the Detail Editor
+    annotate: None needed
+  - file: 08-note-lengths.png
+    status: captured
+    setup: >
+      The same clip after pressing Ctrl+Right three times with the bar 2 copies selected, so
+      bar 2 holds the same notes made longer.
+    frame: Crop to the Detail Editor
+    annotate: None needed

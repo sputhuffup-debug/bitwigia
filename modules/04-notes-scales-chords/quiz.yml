@@ -71,18 +71,19 @@ questions:
       ending on G leaves the listener hanging and moving to C closes the door.
     difficulty: medium
   - id: q6
-    type: ordering
-    objective: 4
-    question: Put the chords of the "pop four" progression in C major in order.
+    type: multiple_choice
+    objective: 7
+    question: You select only the notes in bar 1 and press Ctrl+D, but the copy starts off the beat. Why?
     options:
-      - F
-      - C
-      - A minor
-      - G
-    answer: [1, 3, 2, 0]
+      - Bitwig put the copy right after the last selected note ends, not on the bar line
+      - Ctrl+D always moves notes to a random place
+      - The clip is too short to hold any copies
+      - Ctrl+D changes the notes' length instead of copying them
+    answer: 0
     explanation: >
-      The pop four is I - V - vi - IV, which in C major is C, G, Am, F. It moves from home to
-      lift, then to the aching minor chord and the open IV before looping back home.
+      With only notes selected, Ctrl+D places the copy straight after the last note ends.
+      Select the whole bar from edge to edge first, or hold Ctrl and drag the notes onto the
+      bar 2 line, and the copy lands exactly on the beat.
     difficulty: medium
   - id: q7
     type: multiple_choice

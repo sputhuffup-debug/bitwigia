@@ -990,6 +990,9 @@ later.
     one. It is supposed to be *done*, because finishing teaches you things that starting
     never will.
 
+    This section follows the workflow from module 06: one great loop first, then arrange,
+    then details, and mix last.
+
 #### 5a. Decide before you click
 
 An empty project is scary because anything is possible. Make three quick choices and most of

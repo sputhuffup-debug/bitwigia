@@ -528,6 +528,28 @@ def fig_energy_curve():
     return svg.done()
 
 
+def fig_workflow():
+    svg = Svg(900, 330, "A typical producer workflow in six stages")
+    heading(svg, "How most tracks get made", "Move fast on the left, slow down on the right. Do not mix while you are still writing")
+    stages = [("set up", "tracks and sounds", "5 min", TEAL), ("loop", "best 8 bars", "1 session", ORANGE),
+              ("arrange", "copy, then take away", "1 session", ORANGE), ("details", "fills, sweeps, chops", "1 session", PINK),
+              ("mix", "fresh ears", "next day", "#8f86ff"), ("export", "and listen away", "15 min", TEAL)]
+    x0, y, w, h, gap = 30, 110, 128, 120, 12
+    for i, (name, sub, when, col) in enumerate(stages):
+        x = x0 + i * (w + gap)
+        svg.rect(x, y, w, h, PANEL, 10)
+        svg.rect(x, y, w, 8, col, 4)
+        svg.text(x + w / 2, y + 48, name, 18, TEXT, "middle", 800)
+        svg.text(x + w / 2, y + 72, sub, 12, MUTED, "middle", 400, True)
+        svg.text(x + w / 2, y + 100, when, 12, col, "middle", 700)
+        if i < len(stages) - 1:
+            ax = x + w + 1
+            svg.path([(ax, y + h / 2 - 6), (ax + gap - 2, y + h / 2), (ax, y + h / 2 + 6)], MUTED, 2)
+    svg.text(x0, y + h + 44, "creative: quick and messy", 13, ORANGE, "start", 700)
+    svg.text(x0 + 6 * (w + gap) - gap, y + h + 44, "technical: careful and calm", 13, "#8f86ff", "end", 700)
+    return svg.done()
+
+
 # --------------------------------------------------------------------------
 # Module 07: audio and sampling
 # --------------------------------------------------------------------------
@@ -796,6 +818,7 @@ FIGURES = {
     },
     "06-clips-and-arranging": {
         "energy-curve": fig_energy_curve,
+        "workflow": fig_workflow,
     },
     "07-audio-and-sampling": {
         "slices": fig_slices,
