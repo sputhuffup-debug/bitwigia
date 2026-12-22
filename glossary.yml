@@ -888,3 +888,15 @@ terms:
     definition: >
       A small, compressed audio file format that plays almost everywhere. Good for sharing.
     module: 09-mixing-and-export
+  - term: MIDI keyboard
+    aliases: [MIDI controller, keyboard controller]
+    definition: >
+      A piano-style keyboard that plugs into your computer and tells Bitwig which keys you
+      press and how hard. It makes no sound by itself; Bitwig's instruments do.
+    module: 04-notes-scales-chords
+  - term: Quantize
+    aliases: [quantizing, quantization, quantized]
+    definition: >
+      Moving recorded notes towards the nearest grid line so they land in time. Partial
+      quantizing tightens the timing but keeps a human feel.
+    module: 04-notes-scales-chords

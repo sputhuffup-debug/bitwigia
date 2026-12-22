@@ -100,15 +100,18 @@ questions:
     difficulty: medium
   - id: q8
     type: multiple_choice
-    objective: 2
-    question: Why is the pentatonic scale handy for beginners?
+    objective: 6
+    question: >
+      You recorded a melody and some notes land a little late. You want it tighter but still
+      human. What should you do?
     options:
-      - Its five notes leave out the ones that clash most, so almost nothing sounds wrong
-      - It has more notes than a major scale, so there are more choices
-      - It only works on black keys
-      - It makes every melody sound happy
+      - Select the notes and Quantize them with a Start Amount of about 50%
+      - Quantize them with a Start Amount of 100%
+      - Delete the late notes
+      - Raise the tempo
     answer: 0
     explanation: >
-      The pentatonic scale drops the two notes that rub most easily against the chords. With
-      only A, C, D, E and G in A minor pentatonic, random notes still fit the song.
-    difficulty: easy
+      Quantize moves notes towards the grid, and Start Amount sets how far. Around 50% pulls
+      late notes in while keeping some of the human push and pull; 100% snaps everything
+      exactly onto the grid and can sound stiff.
+    difficulty: medium
