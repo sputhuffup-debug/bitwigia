@@ -91,3 +91,11 @@ shots:
       A clip holding the "Reggaeton and dancehall" chart programmed in a one-bar clip. Acoustic Drums Kit 1 Processed loaded, drum editor view, 1/16 grid.
     frame: Crop to the Detail Editor
     annotate: None needed
+  - file: 15-course-track-beat.png
+    status: captured
+    setup: >
+      Course track "My Track v02". Legend 909 Normal Kit on Drums. One-bar clip on a 1/16
+      grid: kick C1 on steps 1, 5, 9, 13; clap F1 on 5 and 13; closed hat D1 on 3, 7, 11, 15
+      at velocity 65%. Clip looped to bar 5 with the bottom-edge drag. Arranger zoomed out
+      to show bars 1 to 5, Detail Editor open on the clip.
+    frame: Full Bitwig window
