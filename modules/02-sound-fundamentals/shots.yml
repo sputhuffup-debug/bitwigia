@@ -42,3 +42,9 @@ shots:
       its list is open.
     frame: Crop to the Test Tone device and the open Waveform list
     annotate: Highlight Sine, Tri, Square and Saw Up
+  - file: 07-course-track-tone.png
+    status: captured
+    setup: >
+      Course track "My Track v01". Bass track selected, Test Tone added from the Pop-up
+      Browser, frequency Ctrl-clicked and set to 110 Hz. Gain left at its default.
+    frame: Crop to the Device panel, from the PROJECT and BASS tabs to just past the Test Tone

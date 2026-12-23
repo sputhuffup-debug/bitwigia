@@ -1,7 +1,7 @@
 ---
 id: 02-sound-fundamentals
 title: Sound and Audio Fundamentals
-duration_minutes: 45
+duration_minutes: 55
 prerequisites: [01-daw-basics]
 objectives:
   - Explain what sound is and how loudness is measured in decibels
@@ -298,6 +298,63 @@ read the master meter. Save the project as `Module 02 Test Bench`.
       extra sensitive there, which is why harsh mixes hurt.
     - *Pan dance.* Drag the pan slider slowly back and forth while you listen with your
       eyes closed.
+
+## Course track
+
+Your course track has four empty tracks so far. This module adds no notes. Instead it tunes
+your ears to the song's *home note* and sets a listening level you will keep for the whole
+course.
+
+### Hear your song's home note
+
+Your song is in A minor, so the note A is home. Hearing it now, low and pure, gives you
+something to hum against when you write the bass in module 04.
+
+1. Open the Dashboard, go to **Recent Projects** and open `My Track v01`.
+2. Click the `Bass` track's header. Show the Device panel with :bw-device-panel:.
+3. Click :bw-add-device:, type `Test Tone`, click the result and press **Enter**. Test Tone
+   works on an instrument track too.
+4. Ctrl-click the frequency knob (it starts at **1000 Hz**), type `110` and press **Enter**.
+
+    ![Test Tone on the Bass track, set to 110 Hz](images/07-course-track-tone.png)
+
+*You should hear:* a low, round hum. That is A, two octaves below the A at 440 Hz. Try
+`220` and `440` too: the same note, higher each time.
+
+### Set your listening level
+
+Producers work at one steady, moderate volume. Too loud and everything sounds exciting, so
+you cannot judge it. Too quiet and the bass disappears.
+
+1. Set the frequency back to `440`. Leave the Test Tone's **Gain** where it starts.
+2. Turn your speakers or headphones up until the tone is clear but calm, about as loud as
+   a quiet conversation.
+3. Remember where your volume knob sits. Some producers mark it with a strip of tape. Use
+   this level every time you work on your course track.
+
+*Look at the meters:* the Bass track and the master meter move, but stay far below the top.
+That gap is your headroom, and your song starts with plenty of it.
+
+### Pick a reference song
+
+A *reference song* is a finished track you love that is close to what you are making. You
+will compare against it when you arrange in module 06 and mix in module 09.
+
+1. Pick a song that is moody but danceable, roughly 110 to 130 BPM.
+2. Play it at your listening level. If it is much louder than your Test Tone, that is
+   normal: finished songs are made loud at the very end.
+3. Write down its name.
+
+### Clean up and save a version
+
+1. Click the Test Tone device in the Device panel and press **Delete**. The Bass track is
+   empty again, ready for module 04.
+2. Open the **File** menu, choose **Save as...** and name the copy `My Track v02`.
+
+??? note "Catch-up: start the course track here"
+    Follow the catch-up box in module 01, then save the project as `My Track v02`. This
+    module adds no notes or devices to the song, only a listening level and a reference
+    song.
 
 ## Common mistakes
 
