@@ -83,3 +83,6 @@ demos:
   - key: track-song
     title: your whole song
     listen: Jump from Build to hear the way into the drop. Then play it from the intro and count how many parts are playing in each section.
+  - key: track-chop
+    title: your song with a voice and some ear candy
+    listen: Pick a spot, then switch the two new parts off and on. The voice here is made by your browser. Yours will have more character.

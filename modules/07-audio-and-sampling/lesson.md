@@ -1,7 +1,7 @@
 ---
 id: 07-audio-and-sampling
 title: Audio and Sampling
-duration_minutes: 85
+duration_minutes: 125
 prerequisites: [02-sound-fundamentals, 04-notes-scales-chords, 06-clips-and-arranging]
 objectives:
   - Record your voice or an instrument onto an audio track
@@ -249,6 +249,120 @@ trick of sampling.
       Same sounds, new groove.
     - **Tempo bend.** Drop a loop in, then change the project tempo from 90 to 140. Hear how
       far stretch can go before it gets weird. Sometimes weird is the point.
+
+## Course track
+
+Your song has a shape, but every sound in it comes from a machine. Now you add a human: one
+**vocal chop**, plus some **ear candy**. *Ear candy* is a tiny sound that happens once or twice,
+just to make the listener smile.
+
+:demo-track-chop:
+
+Two new tracks, two small jobs:
+
+![The plan with two new rows: the chop in the verse and outro, and ear candy at the joins](figures/course-track-audio.svg)
+
+*Why there?* The verse has no melody yet, so its second half needs something new. And the joins
+between sections are where a small surprise does the most good.
+
+### Collect your sounds
+
+1. Open `My Track v06`. Choose **Save as...** and name the copy `My Track v07`.
+2. Right-click below the track headers and add an audio track. Name it `Ear Candy`.
+3. Move the Play Start Marker to bar 70, well past the end of the song. That is your workbench.
+4. Arm the track with :bw-arm: and record three things, with a gap between each:
+    - a steady "ooh" or "ah", about one bar long
+    - a "shhhh" that starts quietly and gets louder for about one bar, then stops dead
+    - one tap on a mug, a desk or a box
+5. Press :bw-stop: and click :bw-arm: again to disarm the track.
+
+*Nothing plays this far along,* so the microphone hears only you.
+
+*No microphone?* Search the Browser for `vocal`, `noise` and `perc`, and drag one of each to bar 70
+instead.
+
+### Cut them clean
+
+This time you cut the clip in the *Arranger*, not in the Detail Editor. Each sound becomes its own
+clip, so you can move it anywhere in the song.
+
+1. Zoom in on the recording. Press **5** for :bw-knife-tool: and click the clip just before and just
+   after each of the three sounds. Press **1** when you are done.
+   <!-- VERIFY: the Knife tool splits an audio clip in the Arranger into separate clips -->
+2. Click each quiet piece in between and press **Delete**.
+3. Double-click each clip that is left to open it in :bw-detail-editor:. Press **Ctrl+A**, then
+   **Ctrl+F** to add short fades.
+
+:demo-fades:
+
+### Make the chop an instrument
+
+1. Press **Ctrl+T** for a new instrument track and name it `Vocal Chop`. Leave it empty.
+2. Click its header and show :bw-device-panel:.
+3. Drag your "ooh" into the empty Device panel. Bitwig makes a **Sampler**. **C3** now plays it
+   just as you sang it.
+
+![A vocal chop loaded in Sampler on an instrument track](../10-genre-tracks/images/04-vocal-chop-sampler.png)
+
+### Play it in the verse
+
+1. Double-click the Vocal Chop lane at bar 17 to make a one-bar clip, and open it.
+2. Copy this chart, using **C3**, **D3** and **E3**. Keep every note short.
+
+    ```
+    Step:  1 . . . 5 . . . 9 . . . 13. . .
+    Chop:  . . E . . E . . D . . . C . . .
+    ```
+
+    ![The chop pattern in the piano roll](../10-genre-tracks/images/33-house-chops.png)
+
+3. Play from bar 15. *If it sounds sour,* you did not sing a C, and hardly anyone does. Press
+   **Ctrl+A**, then **Up** or **Down** one step at a time while it plays. Stop when it clicks into
+   place.
+4. Drag the clip's **bottom** right edge to bar 25.
+5. Copy the clip, paste a second one at bar 57 and drag its edge to bar 65. The voice that
+   arrived in the verse now walks you out of the song.
+
+*Listen for:* E, D, C is the start of your melody, played in a new rhythm. The listener hears a hint of
+the tune before the drop gives it to them in full.
+
+### Place the ear candy
+
+Now go back to the `Ear Candy` track.
+
+1. **The rush.** Move your "shhhh" so that it *ends* exactly at bar 33. Zoom in to line it up. It
+   works as a homemade **riser**.
+2. **The splash.** Search the Browser for `crash`. Drag one cymbal to bar 9 and another to bar 33.
+   No crash in the list? Try `cymbal`.
+3. **The tap.** Put your tap on beat 4 of bars 49, 51, 53 and 55. The breakdown has no drums, so one
+   small knock keeps time.
+4. Play from bar 29. If a sound jumps out, click it and lower its **Gain** in the Inspector.
+5. Delete everything still sitting after bar 66, or it will end up in your export.
+
+*Reminder:* a riser builds tension, and a crash marks the first beat of a new section.
+
+*Listen for:* the "shhhh" pulls you toward bar 33, and the crash opens the door.
+
+![Your course track after module 07: a vocal chop and ear candy](images/05-course-track-audio.png)
+
+!!! flavor "Less is more"
+    Ear candy works because it is rare. If you notice it every bar, it is not candy any more. It is
+    just dinner.
+
+### Save a version
+
+You named this copy `My Track v07` at the start, so press **Ctrl+S**.
+
+??? note "Catch-up: start the course track here"
+    Follow the catch-up box in module 06. Then add two tracks:
+
+    - *Vocal Chop* (instrument): drag any short vocal sample onto it to make a Sampler. One-bar
+      clip with E3 on steps 3 and 6, D3 on 9 and C3 on 13. Move all the notes together until they fit.
+      Play it from bar 17 to 25 and from 57 to 65.
+    - *Ear Candy* (audio): a noise or "shhhh" that ends at bar 33, a crash at bars 9 and 33, and a tap
+      on beat 4 of bars 49, 51, 53 and 55.
+
+    Choose **Save as...** and name it `My Track v07`.
 
 ## Common mistakes
 

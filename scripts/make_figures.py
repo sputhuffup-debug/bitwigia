@@ -832,6 +832,10 @@ SONG_ROWS = [("Drums", ORANGE, [(9, 32), (32, 33), (33, 49), (57, 65)]),
              ("Melody", "#8f86ff", [(33, 57)]),
              ("Pad", TEAL, [(1, 9), (25, 57), (65, 66)])]
 
+AUDIO_ROWS = [("Vocal Chop", ORANGE, [(17, 25), (57, 65)]),
+              ("Ear Candy", PINK, [(9, 10), (32, 33), (33, 34), (49.75, 50.25), (51.75, 52.25),
+                                   (53.75, 54.25), (55.75, 56.25)])]
+
 
 FIGURES = {
     "01-daw-basics": {
@@ -883,6 +887,8 @@ FIGURES = {
         "slices": fig_slices,
         "repitch": fig_repitch,
         "fades": fig_fades,
+        "course-track-audio": lambda: song_plan("Two new tracks", SONG_ROWS + AUDIO_ROWS,
+                                                "The bottom two rows are new. Everything above stays as it was"),
     },
     "08-effects-and-modulation": {
         "eq-map": fig_eq_map,

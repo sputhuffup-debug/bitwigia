@@ -30,3 +30,10 @@ shots:
       at the edges are visible.
     frame: Crop to the Detail Editor
     annotate: Point out one cut and one fade
+  - file: 05-course-track-audio.png
+    status: todo
+    setup: >
+      "My Track v07": seven tracks over 65 bars. Vocal Chop clips at bars 17 and 57, Ear Candy
+      with crashes at 9 and 33, a "shhhh" ending at 33 and four taps in the breakdown. Vocal
+      Chop track selected so its Sampler shows in the Device panel.
+    frame: Full Bitwig window
