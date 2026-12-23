@@ -21,3 +21,39 @@ shots:
       the modulation ring visible around the knob.
     frame: Crop to Polymer's modulator column and filter section
     annotate: Arrow from the LFO's mapping arrow to the cutoff knob's ring
+  - file: 06-eq5.png
+    status: captured
+    setup: Cut from 01-effects-chain.png by scripts/annotate_shots.py. No new capture needed.
+    frame: The EQ-5 device, enlarged
+  - file: 07-compressor.png
+    status: captured
+    setup: Cut from 01-effects-chain.png by scripts/annotate_shots.py. No new capture needed.
+    frame: The Compressor device, enlarged
+  - file: 08-distortion.png
+    status: captured
+    setup: Cut from 01-effects-chain.png by scripts/annotate_shots.py. No new capture needed.
+    frame: The Distortion device, enlarged
+  - file: 09-delay.png
+    status: captured
+    setup: Cut from 01-effects-chain.png by scripts/annotate_shots.py. No new capture needed.
+    frame: The Delay+ device, enlarged
+  - file: 10-reverb.png
+    status: captured
+    setup: Cut from 01-effects-chain.png by scripts/annotate_shots.py. No new capture needed.
+    frame: The Reverb device, enlarged
+  - file: 11-send-knob.png
+    status: captured
+    setup: >
+      Cut from 01-daw-basics/images/04-named-track.png by scripts/annotate_shots.py. No new
+      capture needed.
+    frame: The bottom of the Inspector, enlarged
+    annotate: Outline the Sends knob for FX 1
+  - file: 12-sidechain.png
+    status: todo
+    setup: >
+      A bass track with a Tool device after the instrument. Audio Sidechain modulator added
+      to Tool, its source set to the Drums track, mapped to Gain with a negative amount so
+      the modulation ring shows on the Gain knob. While there, note exactly how the negative
+      amount is set (it settles the VERIFY marker in step 7).
+    frame: Crop to the Tool device with its modulator column open
+    annotate: Outline the modulator's source menu and the ring around Gain
