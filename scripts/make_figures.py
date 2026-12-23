@@ -779,7 +779,34 @@ def fig_headroom():
 
 # --------------------------------------------------------------------------
 
+# --------------------------------------------------------------------------
+# Course track: one song built across modules 01 to 09
+# --------------------------------------------------------------------------
+
+def fig_course_track_plan():
+    svg = Svg(900, 420, "Your course track: eight track slots and the module that fills each one")
+    heading(svg, "Your course track: one song, eight slots",
+            "8-Track gives you eight instrument and audio tracks. Here is who moves in, and when")
+    slots = [("Drums", "instrument", "module 03", ORANGE), ("Bass", "instrument", "module 04", PINK),
+             ("Chords", "instrument", "module 04", TEAL), ("Melody", "instrument", "module 04", TEAL),
+             ("Pad", "instrument", "module 05", TEAL), ("Vocal chop", "audio or Sampler", "module 07", ORANGE),
+             ("Ear candy", "audio", "module 07", PINK), ("Spare", "your idea", "any time", MUTED)]
+    for i, (name, kind, when, col) in enumerate(slots):
+        y = 84 + i * 39
+        svg.rect(40, y, 820, 33, PANEL, 6)
+        svg.rect(40, y, 6, 33, col, 3)
+        svg.text(66, y + 22, str(i + 1), 14, MUTED, "start", 700)
+        svg.text(96, y + 22, name, 16, TEXT, "start", 800)
+        svg.text(330, y + 22, kind, 13, MUTED, "start", 400, True)
+        svg.rect(700, y + 6, 140, 21, col, 10, opacity=0.85)
+        svg.text(770, y + 21, when, 12, "#1d1f21", "middle", 800)
+    return svg.done()
+
+
 FIGURES = {
+    "01-daw-basics": {
+        "course-track-plan": fig_course_track_plan,
+    },
     "02-sound-fundamentals": {
         "waveshapes": fig_waveshapes,
         "loud-quiet": fig_loud_quiet,

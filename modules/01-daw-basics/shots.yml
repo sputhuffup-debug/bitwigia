@@ -72,3 +72,64 @@ shots:
       Click FILE at the top left so the File menu is open.
     frame: Crop to the open File menu
     annotate: Highlight Save (Ctrl+S) and Close (Ctrl+W)
+  - file: 11-window-areas.png
+    status: captured
+    setup: >
+      Made by scripts/annotate_shots.py from 01-window-overview.png. Do not capture by hand.
+    frame: Full Bitwig window
+    annotate: Every main area outlined in its own colour and labelled
+  - file: 12-area-transport.png
+    status: captured
+    setup: >
+      Made by scripts/annotate_shots.py from 01-window-overview.png. Do not capture by hand.
+    frame: Full Bitwig window
+    annotate: The Transport outlined in orange, everything else dimmed
+  - file: 12-area-inspector.png
+    status: captured
+    setup: >
+      Made by scripts/annotate_shots.py from 01-window-overview.png. Do not capture by hand.
+    frame: Full Bitwig window
+    annotate: The Inspector outlined in orange, everything else dimmed
+  - file: 12-area-tracks.png
+    status: captured
+    setup: >
+      Made by scripts/annotate_shots.py from 01-window-overview.png. Do not capture by hand.
+    frame: Full Bitwig window
+    annotate: The Track headers outlined in orange, everything else dimmed
+  - file: 12-area-launcher.png
+    status: captured
+    setup: >
+      Made by scripts/annotate_shots.py from 01-window-overview.png. Do not capture by hand.
+    frame: Full Bitwig window
+    annotate: The Clip Launcher outlined in orange, everything else dimmed
+  - file: 12-area-arranger.png
+    status: captured
+    setup: >
+      Made by scripts/annotate_shots.py from 01-window-overview.png. Do not capture by hand.
+    frame: Full Bitwig window
+    annotate: The Arranger outlined in orange, everything else dimmed
+  - file: 12-area-browser.png
+    status: captured
+    setup: >
+      Made by scripts/annotate_shots.py from 01-window-overview.png. Do not capture by hand.
+    frame: Full Bitwig window
+    annotate: The Browser outlined in orange, everything else dimmed
+  - file: 12-area-device.png
+    status: captured
+    setup: >
+      Made by scripts/annotate_shots.py from 01-window-overview.png. Do not capture by hand.
+    frame: Full Bitwig window
+    annotate: The Device panel outlined in orange, everything else dimmed
+  - file: 12-area-footer.png
+    status: captured
+    setup: >
+      Made by scripts/annotate_shots.py from 01-window-overview.png. Do not capture by hand.
+    frame: Full Bitwig window
+    annotate: The Footer outlined in orange, everything else dimmed
+  - file: 13-course-track.png
+    status: captured
+    setup: >
+      Course track after module 01: new project, Inst 1 renamed Drums, Audio 2 deleted,
+      instrument tracks Bass, Chords and Melody added with Ctrl+T and Ctrl+R, tempo 120,
+      saved as "My Track", then Save as "My Track v01". Melody track selected.
+    frame: Full Bitwig window
