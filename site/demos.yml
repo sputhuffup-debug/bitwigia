@@ -77,3 +77,6 @@ demos:
   - key: mix-desk
     title: fix this mix
     listen: The chords and bass are burying everything. Use the sliders until you can hear all four parts. Then compare with one possible answer.
+  - key: track-sounds
+    title: your song, before and after this module
+    listen: The notes never change. Switch while it plays and wait for the next bar. Can you hear the pad fill the background?

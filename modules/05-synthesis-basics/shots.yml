@@ -19,3 +19,10 @@ shots:
     annotate: >
       Point out the Pad category, the description and tags on the right, the Live Preview tick
       box, and the eight Perform knobs on the loaded preset
+  - file: 03-course-track-pad.png
+    status: todo
+    setup: >
+      "My Track v05": Drums, Bass, Chords, Melody and Pad, each with a four-bar clip. Bass and
+      Melody use a plain Polymer. Pad has Glass Pad and the chords one octave up. Pad clip
+      selected and open in the Detail Editor.
+    frame: Full Bitwig window

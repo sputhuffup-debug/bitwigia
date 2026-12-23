@@ -310,19 +310,29 @@
   ];
   var PARTS = ["Drums", "Bass", "Chords", "Melody"];
 
-  /* Schedule one sixteenth step of the song into out[part]. */
-  function songStep(out, step, t, len) {
+  /* The learner's own sounds from module 05 on. */
+  var OWN = {
+    Bass: { type: "sawtooth", cutoff: 330, level: 0.5, decay: 0.18, sustain: 0.4, release: 0.04 },
+    Melody: { type: "sawtooth", cutoff: 3000, level: 0.2, decay: 0.45, sustain: 0.03, release: 0.12 },
+    Chords: { type: "triangle", cutoff: 1500, level: 0.15, decay: 0.9, sustain: 0.5, release: 0.2 },
+    Pad: { type: "sawtooth", cutoff: 850, level: 0.06, attack: 0.35, decay: 0.8, sustain: 0.9, release: 0.5, detune: 9 }
+  };
+
+  /* Schedule one sixteenth step of the song into out[part]. snd swaps the sound of a part. */
+  function songStep(out, step, t, len, snd) {
+    snd = snd || {};
     var bar = Math.floor(step / 16) % 4, s = step % 16;
     if (out.Drums) {
       if (s % 4 === 0) DRUM.kick(out.Drums, t, 0.9);
       if (s === 4 || s === 12) DRUM.clap(out.Drums, t, 0.7);
       if (s % 4 === 2) DRUM.hat(out.Drums, t, 0.8);
     }
-    if (out.Bass && s % 4 === 2) tone(out.Bass, midi(ROOTS[bar]), t, len * 1.8, BASS);
-    if (out.Chords && s === 0) CHORDS[bar].forEach(function (n) { tone(out.Chords, midi(n), t, len * 15, SOFT); });
+    if (out.Bass && s % 4 === 2) tone(out.Bass, midi(ROOTS[bar]), t, len * 1.8, snd.Bass || BASS);
+    if (out.Chords && s === 0) CHORDS[bar].forEach(function (n) { tone(out.Chords, midi(n), t, len * 15, snd.Chords || SOFT); });
+    if (out.Pad && s === 0) CHORDS[bar].forEach(function (n) { tone(out.Pad, midi(n) + 12, t, len * 15.5, snd.Pad || OWN.Pad); });
     if (out.Melody && s % 4 === 0) {
       TUNE.forEach(function (n) {
-        if (n[0] === bar && n[1] * 4 === s) tone(out.Melody, midi(n[2]), t, len * 4 * n[3] * 0.9, PLUCK);
+        if (n[0] === bar && n[1] * 4 === s) tone(out.Melody, midi(n[2]), t, len * 4 * n[3] * 0.9, snd.Melody || PLUCK);
       });
     }
   }
@@ -343,6 +353,21 @@
         if (gains[p]) gains[p].gain.setTargetAtTime(v ? 1 : 0, ctx.currentTime, 0.02);
       });
     })));
+  };
+
+  /* ---------------- The course track, module by module ---------------- */
+
+  DEMOS["track-sounds"] = function (root) {
+    var mode = 0;
+    root.appendChild(playButton(function (done) {
+      var s = begin(done);
+      loop(s, function () { return 120; }, 64, function (step, t, len) {
+        var out = { Drums: s.bus, Bass: s.bus, Chords: s.bus, Melody: s.bus };
+        if (mode === 2) out.Pad = s.bus;
+        songStep(out, step, t, len, mode ? OWN : null);
+      });
+    }));
+    root.appendChild(pick([["Module 04 sounds", 0], ["Your own sounds", 1], ["Your own sounds + pad", 2]], function (m) { mode = m; }, 0));
   };
 
   DEMOS["mix-desk"] = function (root) {
