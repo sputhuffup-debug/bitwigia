@@ -4,6 +4,42 @@
 #
 # Fields: term, definition, module (where it is first defined), aliases (optional)
 terms:
+  - term: Music production
+    definition: >
+      Making a finished piece of music: finding sounds, writing parts, arranging them into
+      a song, balancing them and exporting the result.
+    module: 00-absolute-zero
+  - term: Instrument
+    aliases: [virtual instrument, instruments]
+    definition: >
+      In a DAW, a device that turns notes into sound, such as a synth or a drum machine.
+    module: 00-absolute-zero
+  - term: MIDI
+    aliases: [MIDI notes, note data]
+    definition: >
+      Instructions that tell an instrument what to play: which note, when, how long and how
+      hard. MIDI makes no sound by itself. Bitwig calls these simply "notes".
+    module: 00-absolute-zero
+  - term: Audio
+    definition: >
+      Actual sound stored as a recording: a voice, a guitar, a drum hit. Unlike MIDI, you
+      hear it directly, without an instrument.
+    module: 00-absolute-zero
+  - term: Harmony
+    definition: >
+      Notes sounding together. Chords are the most common kind of harmony.
+    module: 00-absolute-zero
+  - term: Pulse
+    definition: >
+      The steady heartbeat under a piece of music, the thing you nod your head to. When you
+      count the pulse, each count is a beat.
+    module: 00-absolute-zero
+  - term: Reference track
+    aliases: [reference song, reference tracks]
+    definition: >
+      A finished song you love in a similar style. You compare your own track with it to
+      check the energy, the balance and the sound.
+    module: 02-sound-fundamentals
   - term: DAW
     aliases: [digital audio workstation]
     definition: >
@@ -211,20 +247,20 @@ terms:
       Moving a sound to the left or right in the stereo field, using a track's pan slider.
     module: 02-sound-fundamentals
   - term: Sample
+    aliases: [samples]
     definition: >
-      One measurement of a sound wave's height, taken by the computer when it records
-      or plays digital audio. (Later in the course, "sample" also means a short
-      recording used as an instrument.)
-    module: 02-sound-fundamentals
+      A short recording you reuse in your music, such as one drum hit or a sung "hey". In
+      digital audio the same word also means one tiny measurement of a sound wave.
+    module: 00-absolute-zero
   - term: Sample rate
     definition: >
       How many samples are taken each second, such as 44.1 kHz or 48 kHz.
-    module: 02-sound-fundamentals
+    module: 09-mixing-and-export
   - term: Bit depth
     definition: >
       How precisely each sample's height is stored, such as 16-bit or 24-bit. More bits
       means finer steps and less hiss.
-    module: 02-sound-fundamentals
+    module: 09-mixing-and-export
   - term: "Time signature"
     definition: >
       How many beats are in each bar, written like a fraction. 4/4 means four beats per bar.
@@ -541,7 +577,7 @@ terms:
       A soft, hollow, flute-like wave shape.
     module: 05-synthesis-basics
   - term: Square wave
-    aliases: [square, pulse wave, pulse]
+    aliases: [square, pulse wave]
     definition: >
       A hollow, woody, retro wave shape. Narrowing it into a pulse makes it thinner and more
       nasal.

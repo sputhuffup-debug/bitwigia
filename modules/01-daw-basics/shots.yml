@@ -133,3 +133,18 @@ shots:
       instrument tracks Bass, Chords and Melody added with Ctrl+T and Ctrl+R, tempo 120,
       saved as "My Track", then Save as "My Track v01". Melody track selected.
     frame: Full Bitwig window
+  - file: 14-track-header.png
+    status: captured
+    setup: >
+      Made from 06-clips-and-arranging/images/01-launcher-scenes.png by
+      scripts/annotate_shots.py. No new capture needed.
+    frame: One track header, enlarged
+    annotate: Outline and label Arm, Solo, Mute, Volume and Meter
+  - file: 15-sample-on-track.png
+    status: todo
+    setup: >
+      The "Module 01 Tour" project after step 8: tracks Drums, Keys (Polymer, Electric Piano
+      preset) and an audio track with one kick sample dragged to bar 1. Browser open on the
+      right with "kick" in its search box and the sample selected.
+    frame: Full Bitwig window, zoomed in so the kick's waveform is easy to see
+    annotate: Outline the sample in the Browser and the clip on the audio track

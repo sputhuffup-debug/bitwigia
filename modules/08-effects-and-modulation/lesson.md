@@ -1,7 +1,7 @@
 ---
 id: 08-effects-and-modulation
 title: Effects and Modulation
-duration_minutes: 90
+duration_minutes: 105
 prerequisites: [02-sound-fundamentals, 05-synthesis-basics, 07-audio-and-sampling]
 objectives:
   - Add effects to a track and change their order
@@ -41,6 +41,29 @@ order matters: distortion before reverb sounds very different from reverb before
 
 Most effects have a **dry/wet** control, called *Mix* on many Bitwig devices. Dry is the
 original sound, wet is the effect. Turn Mix down for a subtle touch.
+
+### Hear them first
+
+Here are six effects on short loops. Pick one, press Play, then switch the effect on and off. Try
+to say what changed *before* you read the rest of the lesson.
+
+:demo-effects:
+
+### What problem does it solve?
+
+Never add an effect because it is there. Start with something that bothers you, then pick the
+tool for it. Effects fall into four families, by *what* they change:
+
+| You are thinking... | Reach for | What it changes |
+|---|---|---|
+| "It is muddy", "it is harsh", "it is dull" | EQ | Tone |
+| "It is too clean and thin" | Distortion | Tone |
+| "Some hits are too loud, others vanish" | Compressor | Dynamics (loud against quiet) |
+| "The kick gets lost under the bass" | Sidechain | Dynamics |
+| "It sounds glued to my face" | Reverb | Space |
+| "There are empty gaps after each phrase" | Delay | Space and timing |
+
+If nothing bothers you, you do not need an effect.
 
 ### EQ: the tone sculptor
 
@@ -172,6 +195,8 @@ it is to boost a band hard, hunt for the bad spot, then cut it.
 2. When you find something ugly, drag the point down to cut it instead.
 3. Drag the point back to the middle line to reset that band.
 
+![EQ-5: five numbered points, from low on the left to high on the right](images/06-eq5.png)
+
 *Listen for:* far left is the boom (felt more than heard), lower middle is the mud (boxy,
 cardboard), upper middle is the bite (nasal, honky), far right is the air (sparkle, hiss).
 
@@ -189,6 +214,8 @@ drums sound tighter and punchier; set too hard, it squashes the life out of them
    hit gets through.
 4. Click **Makeup** (or raise **Output**) to bring the level back. Switch the compressor off
    and on to compare.
+
+![Compressor: Thresh, Ratio, Attack and Release along the bottom, Makeup at the top](images/07-compressor.png)
 
 *Listen for:* with a slow attack, the click of each kick and snare pokes through before the
 compressor grabs it: more snap. With a very fast attack, the hits go soft and flat.
@@ -209,6 +236,12 @@ feel far away. A mix needs both, so the near parts stand out against the far one
    track, open :bw-inspector: and turn up its **Sends** knob for FX 1. The drums join the same
    room.
 
+![Reverb: Room and Hall at the top left, reverb time on the big knob, Mix at the bottom right](images/10-reverb.png)
+
+![Delay+: the numbers at the top left set the time between echoes](images/09-delay.png)
+
+![The Sends knob for FX 1, at the bottom of the Inspector](images/11-send-knob.png)
+
 *Listen for:* turn the reverb Mix up until it is obviously too much, then back until you only
 notice it when you switch it off. That is usually the sweet spot.
 
@@ -224,6 +257,8 @@ notes.
 1. On the bass, add **Distortion**. Raise **Drive** until it growls, then pull **Mix** down
    until it is just warm.
 2. On the drums, try **Bit-8** and listen to the lo-fi crunch.
+
+![Distortion: Drive at the bottom left, Mix at the bottom right](images/08-distortion.png)
 
 *Listen for:* a touch of drive makes a bass feel thicker and brings it forward. Too much
 makes it fizzy and smaller, because the grit hides the low end. Use Mix to find the middle.
@@ -261,6 +296,8 @@ and you get the famous pumping sound of house and EDM.
    down.
    <!-- VERIFY: how to set a negative modulation amount (drag the knob down while mapping?) -->
 4. Play: the bass ducks on every kick and swells back. Adjust the amount to taste.
+
+![Tool on the bass track, with an Audio Sidechain modulator listening to the drums](images/12-sidechain.png)
 
 *Listen for:* the bass should dip on each kick and swell back before the next one. Turn up
 the modulator's **Fall** knob for a slower, more obvious swell; turn it down for a tight duck

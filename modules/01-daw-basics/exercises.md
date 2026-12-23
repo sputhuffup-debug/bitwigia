@@ -8,6 +8,8 @@ Do these in Bitwig Studio 8-Track. Each one should take 5 to 10 minutes. Tick th
 
 ## Exercise 1: Name the areas
 
+*Type: Follow along*
+
 1. Open a new, empty project.
 2. Without looking at the lesson, point to each of these and say its name out loud:
    Arranger, Clip Launcher, Inspector, Browser, Device panel, transport, footer.
@@ -22,6 +24,8 @@ Do these in Bitwig Studio 8-Track. Each one should take 5 to 10 minutes. Tick th
 
 ## Exercise 2: Build a band
 
+*Type: Follow along*
+
 1. In the same project, create four instrument tracks.
 2. Name them `Drums`, `Bass`, `Chords` and `Melody`.
 3. Delete the `Melody` track.
@@ -35,6 +39,8 @@ Do these in Bitwig Studio 8-Track. Each one should take 5 to 10 minutes. Tick th
 
 ## Exercise 3: Feel the tempo
 
+*Type: Experiment*
+
 1. Turn on the metronome.
 2. Set the tempo to `60` BPM and play for one bar. Tap along on your desk.
 3. Stop. Set the tempo to `120` BPM and play again. Count how many clicks you hear in each bar.
@@ -47,6 +53,8 @@ Do these in Bitwig Studio 8-Track. Each one should take 5 to 10 minutes. Tick th
 - [ ] You can start playback from any bar, and return to the start.
 
 ## Exercise 4: Save and come back
+
+*Type: Follow along*
 
 1. Save the project as `Module 01 Tour`.
 2. Close it.
@@ -62,6 +70,13 @@ Do these in Bitwig Studio 8-Track. Each one should take 5 to 10 minutes. Tick th
 
 ## Challenge (optional)
 
+*Type: Independent challenge*
+
 Plan your capstone track on paper. Assume you have eight tracks at most. Write down what each track
 would hold (for example: drums, bass, chords, lead, vocal sample, effects). Keep the list:
 you will revisit it in module 09.
+
+**Done when:**
+
+- [ ] I have a list of at most eight tracks.
+- [ ] Every track on it has one clear job.

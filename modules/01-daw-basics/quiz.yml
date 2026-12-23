@@ -30,15 +30,6 @@ questions:
       fixed order along the timeline.
     difficulty: easy
   - id: q3
-    type: true_false
-    objective: 1
-    question: In the Arranger, time runs from top to bottom and each track is a column.
-    answer: false
-    explanation: >
-      In the Arranger, time runs from left to right, with bar numbers along the top.
-      Each track is a horizontal row, so parts stacked above each other play together.
-    difficulty: easy
-  - id: q4
     type: multiple_choice
     objective: 2
     question: You want a track that plays notes through a virtual instrument. Which kind do you add?
@@ -52,7 +43,7 @@ questions:
       track plays sound that was already recorded. A clip is not a track at all: it is
       a block of music that sits on a track.
     difficulty: easy
-  - id: q5
+  - id: q4
     type: ordering
     objective: 2
     question: Put these steps in order to add an instrument track called "Bass".
@@ -67,7 +58,7 @@ questions:
       then Add Instrument Track). Renaming lives in the track header's right-click
       menu: choose Rename, type the new name, then press Enter to confirm.
     difficulty: medium
-  - id: q6
+  - id: q5
     type: multiple_choice
     objective: 3
     question: Playback is running. What happens when you press the Space bar?
@@ -82,7 +73,7 @@ questions:
       the metronome have their own buttons in the transport, so they are not affected.
       To jump back to the start, click the stop button a second time while stopped.
     difficulty: easy
-  - id: q7
+  - id: q6
     type: multiple_choice
     objective: 3
     question: You change the tempo from 120 BPM to 60 BPM. What do you hear when you press play?
@@ -95,9 +86,9 @@ questions:
       BPM means beats per minute. Halving it from 120 to 60 means half as many beats
       each minute, so the clicks are twice as far apart. Tempo changes speed, not pitch.
     difficulty: medium
-  - id: q8
+  - id: q7
     type: true_false
-    objective: 4
+    objective: 5
     question: An asterisk (*) after the project name on its tab means the project has unsaved changes.
     answer: true
     explanation: >
@@ -105,3 +96,17 @@ questions:
       not saved yet. Saving from the File menu clears it. If you see the asterisk,
       save before you close the project.
     difficulty: easy
+  - id: q8
+    type: multiple_choice
+    objective: 4
+    question: You turn on Caps Lock, press some letter keys and hear a piano. Which kind of track is selected?
+    options:
+      - An instrument track with an instrument loaded
+      - An audio track with a kick sample on it
+      - The master track
+      - Any track, because Caps Lock always makes sound
+    answer: 0
+    explanation: >
+      Your computer keyboard sends notes, which are instructions. Only an instrument can turn
+      them into sound, so an instrument track with an instrument on it must be selected.
+    difficulty: medium

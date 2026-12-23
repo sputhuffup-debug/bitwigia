@@ -1,7 +1,7 @@
 ---
 id: 09-mixing-and-export
 title: Mixing and Export
-duration_minutes: 75
+duration_minutes: 90
 prerequisites: [08-effects-and-modulation]
 objectives:
   - Balance track levels with the Mixer's faders
@@ -40,6 +40,37 @@ Think of the mix as a stage seen from the audience:
 - *Bright and dry* sounds close; *dark and wet* (more reverb) sounds far back.
 
 ![The mix as a stage](figures/mix-stage.svg)
+
+### Mixing is solving problems
+
+There is no secret chain of settings. Mixing is asking the same five questions, again and again,
+and fixing whatever gets a "no":
+
+| Ask yourself | If the answer is no | Go to |
+|---|---|---|
+| Can I hear every part? | Turn the loud ones down before you turn the quiet one up | Step 1 |
+| Can I hear the kick *through* the bass? | Lower the bass, or carve a little space for the kick | Steps 1 and 3 |
+| Does each part have its own spot? | Pan one of them, or cut a little from one with EQ | Steps 2 and 3 |
+| Is the master meter staying below the top? | Pull every fader down a little | Step 1 |
+| Does it still work when I listen quietly? | Whatever vanished needs more level or more room | Step 1 |
+
+Try the first question now. This mix is bad on purpose. Fix it with the sliders:
+
+:demo-mix-desk:
+
+There is no single right answer. If you can follow all four parts, you have mixed.
+
+### Reference tracks
+
+A **reference track** is a finished song you love, in a similar style. You picked one in module
+02. Now it earns its keep. Your ears get used to your own mix in minutes, even when it is far too
+dark or boomy. Ten seconds of a finished song resets them.
+
+- *Match the volume first.* Finished songs are louder, and louder always seems better. Turn the
+  reference down until both feel equally loud.
+- *Compare one thing at a time.* How loud is the kick? How bright are the hats? How deep is the
+  bass? Where does the voice or lead sit?
+- *Copy the balance, not the song.*
 
 ### Levels and the master
 
@@ -103,6 +134,20 @@ can play anywhere.
   upload to a music service.
 - **MP3** is smaller and plays everywhere. Use it for sending to friends.
 
+### Sample rate and bit depth
+
+Two words in the Export window, which you were allowed to ignore until now.
+
+A computer cannot store a smooth wave. It measures the wave's height thousands of times a second
+and stores the numbers, like the frames of a film.
+
+- The **sample rate** is how many measurements it takes each second. 44.1 kHz (44,100 a second)
+  and 48 kHz are the usual choices. Both cover everything you can hear.
+- The **bit depth** is how finely each measurement is stored. More bits mean less hiss. 24-bit is
+  a good choice for your master copy. 16-bit is CD quality.
+
+Leave **Sample Rate** on *Current* and choose 24-bit for WAVE. Then forget about it again.
+
 ## Walkthrough
 
 **What you will build:** a finished, balanced mix of your module 06 song, exported as a WAV
@@ -125,6 +170,10 @@ forces you to decide how loud each one really needs to be, instead of nudging ev
    time. Each new part should fit around what is already there.
 
 ![The Mixer with faders and pan knobs](images/02-mixer.png)
+
+Keep an eye on the master meter while you do this. This one is too close to the top:
+
+![A master meter close to clipping](../02-sound-fundamentals/images/04-master-meter.png)
 
 *Listen for:* each new part should make the mix feel fuller without making you lose track of
 the kick. If adding a part makes the kick disappear, that part is too loud or too boomy.
@@ -183,6 +232,10 @@ bring the whole mix up to a healthy volume.
    **Ceiling**. Ceiling is the level nothing may pass.
 3. Raise **Input** slowly until the mix gets louder and the limiter catches only the biggest
    peaks. If the drums start sounding flat, back off.
+
+![Peak Limiter on the master track, seen in the Mixer](images/03-peak-limiter.png)
+
+![The Peak Limiter device with its Input, Release and Ceiling knobs](images/04-peak-limiter-device.png)
 
 *Listen for:* switch the limiter off and on at the same perceived volume. If the version with
 the limiter sounds squashed or the kick has lost its punch, you pushed it too hard.

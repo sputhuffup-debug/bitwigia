@@ -1,7 +1,7 @@
 ---
 id: 05-synthesis-basics
 title: Synthesis Basics
-duration_minutes: 95
+duration_minutes: 110
 prerequisites: [02-sound-fundamentals, 04-notes-scales-chords]
 objectives:
   - Choose an oscillator shape in Polymer to set the basic colour of a sound
@@ -44,6 +44,23 @@ Bitwig 8-Track's main synth is Polymer. It is laid out like a recipe, left to ri
 make a wave, filter it, shape its volume over time, send it out.
 
 ![Polymer's sections, left to right](images/01-polymer-sections.png)
+
+Here is a tiny synth with the same parts, so you can try each idea the moment you read it. Keep it
+playing while you go through the next four sections.
+
+:demo-synth:
+
+Try these six challenges on it. Move the slider, listen, then put it back. You will do the same
+moves in Polymer in the walkthrough.
+
+| Challenge | The move | What you are learning |
+|---|---|---|
+| Make it brighter | Cutoff up | The filter lets more highs through |
+| Make it darker | Cutoff down | The filter takes the highs away |
+| Make it plucky | Sustain to 0, short Decay | The envelope makes each note die away |
+| Make it hold | Sustain up | The envelope keeps the note going |
+| Make it wobble | LFO amount up, then change LFO speed | A modulator moves the filter for you |
+| Make it slide | Glide up | The pitch travels between notes |
 
 ### The oscillator: the raw colour
 
@@ -158,6 +175,15 @@ bottom, in the middle or on top.
 - *Bottom:* bass and kick. Their job is weight and groove.
 - *Middle:* chords, pads, keys and the snare. Their job is harmony and colour.
 - *Top:* leads, plucks, bells and hats. Their job is sparkle and the hook people hum.
+
+That is why a bass, a pad, a pluck and a lead are built so differently:
+
+- A *bass* carries weight, so it is low, dark and tight. Nothing fancy gets in the kick's way.
+- A *pad* fills the background, so it fades in slowly, holds on and stays soft.
+- A *pluck* adds rhythm, so it starts at once and disappears, leaving gaps.
+- A *lead* must be noticed, so it is bright, high and often slides between notes.
+
+Hear all four: they are the ready-made shapes under the little synth above.
 
 Then ask three quick questions about each sound:
 

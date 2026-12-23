@@ -68,6 +68,27 @@ for.
 
 ![Energy over a typical dance track](figures/energy-curve.svg)
 
+Hear it in half a minute. This tiny song squeezes six sections into two bars each:
+
+:demo-song-sections:
+
+And here is the same idea at full length in Bitwig. This is the song you will build in the
+walkthrough:
+
+![A 64-bar song with its six sections outlined](images/03-song-sections.png)
+
+Read it like a story:
+
+- *Bars 1 to 8, intro.* One part, muffled. It says "come in" without giving the song away.
+- *Bars 9 to 24, verse.* Drums and bass join. The listener now has something to move to.
+- *Bars 25 to 32, build.* The blue line climbs: the chords get brighter. Something is coming.
+- *Bars 33 to 48, drop.* Everything plays, and the melody arrives for the first time.
+- *Bars 49 to 56, breakdown.* Drums and bass leave. You get a rest, and you miss them.
+- *Bars 57 to 64, outro.* The tune is gone. Only the groove is left to say goodbye.
+
+These bar numbers are one example, not a rule. Many songs go round again with a second drop. What
+matters is that every part enters or leaves *for a reason*.
+
 ### The energy curve
 
 Think of your track as a hill walk, not a flat road. The **energy** goes up and down: low in
@@ -238,6 +259,10 @@ them, the listener feels it coming and the arrival hits harder.
 1. At the end of the build, cut the kick for the last bar: select the kick notes in that bar
    and delete them, or **Split** the clip (**Ctrl+E**) and delete the end.
 2. Draw a snare roll in the last two beats before the drop: sixteenths, then thirty-seconds.
+   This one starts slowly and gets busier, which works too:
+
+    ![A snare roll that gets busier towards the end of the bar](../10-genre-tracks/images/39-own-fill.png)
+
 3. Need more room before a section? Select a range and use **Insert Silence**
    (**Ctrl+Shift+P**) to push everything after it later.
 

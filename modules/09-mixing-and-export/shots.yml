@@ -15,3 +15,15 @@ shots:
       the track strips and the Master strip is cut out.
     frame: Crop to the mixer strips
     annotate: Label a fader, a pan knob, the master track and its meter
+  - file: 03-peak-limiter.png
+    status: captured
+    setup: Cut from 02-mixer.png by scripts/annotate_shots.py. No new capture needed.
+    frame: The master strip, enlarged
+    annotate: Outline the Peak Limiter in the device list
+  - file: 04-peak-limiter-device.png
+    status: todo
+    setup: >
+      The module 06 song playing its drop. Master track selected, Peak Limiter last in its
+      chain, Input raised until the loudest hits are just being caught.
+    frame: Crop to the Peak Limiter device
+    annotate: Outline Input and Ceiling

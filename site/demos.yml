@@ -1,0 +1,79 @@
+# The "Hear it" players used in lessons. Write :demo-KEY: on a line of its own and the site
+# puts the player there. Each key is implemented in site/assets/demos.js. `listen` is the
+# short prompt shown under the controls: what to try and what to listen for.
+demos:
+  - key: song-parts
+    title: the four parts of a song
+    listen: Press Play, then switch parts off and on. Which part makes you move? Which one would you hum?
+  - key: midi-audio
+    title: one set of notes, different sounds
+    listen: The notes are instructions, so you can swap the instrument or move them. Nothing is re-recorded.
+  - key: count
+    title: pulse, beats and subdivisions
+    listen: Clap along with the pulse. Then switch to eighths and sixteenths. The beat never speeds up; it is only sliced thinner.
+  - key: beat-layers
+    title: build a beat one drum at a time
+    listen: Go through steps 1 to 4 while it plays. Then click any box to add or remove a hit.
+  - key: beat-genres
+    title: the same drums in seven genres
+    listen: Switch genre while it plays. Listen to where the kick falls. Then move a hit and make it yours.
+  - key: velocity
+    title: flat hits and human hits
+    listen: Swap between the two. The second one has softer hi-hats between the beats, and it starts to sway.
+  - key: tone
+    title: frequency, volume and wave shape
+    listen: Start with your volume low. Slide Frequency and hear the pitch move. Change the shape and hear the colour change while the pitch stays put.
+  - key: loudness
+    title: how big is a decibel?
+    listen: Each button plays the same note twice, the second time quieter. When does the change become obvious?
+  - key: clipping
+    title: clean and clipped
+    listen: Same chord both times. Clipping adds a rough, buzzy edge.
+  - key: panning
+    title: left, centre, right
+    listen: Use headphones if you can. Close your eyes and point to the sound.
+  - key: octaves
+    title: the same note, higher
+    listen: The three As feel like one note in different sizes. The E does not.
+  - key: keyboard
+    title: a keyboard to play with
+    listen: Click any key. Then pick a scale to light up its notes, and make something up using only those keys.
+  - key: home-note
+    title: same tune, different home
+    listen: The tune barely changes. Only the low home note (and where the tune lands) moves. Which one feels sunnier?
+  - key: chord-steps
+    title: build a chord, then change its mood
+    listen: Play 1 to 5 in order. Only one finger moves between major and minor, by a single key.
+  - key: blend-or-rub
+    title: notes that blend and notes that rub
+    listen: Go from left to right. The first ones sit still. The last ones wobble and push.
+  - key: tension
+    title: tension and release
+    listen: Notice how much you want the unfinished ones to move. That wanting is tension.
+  - key: progressions
+    title: six progressions to steal
+    listen: Try each one for a few rounds. Which feels hopeful, and which feels sad? Watch the shapes on the keys.
+  - key: melody
+    title: questions, answers, steps and leaps
+    listen: The question hangs in the air. The answer lands on A, the home note.
+  - key: note-length
+    title: short notes and long notes
+    listen: Same chords, same timing. Only the length changes, from bouncy to smooth.
+  - key: synth
+    title: a small synth to shape
+    listen: Move one slider at a time while it plays. Can you make it brighter, darker, pluckier, or wobbly?
+  - key: song-sections
+    title: energy going up and down
+    listen: Each section lasts two bars here (real ones are longer). Notice what enters, what leaves, and the tiny gap before the drop.
+  - key: chops
+    title: one recording, five uses
+    listen: Every button uses the same half-second "ah" (made by your browser, not a real singer).
+  - key: fades
+    title: clicks and fades
+    listen: Listen to the edges of each note. Hard cuts tick; tiny fades do not.
+  - key: effects
+    title: effects off and on
+    listen: Pick an effect, press Play, then switch the effect on and off. Say what changed before you move on.
+  - key: mix-desk
+    title: fix this mix
+    listen: The chords and bass are burying everything. Use the sliders until you can hear all four parts. Then compare with one possible answer.

@@ -1,13 +1,13 @@
 ---
 id: 02-sound-fundamentals
 title: Sound and Audio Fundamentals
-duration_minutes: 55
+duration_minutes: 60
 prerequisites: [01-daw-basics]
 objectives:
   - Explain what sound is and how loudness is measured in decibels
   - Explain frequency and pitch, and how they relate to low and high sounds
   - Place a sound in the stereo field with the pan slider
-  - Explain sample rate and bit depth, and find Bitwig's sample rate setting
+  - Check that Bitwig is sending sound to the right audio device
   - Read a level meter and avoid clipping
 bitwig_version: "5.2.7"
 edition: 8-Track
@@ -21,7 +21,8 @@ edition: 8-Track
 
 Every move you make in a mix comes down to three things: how loud, how high or low, and
 where it sits. Once you can hear those, Bitwig's knobs stop being mysterious. This module
-gives you just enough background, then lets you hear each idea with a test tone.
+gives you just enough background, and you can hear every idea on this page before you try it in
+Bitwig.
 
 ## Concepts
 
@@ -33,6 +34,10 @@ and forth, and your ear picks up those tiny pressure changes.
 When we draw sound, we draw a **waveform**: a line that goes up and down over time. Up is
 "air pushed", down is "air pulled". The rest of this lesson is about what the shape of that
 line tells you.
+
+Play with one now. Everything in this lesson is a move on one of these controls:
+
+:demo-tone:
 
 ![Sine, triangle, square and saw: four wave shapes](figures/waveshapes.svg)
 
@@ -48,6 +53,8 @@ Loudness is measured in **decibels**, written **dB**. Two things to know:
   sounds roughly twice as loud.
 
 ![The same wave, quiet and loud](figures/loud-quiet.svg)
+
+:demo-loudness:
 
 !!! flavor "How loudness feels"
     Louder sounds feel closer, bigger and more exciting. Quieter sounds sit back and let
@@ -71,6 +78,8 @@ few dB of headroom keeps your music clean.
 
 ![A clean wave and a clipped one](figures/clipping.svg)
 
+:demo-clipping:
+
 !!! flavor "Clipping on purpose?"
     Hard digital clipping on the master just sounds broken. But a *little* clipping or
     saturation on a single drum can add crunch and attitude. Do it on a track, on purpose,
@@ -85,6 +94,11 @@ You hear frequency as **pitch**:
 
 - A low frequency, such as 60 Hz, sounds deep, like a bass drum.
 - A high frequency, such as 8 kHz, sounds bright and thin, like a cymbal.
+
+*Frequency and pitch are not the same thing.* Frequency is a measurement of the wave: 440 times
+a second. Pitch is what you *hear*: how high the note seems. They usually move together, which is
+why people mix them up. But white noise is full of frequencies and has no clear pitch at all.
+A kick drum does have a frequency, yet most people just hear "thump", not a note.
 
 Healthy young ears hear from about 20 Hz to about 20 kHz. The top end drops with age, so
 do not worry if you cannot hear the highest tones.
@@ -104,6 +118,8 @@ Producers often split this range into three rough bands: lows (bass), mids and h
 When you double a frequency, the pitch goes up one **octave**. It sounds like "the same
 note, higher". For example, 220 Hz, 440 Hz and 880 Hz are all the note A, one octave apart.
 You will meet note names properly in module 04.
+
+:demo-octaves:
 
 ### Pure and rich tones
 
@@ -127,22 +143,13 @@ right, so sounds can appear to come from different places between your speakers.
 **Panning** means moving a sound to the left or right. Each track in Bitwig has a **pan**
 slider for this. In the middle, the sound comes equally from both sides.
 
-### Digital audio: samples, sample rate and bit depth
+:demo-panning:
 
-A computer cannot store a smooth wave directly. Instead, it measures the wave's height many
-times each second. Each measurement is a **sample**.
+### Numbers you can ignore for now
 
-The **sample rate** is how many samples are taken each second. Common rates are 44,100 per
-second (44.1 kHz, used for CDs) and 48,000 per second (48 kHz, used for video). To capture a
-frequency, you need more than two samples per vibration, so 44.1 kHz can capture everything
-up to about 22 kHz. That covers all of human hearing.
-
-The **bit depth** is how precisely each sample's height is stored. More bits means finer
-steps and a lower hiss level. 16-bit is CD quality. 24-bit is the usual choice for
-recording.
-
-For this course, 44.1 kHz or 48 kHz is fine. What matters most is picking one and sticking
-with it. You will choose a sample rate and bit depth again when you export in module 09.
+You will see the words *sample rate* and *bit depth* in Bitwig's settings. They describe how
+finely a computer stores sound. They do not change how you write music, and Bitwig's defaults
+are fine. Module 09 explains them when you need them, at export time.
 
 ## Walkthrough
 
@@ -164,14 +171,13 @@ nothing else in the course will make a sound, so it is worth checking once now.
 2. Go to the **Settings** tab, then the **Audio** page.
 3. At the top, under **Audio System**, check that a **Device** is selected. Bitwig makes no
    sound without one.
-4. Just below, find the **Sample rate** setting, above **Block size**, and note its value.
-   If it says **Automatic**, Bitwig uses whatever rate your audio device is set to.
+4. Leave the other settings alone. If **Sample rate** says **Automatic**, that is perfect.
 5. Leave the Dashboard and go back to your project.
 
 ![The Audio page of the Dashboard settings](images/01-audio-settings.png)
 
-*Why it matters:* the sample rate you see here is the one your projects will use. You do not
-need to change it, just know where it lives.
+*Why it matters:* when Bitwig makes no sound, this page is often the reason. Now you
+know where it lives.
 
 ### 2. Add a Test Tone
 
@@ -335,9 +341,9 @@ you cannot judge it. Too quiet and the bass disappears.
 *Look at the meters:* the Bass track and the master meter move, but stay far below the top.
 That gap is your headroom, and your song starts with plenty of it.
 
-### Pick a reference song
+### Pick a reference track
 
-A *reference song* is a finished track you love that is close to what you are making. You
+A *reference track* is a finished song you love that is close to what you are making. You
 will compare against it when you arrange in module 06 and mix in module 09.
 
 1. Pick a song that is moody but danceable, roughly 110 to 130 BPM.
@@ -366,8 +372,6 @@ will compare against it when you arrange in module 06 and mix in module 09.
   sounds fine on laptop speakers.
 - **Mixing up frequency and volume.** A high note is not a loud note. Frequency is pitch;
   amplitude is loudness.
-- **Changing the sample rate mid-project.** Pick 44.1 kHz or 48 kHz at the start and leave
-  it.
 
 ## Recap
 
@@ -375,6 +379,6 @@ will compare against it when you arrange in module 06 and mix in module 09.
 - Frequency is vibrations per second (Hz). Low frequencies sound deep, high ones bright, and
   doubling a frequency raises it one octave.
 - The pan slider moves a track between the left and right speakers.
-- Sample rate is samples per second (44.1 or 48 kHz is fine). Bit depth is the precision of
-  each sample. You find the sample rate in Dashboard > Settings > Audio.
+- Your audio device is chosen in Dashboard > Settings > Audio. Check it first when Bitwig is
+  silent.
 - Keep the master meter below the top to avoid clipping, and leave some headroom.

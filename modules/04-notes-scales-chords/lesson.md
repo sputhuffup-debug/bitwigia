@@ -1,7 +1,7 @@
 ---
 id: 04-notes-scales-chords
 title: Notes, Scales and Chords
-duration_minutes: 140
+duration_minutes: 160
 prerequisites: [01-daw-basics, 02-sound-fundamentals, 03-rhythm-and-drums]
 objectives:
   - Find any note on the keyboard and in Bitwig's piano roll
@@ -39,6 +39,21 @@ you that map, with plenty of sounds to try along the way.
 
 ## Concepts
 
+### Take this module in four sittings
+
+This is the biggest module in the course. Do not do it in one go. Each sitting has a little
+reading, one part of the walkthrough and one exercise. Stop after each one, and come back
+tomorrow. Each sitting starts by using what you heard in the one before.
+
+| Sitting | Read in Concepts | Do in the walkthrough | Then |
+|---|---|---|---|
+| 1. Notes and scales | [The keyboard](#the-keyboard-is-a-pattern-that-repeats), [Scales](#scales-a-safe-set-of-notes) | Steps 1 to 3 | Exercise 1 |
+| 2. Chords | [Chords](#chords-notes-that-ring-together), [Consonance](#consonance-and-dissonance), [Progressions](#chord-progressions) | Steps 4 and 5 | Exercises 2 to 4 |
+| 3. Melody | [Melody](#melody) | Step 6 | Exercise 5 |
+| 4. Playing and editing | [Playing notes in](#playing-notes-in), [Note length](#note-length-short-and-long), [Copying](#copying-a-bar) | Steps 7 and 8 | Exercises 6 and 7 |
+
+The Course track comes last, once all four sittings are done.
+
 ### The keyboard is a pattern that repeats
 
 There are only twelve **notes**. On a piano they repeat from left to right, each time a little
@@ -57,6 +72,10 @@ around C1 to C2, chords around C3, and melodies around C4.
 The distance between two neighbouring keys, black or white, is a **semitone** (a half step).
 Two semitones make a **whole step**.
 
+Try it. Click a C, then the next C up. Then click two keys right next to each other.
+
+:demo-keyboard:
+
 ### Scales: a safe set of notes
 
 A **scale** is a set of notes that sound good together. Pick a scale and use only its notes,
@@ -74,6 +93,15 @@ and moodier. Most of the dance, lo-fi and synthwave you hear sits in a minor key
 
 ![The A minor scale](figures/a-minor-scale.svg)
 
+*Why always the white keys?* Only because they are easy to find. White keys are not special, and
+black keys are not "wrong". A minor happens to land on all the white keys when you start from A.
+Start the same pattern of steps from another note and you need some black keys, but the mood is
+exactly the same. We pick A minor so you can think about music instead of counting keys.
+
+Listen to how much the home note matters. The tune is the same both times:
+
+:demo-home-note:
+
 The pattern of steps between the notes (W for whole, H for half) is what gives each scale its
 mood. You never need to memorise it: the white keys from C or from A do the work for you.
 
@@ -90,7 +118,18 @@ which makes it perfect for basslines, hooks and improvising.
 
 ### Chords: notes that ring together
 
-A **chord** is three or more notes played at the same time. The simplest chord is a
+Start with your ears. Press the buttons from 1 to 5, slowly:
+
+:demo-chord-steps:
+
+Three notes that sound plain alone turn into something rich together. That is a **chord**: three
+or more notes played at the same time. C, E and G together are *C major*.
+
+Then one note moved. E went down by a single key, to E flat (the same black key as D#). The
+bright chord turned sad. That is *C minor*. One key is the whole difference between happy and
+sad.
+
+Now the pattern behind it, so you can build your own. The simplest chord is a
 **triad**: start on any note of the scale, skip one, take the next, skip one, take the next.
 On white keys that is "every other key".
 
@@ -100,7 +139,7 @@ The bottom note is the **root**: the chord is named after it. The middle note is
 The third decides the mood:
 
 - A **major chord** has a wide gap (four semitones) from root to third. It sounds bright and
-  settled. C major is C, E, G.
+  settled. C major is C, E, G, as you just heard.
 - A **minor chord** has a narrower gap (three semitones). It sounds soft, sad or moody.
   A minor is A, C, E.
 
@@ -126,6 +165,8 @@ G) and a major or minor third all sound sweet and at rest.
 **Dissonance** is the crunchy, restless feeling of notes that rub. Two neighbouring keys
 (C and C#) or the "devil's interval", the **tritone** (C and F#), make the air wobble.
 
+:demo-blend-or-rub:
+
 ![Two notes that blend vs two that rub](figures/consonance.svg)
 
 You can see why in the picture: blending notes make a steady, repeating wave. Rubbing notes
@@ -136,6 +177,8 @@ make a wave that wobbles in and out. Your ear hears that wobble as tension.
 Dissonance is not a mistake. It is how music creates **tension**, the feeling that something
 needs to happen next. When the rub resolves into a blend, you feel *release*. A song is a
 string of small tensions and releases.
+
+:demo-tension:
 
 Some classic tension-and-release moves to try:
 
@@ -173,6 +216,8 @@ Some progressions to steal (all on white keys):
 | Two-chord vamp | Am - G, or Dm - Am | hypnotic, groovy | house, funk |
 | Jazzy lo-fi | Fmaj7 - Em7 - Dm7 - Cmaj7 | warm, nostalgic | lo-fi hip hop |
 
+:demo-progressions:
+
 ![The pop four in C](figures/progression-pop.svg)
 
 Here it is in Bitwig's piano roll. Each stack of three blocks is one chord, held for one bar.
@@ -203,6 +248,8 @@ ideas go a long way:
   the home note.
 - *Land on chord notes.* Long notes and the first note of a bar sound best on a note of the
   chord underneath. Short passing notes in between can be anything from the scale.
+
+:demo-melody:
 
 ![Steps and leaps](figures/melody-steps-leaps.svg)
 
@@ -239,6 +286,8 @@ How long a note lasts changes its feel as much as which note it is.
   feels light. Think funky bass, plucked chords and house stabs.
 - **Legato** means long and joined up. Each note runs into the next, so the part flows and
   feels smooth. Think pads, soulful chords and singing leads.
+
+:demo-note-length:
 
 ![Short notes in bar 1, the same notes made longer in bar 2](images/08-note-lengths.png)
 
