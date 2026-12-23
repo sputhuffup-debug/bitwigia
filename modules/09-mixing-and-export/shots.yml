@@ -27,3 +27,9 @@ shots:
       chain, Input raised until the loudest hits are just being caught.
     frame: Crop to the Peak Limiter device
     annotate: Outline Input and Ceiling
+  - file: 05-course-track-mix.png
+    status: todo
+    setup: >
+      "My Track v09" in the Mixer with the drop playing: seven named tracks with balanced
+      faders, Chords panned a little left, Vocal Chop a little right, Peak Limiter on the master.
+    frame: Crop to the mixer strips
