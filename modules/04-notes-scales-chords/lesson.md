@@ -1,7 +1,7 @@
 ---
 id: 04-notes-scales-chords
 title: Notes, Scales and Chords
-duration_minutes: 115
+duration_minutes: 140
 prerequisites: [01-daw-basics, 02-sound-fundamentals, 03-rhythm-and-drums]
 objectives:
   - Find any note on the keyboard and in Bitwig's piano roll
@@ -506,6 +506,141 @@ least one part where you changed the note lengths on purpose. Save the project.
     **Key Filter**, which keeps notes inside a set of keys. Put them before the instrument to
     try a progression in a new key or to keep a jam in scale.
     <!-- VERIFY: Key Filter and Note Transpose controls (names of the key/scale and transpose settings) -->
+
+## Course track
+
+Your beat gets harmony and a tune. You will add three parts to `My Track`: chords, a bass
+line and a short melody, all in A minor. Along the way you will use this module's editing
+moves (length, Ctrl+D, arrow keys) the way producers do, so most notes are copied, not
+drawn.
+
+The chords are the walkthrough's four, started on A minor: **Am - F - C - G**. Same chords,
+sadder story. Each one lasts one bar, and the loop is four bars long.
+
+### Load three sounds
+
+Each part gets its own Polymer preset. Every sound has its own job: low and round for the
+bass, soft and wide for the chords, short and bright for the melody.
+
+1. Open `My Track v03` from the Dashboard's **Recent Projects**.
+2. Click the `Chords` track's header. In the Device panel, click :bw-add-device: and type
+   `Polymer`. In the category list on the left, click **Electric Piano**, then pick
+   **Cosy Sofa Keys** and press **Enter**.
+3. Do the same on the `Bass` track: category **Synth Bass**, preset **Fat Bottom Bass**.
+4. And on the `Melody` track: category **Plucks**, preset **Pure Sun Pluck**.
+
+*Scroll the category list* if you cannot see a category: it is longer than the panel.
+
+### Make three empty four-bar clips
+
+1. Press **1** for :bw-pointer:. Double-click the `Chords` lane at bar 1. A one-bar clip
+   appears.
+2. Click the clip once. In :bw-inspector:, double-click **Length**, type `4.0.0.00` and press
+   **Enter**.
+3. Do the same on the `Bass` and `Melody` lanes.
+
+### Chords: draw one note, stretch to a bar
+
+1. Double-click the chords clip to open it in :bw-detail-editor:. Check the grid says
+   **1/16**.
+2. On beat 1 of each bar, double-click these notes. Each starts as a short sixteenth.
+
+    | Bar | Chord | Notes |
+    |---|---|---|
+    | 1 | Am | A2, C3, E3 |
+    | 2 | F | F2, A2, C3 |
+    | 3 | C | C3, E3, G3 |
+    | 4 | G | G2, B2, D3 |
+
+3. Press **Ctrl+A** to select all twelve notes. Press **Ctrl+Right** fifteen times. Every
+   note now lasts a whole bar.
+
+![The course track chords: Am, F, C and G, one bar each](images/09-course-track-chords.png)
+
+*Check a note:* click it and read **Key** in the Inspector. A note one row off sounds sour
+straight away.
+
+*Listen for:* Am feels moody, F opens up, C brightens, and G leans back toward Am as the loop
+comes round.
+
+### Bass: draw one bar, copy three
+
+The bass plays short notes *between* the kicks, on the same off-beats as your hi-hats. The
+kick and bass take turns, and that is the bounce of house music.
+
+1. Open the bass clip. Scroll down in the editor until you see C1 and C2.
+2. In bar 1, double-click A1 on steps 3, 7, 11 and 15.
+3. Press **Ctrl+A**, then **Ctrl+Right** once. Each note is now two steps long.
+4. Select the whole of bar 1: press on an empty spot at the very start of the bar, above the
+   notes, and drag to the end of the bar. Press **Ctrl+D** three times. Bars 2, 3 and 4 now
+   hold copies.
+5. Move each copy to its chord's root. Drag across just that bar's four notes, then press
+   the arrow keys. Each press moves them one semitone.
+    - Bar 2: **Down** 4 times (A1 to F1).
+    - Bar 3: **Up** 3 times (A1 to C2).
+    - Bar 4: **Down** 2 times (A1 to G1).
+
+![The course track bass: A, F, C and G on the off-beats](images/10-course-track-bass.png)
+
+*If the wrong notes move:* the editor can scroll sideways while you drag, so your selection
+may catch a note from the next bar. Press **Ctrl+Z**, zoom out by dragging down on the ruler
+until all four bars fit, and try again.
+
+### Melody: write a question, copy the answer
+
+The melody is two bars long, played twice. The second time, one note changes, so the tune
+asks a question and then answers it.
+
+1. Open the melody clip. Scroll up until you see C4 and E4.
+2. Double-click these notes, one per beat. Leave beat 4 of each bar empty.
+
+    | Bar | Beat 1 | Beat 2 | Beat 3 |
+    |---|---|---|---|
+    | 1 | E4 | D4 | C4 |
+    | 2 | A3 | C4 | D4 |
+
+3. Press **Ctrl+A**, then **Ctrl+Right** three times. Every note now lasts one beat.
+4. Click the C4 on beat 3 of bar 1 and press **Ctrl+Right** four times, so it lasts two
+   beats. Do the same for the D4 on beat 3 of bar 2.
+5. Select bars 1 and 2 from edge to edge, as you did for the bass, and press **Ctrl+D**. The
+   phrase appears again in bars 3 and 4.
+6. Click the last note (the D4 in bar 4) and press **Down** 3 times. It becomes B3.
+
+![The course track melody: a question in bars 1 and 2, the answer in bars 3 and 4](images/11-course-track-melody.png)
+
+*Listen for:* bar 2 ends on D4 and hangs in the air, like a question. Bar 4 ends on B3, which
+sits inside the G chord and leans down toward A, the home note. That one changed note
+turns a repeat into a reply.
+
+### Play the whole loop
+
+1. Click in the top half of the Beat Ruler at bar 1 and press **Space**.
+2. Mute and unmute each track with its **M** button. Hear what each part adds.
+
+![Your course track after module 04: drums, bass, chords and melody](images/12-course-track-loop.png)
+
+!!! flavor "Why it already sounds like a song"
+    The kick says *dance*, the bass bounces in the gaps, the chords set the mood, and the
+    melody gives you something to hum. Four parts, four jobs, no two fighting for the same
+    spot. Every genre in module 10 uses this same split.
+
+### Save a version
+
+Open the **File** menu, choose **Save as...** and name the copy `My Track v04`.
+
+??? note "Catch-up: start the course track here"
+    Follow the catch-up box in module 03. Then add three four-bar clips (no loop) on a 1/16
+    grid:
+
+    - *Chords* (Polymer, Electric Piano, Cosy Sofa Keys): Am (A2, C3, E3), F (F2, A2, C3),
+      C (C3, E3, G3), G (G2, B2, D3), one bar each.
+    - *Bass* (Polymer, Synth Bass, Fat Bottom Bass): two-step notes on steps 3, 7, 11 and 15
+      of each bar. A1 in bar 1, F1 in bar 2, C2 in bar 3, G1 in bar 4.
+    - *Melody* (Polymer, Plucks, Pure Sun Pluck), one-beat notes unless marked:
+      bar 1 E4, D4, C4 (two beats); bar 2 A3, C4, D4 (two beats); bar 3 E4, D4, C4 (two
+      beats); bar 4 A3, C4, B3 (two beats).
+
+    Save as `My Track v04`.
 
 ## Common mistakes
 
