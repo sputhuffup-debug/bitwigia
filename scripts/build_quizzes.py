@@ -11,6 +11,8 @@ writes Markdown into site/docs/ (generated, git-ignored):
     site/docs/modules/<id>/images/      screenshots that exist
     site/docs/modules/<id>/figures/     diagrams from scripts/make_figures.py
     site/docs/assets/icons/             Bitwig UI icons (icons/), used by :bw-KEY:
+    site/docs/modules/<id>/projects/    checkpoint projects, when there are any
+    site/docs/<page>.md                 extra pages from pages/ (troubleshooting, milestones)
     site/docs/glossary.md
     site/docs/flashcards.md             glossary terms + quiz questions as cards
     site/docs/assets/                   copied from site/assets/
@@ -43,6 +45,10 @@ IMAGE_LINE = re.compile(r"^(\s*)!\[([^\]]*)\]\(([^)\s]+)\)\s*$", re.M)
 BOLD = re.compile(r"\*\*([^*\n]+?)\*\*")
 VERIFY = re.compile(r"<!--\s*VERIFY:.*?-->", re.S)
 ICON = re.compile(r":bw-([a-z0-9-]+):")
+DEMO_LINE = re.compile(r"^([ \t]*):demo-([a-z0-9-]+):[ \t]*$", re.M)
+
+
+PROJECT_TYPES = {".zip", ".bwproject"}
 
 
 def load(path: Path):
@@ -107,6 +113,21 @@ def render_icons(body: str, icons: dict[str, str]) -> str:
     return ICON.sub(repl, body)
 
 
+def render_demos(body: str, demos: dict[str, dict]) -> str:
+    """Turn a :demo-KEY: line into the container that site/assets/demos.js fills."""
+
+    def repl(m: re.Match) -> str:
+        indent, key = m.groups()
+        d = demos[key]
+        title, listen = html.escape(d["title"], quote=True), html.escape(d["listen"], quote=True)
+        return (f'{indent}<div class="demo" data-demo="{key}" markdown="0">'
+                f'<div class="demo-title">Hear it: {title}</div>'
+                f'<div class="demo-body"><noscript>This demo needs JavaScript.</noscript></div>'
+                f'<div class="demo-listen">{listen}</div></div>')
+
+    return DEMO_LINE.sub(repl, body)
+
+
 def placeholder_images(body: str, mdir: Path) -> str:
     """Swap links to screenshots that do not exist yet for a visible placeholder."""
 
@@ -121,11 +142,13 @@ def placeholder_images(body: str, mdir: Path) -> str:
 
 
 def build_lesson(mod: dict, course_ids: dict[str, str], glossary: dict[str, str],
-                 definitions: dict[str, str], icons: dict[str, str], out: Path) -> None:
+                 definitions: dict[str, str], icons: dict[str, str], demos: dict[str, dict],
+                 out: Path) -> None:
     mdir = ROOT / "modules" / mod["id"]
     front, body = split(mdir / "lesson.md")
     verify_count = len(VERIFY.findall(body))
     body = render_icons(placeholder_images(link_terms(body, glossary, definitions), mdir), icons)
+    body = render_demos(body, demos).replace("](../../pages/", "](../../")
 
     head = [f"# {front['title']}", ""]
     meta = [f"About {front['duration_minutes']} minutes", f"Bitwig Studio {front['bitwig_version']} ({front['edition']})"]
@@ -146,14 +169,23 @@ def build_lesson(mod: dict, course_ids: dict[str, str], glossary: dict[str, str]
     head += [f"    - {o}" for o in front["objectives"]]
     head.append("")
 
-    tail = ["", "---", "", "**Next:** [Exercises](exercises.md) · [Quiz](quiz.md)", ""]
+    projects = sorted(p for p in (mdir / "projects").glob("*") if p.suffix in PROJECT_TYPES)
+    tail = []
+    if projects:
+        tail += ["", '!!! example "Checkpoint projects"',
+                 "    Lost, or something broke? Download a working copy and carry on from there.", ""]
+        for p in projects:
+            (out / "projects").mkdir(parents=True, exist_ok=True)
+            shutil.copy2(p, out / "projects" / p.name)
+            tail.append(f"    - [{p.stem}](projects/{p.name})")
+    tail += ["", "---", "", "**Next:** [Exercises](exercises.md) · [Quiz](quiz.md)", ""]
     write(out / "index.md", "\n".join(head) + body.rstrip() + "\n" + "\n".join(tail))
 
 
-def build_exercises(mod: dict, icons: dict[str, str], out: Path) -> None:
+def build_exercises(mod: dict, icons: dict[str, str], demos: dict[str, dict], out: Path) -> None:
     mdir = ROOT / "modules" / mod["id"]
     front, body = split(mdir / "exercises.md")
-    body = render_icons(placeholder_images(body, mdir), icons)
+    body = render_demos(render_icons(placeholder_images(body, mdir), icons), demos).replace("](../../pages/", "](../../")
     tail = "\n---\n\n**Next:** [Quiz](quiz.md) · [Back to the lesson](index.md)\n"
     write(out / "exercises.md", f"# {front['title']}\n\n{body.strip()}\n{tail}")
 
@@ -246,6 +278,18 @@ def build_flashcards(terms: list[dict], quizzes: dict[str, list[dict]], titles: 
     write(DOCS / "flashcards.md", "\n".join(page))
 
 
+def build_pages(icons: dict[str, str], demos: dict[str, dict]) -> list[dict]:
+    """Copy pages/*.md to the site root. Returns their navigation entries."""
+    nav = []
+    for path in sorted((ROOT / "pages").glob("*.md")):
+        text = path.read_text(encoding="utf-8").replace("](../modules/", "](modules/")
+        text = text.replace("/lesson.md", "/index.md")
+        text = ICON.sub(lambda m: f"![](assets/icons/{m.group(1)}.png){{.bw-icon}}**{icons[m.group(1)]}**", text)
+        write(DOCS / path.name, render_demos(text, demos))
+        nav.append({text.split("\n", 1)[0].removeprefix("# ").strip(): path.name})
+    return nav
+
+
 def build_index(course: dict, active: list[dict]) -> None:
     lines = [
         f"# {course['title']}",
@@ -253,7 +297,15 @@ def build_index(course: dict, active: list[dict]) -> None:
         "A beginner-to-intermediate course for people with no production experience.",
         f"Everything here works in **Bitwig Studio {course['bitwig_version']}, {course['edition']} edition**.",
         "",
-        "Each module has a lesson, hands-on exercises in Bitwig and a quiz.",
+        "**Never made music before? Start with module 00.** You need no theory and no",
+        "instrument. You will have a loop playing by the end of your first session.",
+        "",
+        "- **Hear it.** Lessons have small players built in, so you can hear an idea right on",
+        "  the page before you try it in Bitwig.",
+        "- **Make it.** Each module has a lesson, hands-on exercises in Bitwig and a quiz.",
+        "- **Track it.** The [milestones](milestones.md) show how far you have come.",
+        "- **Stuck?** Go straight to [troubleshooting](troubleshooting.md).",
+        "",
         "Click a new word in a lesson to see what it means. Every term is in the",
         "[glossary](glossary.md), and you can drill everything with",
         "[flashcards](flashcards.md).",
@@ -273,7 +325,7 @@ def build_index(course: dict, active: list[dict]) -> None:
     write(DOCS / "index.md", "\n".join(lines))
 
 
-def write_nav(active: list[dict]) -> None:
+def write_nav(active: list[dict], pages: list[dict]) -> None:
     nav = [{"Home": "index.md"}]
     for m in active:
         base = f"modules/{m['id']}"
@@ -282,7 +334,7 @@ def write_nav(active: list[dict]) -> None:
             {"Exercises": f"{base}/exercises.md"},
             {"Quiz": f"{base}/quiz.md"},
         ]})
-    nav += [{"Flashcards": "flashcards.md"}, {"Glossary": "glossary.md"}]
+    nav += pages + [{"Flashcards": "flashcards.md"}, {"Glossary": "glossary.md"}]
     header = "# Generated by scripts/build_quizzes.py. Do not edit.\n"
     write(SITE / "mkdocs.gen.yml", header + yaml.safe_dump(
         {"INHERIT": "mkdocs.yml", "nav": nav}, sort_keys=False, allow_unicode=True))
@@ -305,11 +357,13 @@ def main() -> None:
     shutil.copytree(ROOT / "icons", DOCS / "assets" / "icons", ignore=shutil.ignore_patterns("*.yml"))
     icons = {i["key"]: i["label"] for i in load(ROOT / "icons" / "icons.yml")["icons"]}
 
+    demos = {d["key"]: d for d in load(SITE / "demos.yml")["demos"]}
+
     quizzes: dict[str, list[dict]] = {}
     for mod in active:
         out = DOCS / "modules" / mod["id"]
-        build_lesson(mod, titles, lookup, definitions, icons, out)
-        build_exercises(mod, icons, out)
+        build_lesson(mod, titles, lookup, definitions, icons, demos, out)
+        build_exercises(mod, icons, demos, out)
         quizzes[mod["id"]] = build_quiz(mod, out)
         for folder, pattern in (("images", "*.png"), ("figures", "*.svg")):
             src = ROOT / "modules" / mod["id"] / folder
@@ -320,7 +374,7 @@ def main() -> None:
     build_glossary(glossary_terms, titles, {m["id"] for m in active})
     build_flashcards(glossary_terms, quizzes, titles)
     build_index(course, active)
-    write_nav(active)
+    write_nav(active, build_pages(icons, demos))
     n = sum(len(q) for q in quizzes.values())
     print(f"Built {len(active)} module(s), {n} quiz question(s), "
           f"{len(glossary_terms) + n} flashcard(s) into {DOCS.relative_to(ROOT)}/")

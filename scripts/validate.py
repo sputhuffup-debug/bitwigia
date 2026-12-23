@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Validate the course content.
 
-Checks course.yml, glossary.yml and, for every module whose status is not
-"planned", its lesson.md, exercises.md, quiz.yml and shots.yml.
+Checks course.yml, glossary.yml, site/demos.yml, the extra pages in pages/ and, for
+every module whose status is not "planned", its lesson.md, exercises.md, quiz.yml and
+shots.yml.
 
 Errors make the script exit with status 1 (the build fails).
 Warnings and the report (todo shots, missing images, VERIFY markers) are
@@ -185,6 +186,27 @@ ICONS_SCHEMA = {
     },
 }
 
+DEMOS_SCHEMA = {
+    "type": "object",
+    "required": ["demos"],
+    "additionalProperties": False,
+    "properties": {
+        "demos": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "required": ["key", "title", "listen"],
+                "additionalProperties": False,
+                "properties": {
+                    "key": {"type": "string", "pattern": r"^[a-z0-9]+(-[a-z0-9]+)*$"},
+                    "title": NONEMPTY,
+                    "listen": NONEMPTY,
+                },
+            },
+        }
+    },
+}
+
 # --------------------------------------------------------------------------
 # Helpers
 # --------------------------------------------------------------------------
@@ -195,6 +217,11 @@ BOLD = re.compile(r"\*\*([^*\n]+?)\*\*")
 VERIFY = re.compile(r"<!--\s*VERIFY:(.*?)-->", re.S)
 H2 = re.compile(r"^## +(.+?)\s*$", re.M)
 ICON = re.compile(r":bw-([a-z0-9-]+):")
+DEMO = re.compile(r":demo-([a-z0-9-]+):")
+MODULE_IMAGE = re.compile(r"^\.\./(\d{2}-[a-z0-9-]+)/images/([^/]+)$")
+EXERCISE = re.compile(r"^## +((?:Exercise \d+|Challenge)\b.*)$", re.M)
+EXERCISE_TYPES = ["Follow along", "Experiment", "Independent challenge"]
+EXERCISE_TYPE = re.compile(r"^\*Type: ([^*]+)\*$", re.M)
 CALLOUTS = {"play": "'!!! play' box with things to try", "flavor": "'!!! flavor' box on how a move changes the sound"}
 FILLER = {"correct", "correct.", "wrong", "wrong.", "yes", "no", "true", "false"}
 
@@ -323,6 +350,53 @@ def check_icons(report: Report) -> set[str]:
     return set(keys)
 
 
+def check_demos(report: Report) -> set[str]:
+    """Return the known demo keys; each needs an entry in site/assets/demos.js."""
+    data = load_yaml(ROOT / "site" / "demos.yml", report)
+    if data is None or not check_schema(data, DEMOS_SCHEMA, "site/demos.yml", report):
+        return set()
+    keys = [d["key"] for d in data["demos"]]
+    code = (ROOT / "site" / "assets" / "demos.js").read_text(encoding="utf-8")
+    for dup in {k for k in keys if keys.count(k) > 1}:
+        report.error("site/demos.yml", f"duplicate demo key {dup}")
+    for key in keys:
+        if f'DEMOS["{key}"]' not in code:
+            report.error("site/demos.yml", f"demo '{key}' is not implemented in site/assets/demos.js")
+    return set(keys)
+
+
+def shot_files_of(mod_id: str) -> set[str]:
+    """File names listed in a module's shots.yml (empty if it cannot be read)."""
+    try:
+        data = yaml.safe_load((MODULES_DIR / mod_id / "shots.yml").read_text(encoding="utf-8"))
+        return {s["file"] for s in data["shots"]}
+    except (OSError, yaml.YAMLError, KeyError, TypeError):
+        return set()
+
+
+def check_demo_keys(path: Path, text: str, demos: set[str], report: Report) -> None:
+    for key in sorted(set(DEMO.findall(text)) - demos):
+        report.error(rel(path), f"unknown demo ':demo-{key}:' (add it to site/demos.yml)")
+    for line in text.splitlines():
+        if DEMO.search(line) and not re.fullmatch(r"\s*:demo-[a-z0-9-]+:\s*", line):
+            report.error(rel(path), f"put the demo on a line of its own: {line.strip()}")
+
+
+def check_pages(demos: set[str], icons: set[str], report: Report) -> None:
+    """Extra site pages in pages/: a '# ' title, known icons and images that exist."""
+    for path in sorted((ROOT / "pages").glob("*.md")):
+        text = strip_comments(path.read_text(encoding="utf-8"))
+        collect_verify(path, report)
+        if not text.lstrip().startswith("# "):
+            report.error(rel(path), "must start with a '# ' title")
+        for key in sorted(set(ICON.findall(text)) - icons):
+            report.error(rel(path), f"unknown icon ':bw-{key}:' (add it to icons/icons.yml)")
+        check_demo_keys(path, text, demos, report)
+        for target in IMAGE_LINK.findall(text):
+            if not target.startswith("../modules/") or not (path.parent / target).exists():
+                report.error(rel(path), f"image '{target}' must be an existing ../modules/NN-name/images/ file")
+
+
 def check_lesson(mod: dict, course, glossary: dict[str, str], report: Report):
     mdir = MODULES_DIR / mod["id"]
     path = mdir / "lesson.md"
@@ -400,7 +474,7 @@ def check_lesson(mod: dict, course, glossary: dict[str, str], report: Report):
     return front
 
 
-def check_images(mod_id: str, shots, icons: set[str], report: Report) -> None:
+def check_images(mod_id: str, shots, icons: set[str], demos: set[str], report: Report) -> None:
     mdir = MODULES_DIR / mod_id
     shot_files = {s["file"]: s for s in (shots or {}).get("shots", [])} if shots else {}
     linked: set[str] = set()
@@ -411,12 +485,20 @@ def check_images(mod_id: str, shots, icons: set[str], report: Report) -> None:
         text = strip_comments(path.read_text(encoding="utf-8"))
         for key in sorted(set(ICON.findall(text)) - icons):
             report.error(rel(path), f"unknown icon ':bw-{key}:' (add it to icons/icons.yml)")
+        check_demo_keys(path, text, demos, report)
         for target in IMAGE_LINK.findall(text):
             if re.match(r"^[a-z]+://", target):
                 continue
             if target.startswith("figures/"):
                 if not (mdir / target).exists():
                     report.error(rel(path), f"figure '{target}' is missing; run scripts/make_figures.py")
+                continue
+            shared = MODULE_IMAGE.match(target)
+            if shared:  # a screenshot reused from another module
+                if shared.group(2) not in shot_files_of(shared.group(1)):
+                    report.error(rel(path), f"image '{target}' has no entry in {shared.group(1)}/shots.yml")
+                elif not (mdir / target).exists():
+                    report.missing_images.append(f"{rel(path)} -> {target}")
                 continue
             if not target.startswith("images/"):
                 report.error(rel(path), f"image '{target}' must live in images/ (screenshots) or figures/ (diagrams)")
@@ -443,6 +525,19 @@ def check_exercises(mod_id: str, report: Report) -> None:
         report.error(rel(path), f"front matter 'module' must be '{mod_id}'")
     if not re.search(r"^## +Exercise \d+", body, re.M):
         report.error(rel(path), "needs at least one '## Exercise N: ...' section")
+    found = list(EXERCISE.finditer(body))
+    seen: set[str] = set()
+    for i, m in enumerate(found):
+        text = body[m.end(): found[i + 1].start() if i + 1 < len(found) else len(body)]
+        kind = EXERCISE_TYPE.search(text)
+        if not kind or kind.group(1) not in EXERCISE_TYPES:
+            report.error(rel(path), f"'{m.group(1)}' needs a '*Type: ...*' line ({', '.join(EXERCISE_TYPES)})")
+        else:
+            seen.add(kind.group(1))
+        if "- [ ]" not in text:
+            report.error(rel(path), f"'{m.group(1)}' needs a 'Done when' checklist")
+    for missing in [t for t in EXERCISE_TYPES if t not in seen]:
+        report.error(rel(path), f"needs at least one '{missing}' exercise")
 
 
 def check_quiz(mod_id: str, objectives: list[str] | None, report: Report) -> None:
@@ -542,6 +637,8 @@ def main() -> int:
         return 1
     glossary = check_glossary(course, report)
     icons = check_icons(report)
+    demos = check_demos(report)
+    check_pages(demos, icons, report)
 
     active = [m for m in course["modules"] if m["status"] != "planned"]
     for mod in active:
@@ -556,7 +653,7 @@ def main() -> int:
         check_exercises(mod["id"], report)
         check_quiz(mod["id"], objectives, report)
         shots = check_shots(mod["id"], report)
-        check_images(mod["id"], shots, icons, report)
+        check_images(mod["id"], shots, icons, demos, report)
         if mod["status"] == "done":
             if any(v.startswith(f"modules/{mod['id']}/") for v in report.verify):
                 report.error(mod["id"], "status is 'done' but VERIFY markers remain")

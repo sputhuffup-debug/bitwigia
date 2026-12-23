@@ -1,6 +1,6 @@
 # bitwigia: Music Production with Bitwig Studio
 
-A beginner-to-intermediate music production course for one learner with no prior
+A beginner-to-intermediate music production course for one learner with no prior music or
 production knowledge. By the end you can write, arrange, mix and export a complete track.
 
 - **Software:** Bitwig Studio **5.2.7**, **8-Track** edition. Every core lesson fits inside
@@ -45,6 +45,10 @@ modules/NN-name/
   shots.yml                 screenshot shot list
   images/                   screenshots for this module
   figures/                  generated diagrams (scripts/make_figures.py)
+  projects/                 optional checkpoint projects (.zip or .bwproject) to download
+pages/                      extra site pages: troubleshooting and milestones
+site/demos.yml              the "Hear it" audio demos used as :demo-KEY:
+SCREENSHOT-TODO.md          what still has to be captured in Bitwig
 icons/                      Bitwig UI icons used inline as :bw-KEY:
 scripts/make_figures.py     draws the SVG diagrams
 scripts/annotate_shots.py   outlines areas on captured screenshots
@@ -109,6 +113,33 @@ site shows the Bitwig icon followed by its name in bold. Each icon is listed in
 `icons/icons.yml` (`key`, `label`, `where`) and cropped at native size to `icons/KEY.png`.
 Labels are the names Bitwig shows in the footer when you hover the control.
 
+### Audio demos (`:demo-KEY:`)
+
+Write `:demo-KEY:` on a line of its own and the site shows a small player there. Titles and
+listening prompts live in `site/demos.yml`; the sound is made live in the browser by
+`site/assets/demos.js`, so there are no audio files. Add a new demo to both files. Never
+introduce a musical idea without something to hear.
+
+`node scripts/test_demos.js` opens every page of a built site in a browser, presses every demo
+button and fails if one is silent. Run it after changing `demos.js` (it needs Playwright).
+
+### Extra pages (`pages/`)
+
+Each `pages/NAME.md` becomes a top-level site page. Start with a `# Title`. Link screenshots as
+`../modules/NN-name/images/x.png` and lessons as `../modules/NN-name/lesson.md`; the build
+adjusts the paths. Lessons link here with `../../pages/NAME.md`.
+
+### Checkpoint projects (`projects/`)
+
+Put `.zip` or `.bwproject` files in a module's `projects/` folder and the lesson page offers them
+as downloads. Check that they hold no personal samples or file paths.
+
+### Reusing screenshots
+
+Use an existing screenshot before asking for a new one. A lesson can link another module's image
+with `../NN-name/images/x.png`; its shot entry stays in the module that owns the file.
+`scripts/annotate_shots.py` can also cut a labelled close-up out of a bigger capture (`CROPS`).
+
 ### Outlined screenshots
 
 `scripts/annotate_shots.py` takes a captured screenshot and writes copies with one area
@@ -126,7 +157,11 @@ script after editing it.
 ### Exercises (`exercises.md`)
 
 Front matter `module` and `title`, then one or more `## Exercise N: ...` sections, each with
-a "Done when" checklist.
+a "Done when" checklist. Under each heading (and under
+`## Challenge`) goes a type line: `*Type: Follow along*` (exact steps), `*Type: Experiment*`
+(change something and listen) or `*Type: Independent challenge*` (a goal, no steps). Every module
+needs at least one of each; the quiz is the fourth type, the knowledge check. The site remembers
+ticked boxes in the reader's browser.
 
 ### Quizzes (`quiz.yml`)
 

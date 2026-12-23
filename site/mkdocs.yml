@@ -43,8 +43,10 @@ markdown_extensions:
   - pymdownx.superfences
   - pymdownx.tasklist:
       custom_checkbox: true
+      clickable_checkbox: true
 
 extra_css:
   - assets/course.css
 extra_javascript:
   - assets/course.js
+  - assets/demos.js

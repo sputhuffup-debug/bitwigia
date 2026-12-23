@@ -255,7 +255,25 @@
   });
   window.addEventListener("resize", placeTerm);
 
+  /* ---------------- "Done when" checklists: remember the ticks ---------------- */
+
+  function initChecklists() {
+    var seen = {};
+    document.querySelectorAll(".task-list-item input[type=checkbox]").forEach(function (box) {
+      var label = box.closest("li").textContent.trim().replace(/\s+/g, " ");
+      seen[label] = (seen[label] || 0) + 1;
+      var key = "bitwigia:" + location.pathname + ":" + label + (seen[label] > 1 ? "#" + seen[label] : "");
+      try {
+        if (localStorage.getItem(key)) box.checked = true;
+        box.addEventListener("change", function () {
+          if (box.checked) localStorage.setItem(key, "1"); else localStorage.removeItem(key);
+        });
+      } catch (e) { /* storage blocked: the boxes still work, they just reset */ }
+    });
+  }
+
   function init() {
+    initChecklists();
     closeTerm(false);
     document.querySelectorAll(".quiz").forEach(initQuiz);
     document.querySelectorAll(".flashcards").forEach(initFlashcards);

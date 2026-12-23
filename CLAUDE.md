@@ -12,6 +12,10 @@ These rules come from the course seed (section 8) and apply to every session.
 - Teach by feel, not science: say what a move does to the sound (snap, boom, warmth, air).
   Each lesson gets `!!! flavor` and `!!! play` boxes, `:bw-KEY:` icons for UI controls and
   figures from `scripts/make_figures.py` where a picture helps.
+- Never introduce a musical idea without something to hear: use a `:demo-KEY:` player.
+- Do not assume the learner remembers a term from an earlier module: add a one-line reminder.
+- Reuse existing screenshots first (cross-module links, close-ups). New ones go in the module's
+  `shots.yml` as `todo` and in `SCREENSHOT-TODO.md`.
 - Commit one module at a time with a clear message, e.g. `Add module 03: rhythm and drums`.
 
 # Repo notes
@@ -25,6 +29,6 @@ These rules come from the course seed (section 8) and apply to every session.
   have an entry in the module's `shots.yml`.
 - Local check before committing:
   ```bash
-  python scripts/validate.py && python scripts/build_quizzes.py && mkdocs build --strict -f site/mkdocs.yml
+  python scripts/validate.py && python scripts/build_quizzes.py && mkdocs build --strict -f site/mkdocs.gen.yml
   ```
 - `site/docs/` and `site/public/` are generated. Never edit or commit them.
