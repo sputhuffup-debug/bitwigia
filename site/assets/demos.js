@@ -899,6 +899,46 @@
       }]
     ]);
   };
+  /* Module 07's extras on top of arrangement(): the vocal chop and the ear candy. */
+  function extras(out, pos, t, len) {
+    var bar = Math.floor(pos / 16) + 1, q = pos % 16;
+    if (out.Chop && ((bar >= 17 && bar < 25) || (bar >= 57 && bar < 65))) {
+      [[2, 7], [5, 7], [8, 5], [12, 3]].forEach(function (n) { if (n[0] === q) chop(out.Chop, t, n[1], 0.02, len * 1.7); });
+    }
+    if (!out.Candy) return;
+    if (q === 0 && (bar === 9 || bar === 33)) burst(out.Candy, t, "highpass", 5000, 0.5, 1.6);
+    if (q === 12 && bar >= 49 && bar < 57 && bar % 2) thump(out.Candy, t, 900, 620, 0.5, 0.09);
+    if (q === 0 && bar === 32) {
+      var n = noise(), f = band("bandpass", 1200, 0, 0.7), g = gainNode(0);
+      f.frequency.setValueAtTime(900, t); f.frequency.exponentialRampToValueAtTime(6000, t + len * 16);
+      g.gain.setValueAtTime(0.001, t); g.gain.exponentialRampToValueAtTime(0.45, t + len * 15.8);
+      g.gain.linearRampToValueAtTime(0, t + len * 16);
+      n.connect(f); f.connect(g); g.connect(out.Candy); n.start(t); n.stop(t + len * 16);
+    }
+  }
+  DEMOS["track-chop"] = function (root) {
+    var places = [["Verse (bars 17 to 24)", 17, 8], ["Into the drop (bars 31 to 34)", 31, 4], ["Breakdown (bars 49 to 52)", 49, 4]];
+    var place = places[0], on = { Chop: true, Candy: true }, gains = {};
+    root.appendChild(playButton(function (done) {
+      var s = begin(done), out = {}, pos = 0, was = null;
+      PARTS.concat("Pad").forEach(function (p) { out[p] = s.bus; });
+      ["Chop", "Candy"].forEach(function (p) { gains[p] = gainNode(on[p] ? 1 : 0); gains[p].connect(s.bus); out[p] = gains[p]; });
+      loop(s, function () { return 120; }, 16, function (step, t, len) {
+        if (was !== place) { was = place; pos = 0; }
+        var at = (place[1] - 1) * 16 + pos;
+        arrangement(out, at, t, len); extras(out, at, t, len);
+        pos = (pos + 1) % (place[2] * 16);
+      });
+    }));
+    root.appendChild(pick(places.map(function (p) { return [p[0], p]; }), function (p) { place = p; }, 0));
+    root.appendChild(row([["Vocal chop", "Chop"], ["Ear candy", "Candy"]].map(function (x) {
+      return toggle(x[0], true, function (v) {
+        on[x[1]] = v;
+        if (gains[x[1]]) gains[x[1]].gain.setTargetAtTime(v ? 1 : 0, ctx.currentTime, 0.02);
+      });
+    })));
+  };
+
   DEMOS["fades"] = function (root) {
     function cut(fade) {
       return function (s, t) {
