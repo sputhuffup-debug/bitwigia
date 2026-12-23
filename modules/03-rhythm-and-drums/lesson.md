@@ -1,7 +1,7 @@
 ---
 id: 03-rhythm-and-drums
 title: Rhythm and Drums
-duration_minutes: 60
+duration_minutes: 75
 prerequisites: [01-daw-basics, 02-sound-fundamentals]
 objectives:
   - Explain beats, bars, time signatures and note subdivisions
@@ -400,6 +400,72 @@ project as `Module 03 Beat`; you will reuse this beat in later modules.
     - *Half-time.* Keep the tempo, but move the snare to beat 3 only. The beat feels twice as
       slow and twice as heavy.
     - *Kick shuffle.* Move one kick to step 11 or 16. Tiny change, totally new bounce.
+
+## Course track
+
+Your song gets its heartbeat. You will build a house-style beat like the walkthrough's,
+with one change: the hi-hats play only *between* the kicks. That leaves room for the bass,
+which will bounce in those same gaps in module 04.
+
+```
+Step:   1 . . . 5 . . . 9 . . . 13. . .
+Beat:   1       2       3       4
+Kick:   x . . . x . . . x . . . x . . .
+Clap:   . . . . x . . . . . . . x . . .
+Hi-hat: . . x . . . x . . . x . . . x .
+```
+
+### Load the kit
+
+1. Open `My Track v02` from the Dashboard's **Recent Projects**.
+2. Click the `Drums` track's header and show the Device panel with :bw-device-panel:.
+3. Click :bw-add-device:, type `909` and pick **Legend 909 Normal Kit**. Press **Enter**.
+   No 909 kit in your list? Any electronic kit works; see the "No kits in the list?" box in
+   step 2 of the walkthrough.
+
+*Why a 909:* it is the drum machine behind classic house. Its kick is short and punchy and
+its clap is bright, so both cut through a busy song.
+
+### Program the beat
+
+1. Press **1** for :bw-pointer:. Double-click the `Drums` lane at bar 1 to make a one-bar
+   clip, then double-click the clip to open it in :bw-detail-editor:.
+2. Switch to the drum-style editor and set the grid to **1/16**, as in walkthrough step 4.
+3. Hover a row's name to see the full drum name. Find the kick (**Kick Legend**, key C1),
+   the clap (**Clap Legend**, key F1) and the closed hi-hat (the **Hi-Hat** row whose full
+   name ends in *Closed accent*, key D1).
+4. Double-click the steps from the chart above: kick on 1, 5, 9 and 13, clap on 5 and 13,
+   hi-hat on 3, 7, 11 and 15.
+
+*Listen for:* "boom, tss, boom-CLAP, tss". The hi-hat now answers each kick instead of
+doubling it, and the beat starts to bounce.
+
+### Soften the hats
+
+1. Press on an empty spot left of the first hi-hat, in its row, and drag right across all
+   four hats. They light up.
+2. In :bw-inspector:, Ctrl-click **Velocity**, type `65` and press **Enter**.
+
+*Listen for:* the hats sit back and the kick and clap come forward. Loud hats sound busy;
+soft hats sound smooth.
+
+### Repeat it to four bars
+
+1. In the Arranger, drag the clip's **bottom** right edge to bar 5, as in walkthrough step 6.
+2. Click the clip and check **Length** in the Inspector. If it is not exactly `4.0.0.00`,
+   double-click it, type `4.0.0.00` and press **Enter**.
+
+![Your course track after module 03: a four-bar beat on the Drums track](images/15-course-track-beat.png)
+
+### Save a version
+
+Open the **File** menu, choose **Save as...** and name the copy `My Track v03`.
+
+??? note "Catch-up: start the course track here"
+    Follow the catch-up box in module 01. Then, on the `Drums` track, load
+    **Legend 909 Normal Kit** (or any electronic kit) and make a one-bar clip on a 1/16
+    grid. Kick (C1) on steps 1, 5, 9, 13; clap (F1) on 5 and 13; closed hi-hat (D1) on 3, 7,
+    11 and 15 at velocity 65%. Loop the clip to bar 5 and save as `My Track v03`.
 
 ## Common mistakes
 

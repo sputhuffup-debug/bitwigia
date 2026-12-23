@@ -54,3 +54,30 @@ shots:
       bar 2 holds the same notes made longer.
     frame: Crop to the Detail Editor
     annotate: None needed
+  - file: 09-course-track-chords.png
+    status: captured
+    setup: >
+      Course track built on "My Track v03". Cosy Sofa Keys (Polymer) on Chords. Four-bar clip (Length typed as
+      4.0.0.00): Am, F, C, G as A2-C3-E3, F2-A2-C3, C3-E3-G3, G2-B2-D3, drawn on beat 1
+      and stretched with Ctrl+A then Ctrl+Right fifteen times.
+    frame: Crop to the Detail Editor
+  - file: 10-course-track-bass.png
+    status: captured
+    setup: >
+      Course track built on "My Track v03". Fat Bottom Bass (Polymer) on Bass. A1 on steps 3, 7, 11, 15, made two steps
+      long, bar 1 copied with three Ctrl+D presses, then bars moved to F1, C2 and G1 with
+      the arrow keys. Editor zoomed out to show all four bars.
+    frame: Crop to the Detail Editor
+  - file: 11-course-track-melody.png
+    status: captured
+    setup: >
+      Course track built on "My Track v03". Pure Sun Pluck (Polymer) on Melody. Bars 1 and 2 drawn (E4 D4 C4 / A3 C4 D4),
+      copied to bars 3 and 4 with Ctrl+D, last D4 moved down to B3.
+    frame: Crop to the Detail Editor
+  - file: 12-course-track-loop.png
+    status: captured
+    setup: >
+      The finished module 04 course track: four four-bar clips on Drums, Bass, Chords and
+      Melody, saved as "My Track v04". Chords clip selected (Inspector shows Length
+      4.0.0.00 and Looping off) and open in the Detail Editor.
+    frame: Full Bitwig window

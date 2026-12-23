@@ -1,7 +1,7 @@
 ---
 id: 01-daw-basics
 title: Finding Your Way Around Bitwig
-duration_minutes: 40
+duration_minutes: 50
 prerequisites: []
 objectives:
   - Name the main areas of the Bitwig window
@@ -68,25 +68,52 @@ another.
 
 ### The main areas of the window
 
-The Bitwig window is split into areas called panels. Each one has a single job.
+The Bitwig window is split into areas called panels. Each one has a single job. Here is the
+whole window with every area outlined. The pictures below show one area at a time.
+
+![The Bitwig window with every main area outlined and labelled](images/11-window-areas.png)
 
 - The **Arranger** fills the middle of the window. Time runs from left to right, and each
   track is a row. This is where you lay out a finished song.
+
+    ![The Arranger outlined in the middle of the window](images/12-area-arranger.png)
+
+- The *track headers* sit just left of the Arranger, one per track. Each shows the track's
+  name, a volume slider and small buttons. Click a header to select that track.
+
+    ![The track headers outlined on the left of the Arranger](images/12-area-tracks.png)
+
 - The **Clip Launcher** is a grid of slots where you can start clips in any order. It is
   useful for trying out ideas. You can show it next to the Arranger. You will use it
   properly in module 06.
+
+    ![The Clip Launcher outlined between the track headers and the Arranger](images/12-area-launcher.png)
+
 - The **Inspector** is the panel on the left. It shows details and settings for whatever
   you have selected.
+
+    ![The Inspector outlined along the left edge](images/12-area-inspector.png)
+
 - The **Browser** is a panel on the right. It is where you find instruments, effects and
   sounds to add to a track.
+
+    ![The Browser outlined along the right edge](images/12-area-browser.png)
+
 - The **Device panel** opens along the bottom of the window. It shows the instruments and
   effects loaded on the selected track. Other panels, such as the Mixer, can take its place
   there.
+
+    ![The Device panel outlined along the bottom](images/12-area-device.png)
+
 - The **transport** is the row of controls near the top of the window, just under the
   project tabs. It holds play, stop and record, plus the tempo and the metronome button.
 
+    ![The transport row outlined along the top](images/12-area-transport.png)
+
 The **footer** is the thin strip along the very bottom of the window. Its small icons show
 and hide the panels.
+
+![The footer outlined along the bottom edge](images/12-area-footer.png)
 
 ### Time: tempo, bars and beats
 
@@ -140,7 +167,11 @@ Nothing plays yet, and that is fine.
 You can return to the Dashboard at any time by clicking the Bitwig logo in the middle of the
 very top of the window.
 
-![The Bitwig window with the main areas labelled](images/01-window-overview.png)
+![The Bitwig window with no labels](images/01-window-overview.png)
+
+*Quick check:* the picture above has no labels. Point at each area and name it: Arranger,
+track headers, Clip Launcher, Inspector, Browser, Device panel, transport, footer. Stuck?
+Scroll up to the outlined pictures in Concepts.
 
 ### 2. Find each area of the window
 
@@ -298,6 +329,73 @@ habit that saves you from losing an evening of ideas.
 **Checkpoint:** your `Drums` track and your tempo are still there after reopening. If they
 are, you have everything you need for module 02. Get into the habit of pressing Ctrl+S every
 time you finish a step that you would be sad to lose.
+
+## Course track
+
+From here to module 09 you will build **one song**, a little more in every module. We call
+it your *course track*. By module 09 you will have mixed and exported it. Module 10 then
+takes it into other genres.
+
+Each module's lessons teach a skill on a practice project. This section then adds that skill
+to your course track, so nothing you learn stays a one-off.
+
+**The song's starting choices** are made for you, so you can focus on learning:
+
+- *Tempo:* 120 BPM. Fast enough to move, slow enough to hear every hit.
+- *Key:* A minor. Slightly moody, and it uses only the white keys. Module 04 explains keys.
+- *Shape:* a four-bar loop first, then a full song in module 06.
+
+| Module | What it adds to your course track |
+|---|---|
+| 01 | The project, the tempo and four named tracks |
+| 02 | Safe levels: a first listen through the meters |
+| 03 | The beat: kick, clap and hi-hats |
+| 04 | Chords, a bass line and a melody |
+| 05 | Sounds of your own for those parts, plus a pad |
+| 06 | The loop becomes a full song with an intro, a drop and an outro |
+| 07 | A vocal chop and some ear candy from audio |
+| 08 | Effects and movement: space, grit and a sidechain pump |
+| 09 | A balanced mix, exported as a WAV file |
+
+*Plan your tracks.* 8-Track gives you eight instrument and audio tracks. That is enough for
+this song with one spare, if each track has one job.
+
+![Eight track slots and the module that fills each one](figures/course-track-plan.svg)
+
+### Set up your course track
+
+1. Open the Dashboard (click the Bitwig logo at the top) and click **New Project...**.
+2. Rename the instrument track `Drums` (right-click its header, then **Rename**).
+3. Click the audio track's header (`Audio 2`, the one with the wave icon) and press
+   **Delete**. You will add audio tracks back in module 07, when you have audio to put on
+   them.
+4. Add three instrument tracks with the **Add** button. Name them `Bass`, `Chords` and
+   `Melody`, top to bottom.
+
+    *Shortcut:* **Ctrl+T** adds an instrument track, and **Ctrl+R** renames the selected
+    track. Press Ctrl+T, then Ctrl+R, type the name and press **Enter**.
+5. Double-click the tempo in the transport, type `120` and press **Enter**.
+6. Open the **File** menu and choose **Save**. Name the project `My Track`.
+
+*You should see:* four instrument tracks in the order Drums, Bass, Chords, Melody, then the FX
+track and the master track. The tempo reads `120.00`.
+
+![Your course track after module 01: four named tracks at 120 BPM](images/13-course-track.png)
+
+### Save a version
+
+Every module ends with a numbered copy of your song. If a later change goes wrong, you can
+open the last good version.
+
+1. Open the **File** menu and choose **Save as...** (**Ctrl+Shift+S**).
+2. Name the copy `My Track v01` and save it in the same place.
+
+The project you now have open is `My Track v01`. In module 02 you will open it and carry on.
+
+??? note "Catch-up: start the course track here"
+    Skipped ahead, or lost your file? Make a new project with four instrument tracks named
+    Drums, Bass, Chords and Melody (top to bottom), set the tempo to 120 and save it as
+    `My Track v01`. Delete any audio track. That is everything module 01 adds.
 
 ## Common mistakes
 

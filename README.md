@@ -39,7 +39,7 @@ Then open <http://127.0.0.1:8000>. Re-run `build_quizzes.py` after editing cours
 course.yml                  master outline: module order, titles, status
 glossary.yml                every defined term (lessons link to it)
 modules/NN-name/
-  lesson.md                 the lesson (front matter + 5 fixed sections)
+  lesson.md                 the lesson (front matter + 5 fixed sections, optional Course track)
   exercises.md              hands-on tasks in Bitwig
   quiz.yml                  5 to 8 quiz questions
   shots.yml                 screenshot shot list
@@ -47,6 +47,7 @@ modules/NN-name/
   figures/                  generated diagrams (scripts/make_figures.py)
 icons/                      Bitwig UI icons used inline as :bw-KEY:
 scripts/make_figures.py     draws the SVG diagrams
+scripts/annotate_shots.py   outlines areas on captured screenshots
 scripts/validate.py         checks everything below; fails the build on any error
 scripts/build_quizzes.py    generates site/docs/ (lessons, quiz pages, flashcards, glossary)
 site/mkdocs.yml             MkDocs Material config (site/docs and site/public are generated)
@@ -76,7 +77,13 @@ Front matter: `id` (matches the folder), `title`, `duration_minutes`, `prerequis
 
 Body: exactly these `##` sections, in order: **Why this matters** (2 to 4 sentences),
 **Concepts**, **Walkthrough**, **Common mistakes**, **Recap** (3 to 5 bullets). Use `###`
-for sub-sections. Every term written in **bold** inside Concepts must be in
+for sub-sections.
+
+Modules 01 to 09 can also have a **Course track** section, right after the Walkthrough. It
+adds that module's skill to the one song the learner builds across the course (120 BPM,
+A minor, a project called `My Track`). It must contain a `??? note "Catch-up: ..."` box
+that rebuilds the song up to this point, and end by saving a numbered copy with Save as
+(`My Track v03`). Every term written in **bold** inside Concepts must be in
 `glossary.yml` (as a term or alias). On the site, clicking the term opens a small popup
 with its definition, so the reader stays in the lesson.
 
@@ -101,6 +108,13 @@ Write `:bw-KEY:` in a lesson or exercise, e.g. `Click :bw-metronome: to hear the
 site shows the Bitwig icon followed by its name in bold. Each icon is listed in
 `icons/icons.yml` (`key`, `label`, `where`) and cropped at native size to `icons/KEY.png`.
 Labels are the names Bitwig shows in the footer when you hover the control.
+
+### Outlined screenshots
+
+`scripts/annotate_shots.py` takes a captured screenshot and writes copies with one area
+outlined in orange (the rest dimmed), plus an overview with every area outlined and
+labelled. Use it when a lesson introduces parts of the interface. Each output image still
+needs a shot entry. Re-run the script after re-capturing the source image.
 
 ### Figures (`figures/`)
 
