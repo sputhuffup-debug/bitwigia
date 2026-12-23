@@ -1,7 +1,7 @@
 ---
 id: 06-clips-and-arranging
 title: Clip Launcher and Arranging
-duration_minutes: 95
+duration_minutes: 140
 prerequisites: [01-daw-basics, 03-rhythm-and-drums, 04-notes-scales-chords]
 objectives:
   - Sketch ideas as clips and scenes in the Clip Launcher
@@ -319,6 +319,163 @@ the same material. That is why so many producers work this way.
     - **Swap the order.** Try starting the track with the breakdown. Does it work as an intro?
     - **Launcher jam.** Before arranging, launch scenes live in different orders while the
       transport runs. Remember the order that felt best.
+
+## Course track
+
+This is the big one. Your four-bar loop becomes a full song, a little over two minutes long.
+
+You will not write anything new, apart from one small drum fill and one last chord. You only
+decide *when* each part plays.
+
+Here is the plan. Each row is a track, and each block shows where it plays:
+
+![The plan for your song: five tracks across 64 bars, plus a last chord at bar 65](figures/course-track-song.svg)
+
+Listen to it before you build it. Press a section to jump there:
+
+:demo-track-song:
+
+*Notice two tricks.* The bass leaves during the build, so its return makes the drop feel heavy.
+The melody waits until bar 33, so the drop has something new to give.
+
+### Before you start
+
+1. Open `My Track v05`. Choose **Save as...** and name the copy `My Track v06`.
+2. Turn off the Transport Loop, so the song can play past bar 4.
+3. Zoom out on the bar numbers until you can see bar 65.
+
+You will use three moves again and again:
+
+- *Move a clip:* drag it by its middle.
+- *Repeat a clip:* drag its **bottom** right edge.
+- *Copy a clip:* click it, press **Ctrl+C**, click an empty spot on the same track, press
+  **Ctrl+V**, then drag the copy into place.
+
+*Not sure where a clip starts?* Click it and read **Position** in the Inspector. `33.1.1.00`
+means the start of bar 33.
+
+### Place each track
+
+Work through one track at a time. Make the copies *first*, while the clip is still short. Then
+stretch them.
+
+1. **Drums:** drag the clip to bar 9. Put one copy at bar 33 and one at bar 57. Repeat the first
+   to bar 32, the second to bar 49 and the third to bar 65. Leave bar 32 empty for now.
+2. **Bass:** drag the clip to bar 9. Put copies at bars 33 and 57. Repeat the first to bar 25, the
+   second to bar 49 and the third to bar 65.
+3. **Chords:** drag the clip to bar 9 and repeat it to bar 49.
+4. **Melody:** drag the clip to bar 33 and repeat it to bar 57.
+5. **Pad:** leave the clip at bar 1. Put a copy at bar 25. Repeat the first to bar 9 and the copy
+   to bar 57.
+
+*If a clip refuses to land on bar 32:* you are zoomed out too far, so clips snap to every second
+bar. Zoom in until the ruler shows every bar number, then try again.
+
+**Quick check:** play from bar 1. The sections should change at bars 9, 25, 33, 49 and 57.
+
+### Make the drop busier
+
+The drop uses the same beat as the verse. A few quiet extra hats make it run faster without
+changing the tempo.
+
+1. Double-click the *second* drum clip, the one at bar 33.
+2. In the closed hi-hat row, add hats on steps 4, 8, 12 and 16.
+3. Click each new hat in turn and set its **Velocity** to `40` in the Inspector.
+
+```
+Step:   1 . . . 5 . . . 9 . . . 13. . .
+Hi-hat: . . x o . . x o . . x o . . x o
+```
+
+The `o` hits are the quiet ones.
+
+*Listen for:* "tss" becomes "ts-ka". The other two drum clips do not change, because each copy
+is separate.
+
+### Draw the fill
+
+A **fill** is a short burst of drums that says "here it comes". Yours fills the gap at bar 32.
+
+1. Double-click the empty space on the Drums track at bar 32. A one-bar clip appears.
+2. Open it and copy this chart. Use the same kick and clap rows as before.
+
+```
+Step:   1 . . . 5 . . . 9 . . . 13. . .
+Kick:   x . . . x . . . . . . . . . . .
+Clap:   . . . . x . . . x . x . x x x x
+```
+
+Here is the same idea drawn with a snare, plus two hats:
+
+![A one-bar drum fill: the kick stops and the hits speed up](../10-genre-tracks/images/39-own-fill.png)
+
+*Listen for:* the kick vanishes halfway through the bar. Then everything lands together on bar
+33.
+
+### Open the filter
+
+The chords start a little dark and get brighter through the build.
+
+1. On the Chords track, click :bw-automation-lanes:.
+2. Click the lane's name (*Mixer Volume*). Choose **Polymer > Modules**, then the filter, then
+   **Cutoff Frequency**.
+   <!-- VERIFY: the filter's name in this menu for the Cosy Sofa Keys preset (plain Polymer shows Low-pass MG) -->
+3. Double-click in the lane at bar 25, about a third of the way up.
+4. Double-click again at bar 33, near the top.
+
+*Why the verse changes too:* before the first point, the line stays flat at that point's height.
+So the verse is slightly darker as well, and that is what you want.
+
+*If the chords nearly vanish in the verse:* drag the bar 25 point up until you like the sound.
+
+*If you cannot find the filter:* leave the lane on **Mixer Volume** and draw a gentle rise. You
+still get a lift into the drop.
+
+### Give it an ending
+
+Your loop's last chord is G, which leaves the song hanging. One last A minor takes it home.
+
+1. Double-click the Pad track's empty lane at bar 65 to make a one-bar clip.
+2. Draw A3, C4 and E4 on step 1. Drag each one to the end of the bar.
+
+*Listen for:* the feeling of a door closing softly.
+
+### Listen like a stranger
+
+Play the whole song from bar 1 without touching anything. Keep a pencil nearby and write down
+only two things:
+
+- the bar where you got *bored*
+- the bar where you *smiled*
+
+![Your course track after module 06: a full song in five tracks](images/04-course-track-song.png)
+
+Do not fix anything yet. Modules 07 and 08 add details in exactly the places where songs like this
+get dull.
+
+!!! flavor "Your song has a shape now"
+    *Pad alone:* mist. *Drums, bass and chords:* walking. *Build:* running uphill. *Drop:* the
+    view from the top. *Breakdown:* sitting down for a moment. *Outro:* walking home.
+
+### Save a version
+
+You named this copy `My Track v06` at the start, so press **Ctrl+S**.
+
+??? note "Catch-up: start the course track here"
+    Follow the catch-up box in module 05. Then place the clips like this. The end bar is where the
+    clip stops, so "9 to 25" plays bars 9 to 24.
+
+    | Track | Clips |
+    |---|---|
+    | Drums | 9 to 32, a fill at bar 32, 33 to 49, 57 to 65 |
+    | Bass | 9 to 25, 33 to 49, 57 to 65 |
+    | Chords | 9 to 49 |
+    | Melody | 33 to 57 |
+    | Pad | 1 to 9, 25 to 57, one A minor chord at bar 65 |
+
+    *Fill:* kick on steps 1 and 5, clap on 5, 9, 11, 13, 14, 15 and 16. *Drop drums:* extra hats
+    on 4, 8, 12 and 16 at velocity 40. *Chords:* cutoff automation from a third at bar 25 to
+    nearly full at bar 33. Choose **Save as...** and name it `My Track v06`.
 
 ## Common mistakes
 

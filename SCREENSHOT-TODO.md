@@ -1,6 +1,6 @@
 # Screenshot to-do
 
-Everything that still needs Bitwig itself: **7 screenshots, 5 quick checks and 7 project files**.
+Everything that still needs Bitwig itself: **8 screenshots, 6 quick checks and 8 project files**.
 Do them in this order and you open each project only once.
 
 The lessons already work without these. The site shows a dashed "Screenshot coming" box in each
@@ -65,6 +65,10 @@ Build the Course track sections in order, saving each version. Take each shot be
 - [ ] **Shot 7:** `modules/05-synthesis-basics/images/03-course-track-pad.png`
     - *Set up:* `My Track v05`. Five tracks with four-bar clips. Pad clip open in the editor.
     - *Frame:* full window.
+- [ ] **Shot 8:** `modules/06-clips-and-arranging/images/04-course-track-song.png`
+    - *Set up:* `My Track v06`, the whole song laid out, cutoff lane open on Chords.
+    - *Frame:* full window, bars 1 to 65 filling the Arranger.
+- [ ] **Check F:** in the Chords automation menu, what is the filter called for *Cosy Sofa Keys*?
 
 ## Round 6: two leftover checks
 
@@ -85,6 +89,7 @@ own sounds, and none of your own recordings or private files.
 - [ ] `My Track v03` → `modules/03-rhythm-and-drums/projects/My Track v03.zip`
 - [ ] `My Track v04` → `modules/04-notes-scales-chords/projects/My Track v04.zip`
 - [ ] `My Track v05` → `modules/05-synthesis-basics/projects/My Track v05.zip`
+- [ ] `My Track v06` → `modules/06-clips-and-arranging/projects/My Track v06.zip`
 - [ ] `Module 06 Song` → `modules/06-clips-and-arranging/projects/Module 06 Song.zip`
 
 ## When a shot is done
