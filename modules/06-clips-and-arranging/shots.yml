@@ -16,3 +16,9 @@ shots:
       to bar 33.
     frame: Crop to the track headers, Clip Launcher and Arranger, zoomed to show all 64 bars
     annotate: Label the six sections and the filter sweep
+  - file: 03-song-sections.png
+    status: captured
+    setup: >
+      Made from 02-arrangement.png by scripts/annotate_shots.py. No new capture needed.
+    frame: The Arranger part of the source image, enlarged
+    annotate: Outline and label Intro, Verse, Build, Drop, Break and Outro
