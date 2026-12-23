@@ -86,3 +86,6 @@ demos:
   - key: track-chop
     title: your song with a voice and some ear candy
     listen: Pick a spot, then switch the two new parts off and on. The voice here is made by your browser. Yours will have more character.
+  - key: track-fx
+    title: your song, dry and with effects
+    listen: Start with everything off. Switch on one effect at a time and say what it adds. The pump works in the drop, and the room is easiest to hear on the voice in the verse.

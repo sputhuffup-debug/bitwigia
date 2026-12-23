@@ -1,7 +1,7 @@
 ---
 id: 08-effects-and-modulation
 title: Effects and Modulation
-duration_minutes: 105
+duration_minutes: 130
 prerequisites: [02-sound-fundamentals, 05-synthesis-basics, 07-audio-and-sampling]
 objectives:
   - Add effects to a track and change their order
@@ -319,6 +319,129 @@ on. You should be able to say what every effect adds. Save the project as `Modul
       changes on every note.
     - **EQ extremes.** Cut everything except the mids on a drum loop. Instant telephone or
       radio effect, great for intros.
+
+## Course track
+
+Your song is complete, but it is dry: every part sounds as if it is right in front of your nose.
+Now each part gets *one* effect with *one* job.
+
+:demo-track-fx:
+
+| Track | Effect | Job |
+|---|---|---|
+| Drums | Compressor | Snap |
+| Bass | Distortion | Warmth, and easier to hear on a phone |
+| Melody | Delay+ | Echoes in the gaps |
+| Pad | Tool with Audio Sidechain | Pumps with the kick |
+| Pad and Vocal Chop | Shared Reverb on FX 1 | Moves them to the back of the room |
+
+The chords stay as they are. Not everything needs an effect.
+
+### Set up
+
+1. Open `My Track v07`. Choose **Save as...** and name the copy `My Track v08`.
+2. Work on the drop, where everything plays. Start each listen from bar 33.
+3. Add each effect *after* the instrument, on the right.
+
+After every step, switch the effect off and on again. *If you cannot say what it adds, take it
+out.*
+
+### Snap for the drums
+
+1. On `Drums`, add **Compressor** after the Drum Machine.
+2. Set **Ratio** to about 4:1 and turn **Attack** up a little.
+3. Lower **Thresh** until the meter dips by a few decibels on each kick.
+4. Turn on **Makeup** and compare it off and on.
+
+![Compressor: Thresh, Ratio, Attack and Release along the bottom, Makeup at the top](images/07-compressor.png)
+
+*Listen for:* the kick and clap hold together as one tight thing. If the beat goes flat, raise
+**Thresh**.
+
+### Warmth for the bass
+
+1. On `Bass`, add **Distortion**.
+2. Raise **Drive** until the bass growls. Then turn **Mix** down until the growl is only a hint.
+
+![Distortion: Drive at the bottom left, Mix at the bottom right](images/08-distortion.png)
+
+*Listen for:* the bass is not louder, but you can follow it more easily at low volume.
+
+### Echoes for the melody
+
+Your pluck dies away quickly and leaves gaps. An echo fits in them perfectly.
+
+1. On `Melody`, add **Delay+**. Turn **Mix** all the way down.
+2. In the **Beats of delay** grid, choose `3`, as in the picture. The echoes land *between* the
+   beats, so they do not sit on top of the kick.
+3. Raise **Mix** until you hear the echoes in the gaps, but the tune is still clear.
+
+![Delay+: the numbers at the top left set the time between echoes](images/09-delay.png)
+
+*Listen for:* the last note of each phrase now answers itself. The breakdown at bar 49 is the best
+place to hear it.
+
+### One room for the pad and the voice
+
+Instead of two reverbs, use one and send both parts to it. They will sound as if they are in the
+same place.
+
+1. On the **FX 1** track, add **Reverb**. Choose **Hall** and turn its **Mix** all the way up.
+2. Click the `Pad` header. In :bw-inspector:, turn up its **Sends** knob for FX 1 to about halfway.
+3. Do the same on `Vocal Chop`, but a little less.
+4. Leave the drums and bass dry, so they stay close and strong.
+
+![The Sends knob for FX 1, at the bottom of the Inspector](images/11-send-knob.png)
+
+### Make the pad pump
+
+In step 7 of the walkthrough the *bass* ducked under the kick. In this song the bass already plays
+between the kicks, so it does not need to. The pad does: it is one long sound that never makes room
+for anybody.
+
+1. On `Pad`, add **Tool**. Add an **Audio Sidechain** modulator to it.
+2. Set its source to the `Drums` track.
+3. Map it to Tool's **Gain** with a negative amount, exactly as in step 7.
+4. Play from bar 33 and turn up **Fall** until the pad swells back in time for the next kick.
+
+![A sidechain pump: each kick pushes the pad down, then it swells back](figures/sidechain.svg)
+
+*Listen for:* the pad seems to breathe in time with the kick. In the intro and the breakdown there are
+no drums, so the pad floats freely. You get that contrast for nothing.
+
+### Make it move
+
+One slow change keeps a repeated tune fresh.
+
+1. On `Melody`, add an **LFO** modulator to your Polymer, as in step 6.
+2. Map it to the filter cutoff with a *small* ring.
+3. Turn its rate down until one sweep takes several bars.
+
+![The LFO mapped to Polymer's filter cutoff](images/05-lfo-mapping.png)
+
+*Listen for:* the pluck gets a shade brighter, then a shade darker. If you notice it at once, make the
+ring smaller.
+
+![Your course track after module 08: effects on five tracks](images/13-course-track-fx.png)
+
+!!! flavor "Front, middle, back"
+    Dry drums and bass stand at the *front*. The melody and chords are in the *middle*. The pad and
+    the voice float at the *back*. You have already started mixing.
+
+### Save a version
+
+You named this copy `My Track v08` at the start, so press **Ctrl+S**.
+
+??? note "Catch-up: start the course track here"
+    Follow the catch-up box in module 07. Then add these after each instrument:
+
+    - *Drums:* Compressor, ratio about 4:1, a few decibels of reduction, Makeup on.
+    - *Bass:* Distortion with a low Mix.
+    - *Melody:* Delay+ with a low Mix, and a slow, small LFO on Polymer's cutoff.
+    - *FX 1:* Reverb on Hall with Mix at full. Send the Pad and Vocal Chop tracks to it.
+    - *Pad:* Tool with an Audio Sidechain modulator that listens to Drums and lowers **Gain**.
+
+    Choose **Save as...** and name it `My Track v08`.
 
 ## Common mistakes
 
