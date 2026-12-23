@@ -1,7 +1,7 @@
 ---
 id: 07-audio-and-sampling
 title: Audio and Sampling
-duration_minutes: 75
+duration_minutes: 85
 prerequisites: [02-sound-fundamentals, 04-notes-scales-chords, 06-clips-and-arranging]
 objectives:
   - Record your voice or an instrument onto an audio track
@@ -26,7 +26,7 @@ edition: 8-Track
 
 Synths make sounds from scratch, but some of the best sounds in music are recordings: a voice,
 a guitar, a kitchen pan, a snippet of an old record. Sampling lets you capture any sound and
-turn it into an instrument. It is one of the most creative tools you have.
+turn it into an instrument, even if you have never played one.
 
 ## Concepts
 
@@ -37,6 +37,9 @@ recording is an **audio event**. When you cut a recording in two, you get two ev
 
 Each event has its own settings in the Inspector: its gain (volume), its pitch, and how it
 keeps in time with the project.
+
+*Reminder:* notes (MIDI) are instructions, and audio is the sound itself. So far you have mostly
+worked with notes. This module is about the other half.
 
 ### Recording
 
@@ -60,7 +63,7 @@ Then press the transport's Record button. Bitwig records onto every armed track.
 
 A *sample* in a beat-making sense is a short recording you reuse: a single drum hit, a
 vocal "hey", a two-bar drum loop. (This is different from the tiny digital measurements of
-module 02. Same word, two meanings.)
+module 09. Same word, two meanings.)
 
 - A **one-shot** is a single hit that plays once: a kick, a clap, a "hey".
 - A **loop** is a recording that repeats seamlessly, usually a whole number of bars.
@@ -74,6 +77,8 @@ A **fade** is a tiny volume ramp at the start or end of an event. A fade-in of a
 milliseconds removes the click. A long fade-out makes a sound drift away.
 
 ![A chop with a click and a chop with short fades](figures/fades.svg)
+
+:demo-fades:
 
 ### Keeping audio in time
 
@@ -101,6 +106,13 @@ at new pitches. A **vocal chop** is a chop of a singing voice. Chopping turns on
 whole new instrument.
 
 ![One take, many chops](figures/slices.svg)
+
+Hear how far one tiny recording can go:
+
+:demo-chops:
+
+The same half second became a high voice, a low voice, a tune and a rhythm. Nobody had to sing
+in tune or play an instrument. That is why sampling is such a friendly way into music.
 
 !!! flavor "What chops add"
     - *Pitched chops:* short vocal "ah"s played as a melody. Human, catchy, very modern.
@@ -143,6 +155,8 @@ loud enough without clipping?).
 3. Press :bw-record: in the transport. Record a few bars: clap, tap, hum, say "ah".
 4. Press :bw-stop:. Your recording appears as an audio clip.
 
+![An armed audio track, its input in the Inspector and a fresh recording](images/03-recording.png)
+
 *Check the level before you record:* make your loudest sound while armed. The meter should
 jump well up but never touch the top. Too low and you will hear hiss when you turn it up;
 too high and it crackles.
@@ -162,6 +176,8 @@ clicking.
 3. Select all the events, right-click and choose **Auto-Fade** (**Ctrl+F**). Bitwig adds a
    short fade to each edge. **Reset Fades** (**Ctrl+Alt+F**) removes them.
 4. Drag events left and right to rearrange them. Delete the ones you do not like.
+
+![One recording cut into pieces, with a short fade on every edge](images/04-cut-and-fade.png)
 
 *Where to cut:* just before each spike, in the quiet gap. Cutting in the middle of a sound
 chops off its attack and loses the snap.
@@ -207,6 +223,19 @@ best melodic instruments. Short, sharp sounds (taps, clicks) make better drums.
 
 *Listen for:* a few notes either side of C3 sound natural. Go more than an octave away and
 the sound turns chipmunky or monstrous. Both can be great, as long as you choose it.
+
+### 6. Three more things to do with one sound
+
+Pick one and spend ten minutes on it. Each one uses only moves you already know.
+
+| Turn... | ...into | How |
+|---|---|---|
+| An everyday sound | Percussion | Record a mug tap. Load it into a Sampler. Play it at **C3** on beats 2 and 4, then try **C2** for a deeper hit |
+| A held "ah" | A melody | Load it into a Sampler and play A, C, D, E and G |
+| A drum loop | A new rhythm | Cut it at every hit with :bw-knife-tool:. Drag the pieces into a new order |
+
+*Listen for:* the moment you stop hearing "a mug" and start hearing "a drum". That is the magic
+trick of sampling.
 
 **Checkpoint:** a melody played by your own sound. Save the project as `Module 07 Sampler`.
 

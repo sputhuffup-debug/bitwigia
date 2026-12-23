@@ -14,3 +14,19 @@ shots:
       Device panel. A Vocal Drum-Percussion sample stands in for a recording.
     frame: Crop to the Device panel with the Sampler
     annotate: Highlight the sample name, ROOT C3 and Repitch
+  - file: 03-recording.png
+    status: todo
+    setup: >
+      One audio track, selected and armed, with a short recording on it (three or four claps
+      or taps, or drag in a percussion loop if there is no mic). Inspector open so the
+      track's input (Stereo In) shows near the bottom.
+    frame: Full Bitwig window, zoomed so the recording fills most of the Arranger
+    annotate: Outline the input in the Inspector and the red arm button in the track header
+  - file: 04-cut-and-fade.png
+    status: todo
+    setup: >
+      The same recording open in the Detail Editor, cut before each hit with the Knife tool
+      (key 5), all events selected and Auto-Fade applied (Ctrl+F). Zoom in until the fades
+      at the edges are visible.
+    frame: Crop to the Detail Editor
+    annotate: Point out one cut and one fade
