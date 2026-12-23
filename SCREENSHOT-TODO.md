@@ -1,6 +1,6 @@
 # Screenshot to-do
 
-Everything that still needs Bitwig itself: **6 screenshots, 5 quick checks and 6 project files**.
+Everything that still needs Bitwig itself: **7 screenshots, 5 quick checks and 7 project files**.
 Do them in this order and you open each project only once.
 
 The lessons already work without these. The site shows a dashed "Screenshot coming" box in each
@@ -58,14 +58,22 @@ Use a microphone, or drag in a short percussion loop instead.
       catches the loudest hits.
     - *Frame:* crop to the Peak Limiter device.
 
-## Round 5: two leftover checks
+## Round 5: your course track
+
+Build the Course track sections in order, saving each version. Take each shot before you go on.
+
+- [ ] **Shot 7:** `modules/05-synthesis-basics/images/03-course-track-pad.png`
+    - *Set up:* `My Track v05`. Five tracks with four-bar clips. Pad clip open in the editor.
+    - *Frame:* full window.
+
+## Round 6: two leftover checks
 
 - [ ] **Check D:** add **Key Filter** and **Note Transpose** to any track. Write down the names of
       their main controls (module 04).
 - [ ] **Check E:** only if a Mac is handy: the Mac versions of Ctrl+Z, Ctrl+Shift+Z and Ctrl+S
       (module 01). Skip it otherwise.
 
-## Round 6: checkpoint projects
+## Round 7: checkpoint projects
 
 These become downloads on the lesson pages, so a lost learner can carry on. For each one, choose
 **File > Collect and Save...**, then zip the project's folder. Check that it holds only Bitwig's
@@ -76,6 +84,7 @@ own sounds, and none of your own recordings or private files.
 - [ ] `My Track v02` → `modules/02-sound-fundamentals/projects/My Track v02.zip`
 - [ ] `My Track v03` → `modules/03-rhythm-and-drums/projects/My Track v03.zip`
 - [ ] `My Track v04` → `modules/04-notes-scales-chords/projects/My Track v04.zip`
+- [ ] `My Track v05` → `modules/05-synthesis-basics/projects/My Track v05.zip`
 - [ ] `Module 06 Song` → `modules/06-clips-and-arranging/projects/Module 06 Song.zip`
 
 ## When a shot is done

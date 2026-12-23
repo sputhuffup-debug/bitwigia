@@ -1,7 +1,7 @@
 ---
 id: 05-synthesis-basics
 title: Synthesis Basics
-duration_minutes: 110
+duration_minutes: 135
 prerequisites: [02-sound-fundamentals, 04-notes-scales-chords]
 objectives:
   - Choose an oscillator shape in Polymer to set the basic colour of a sound
@@ -375,6 +375,113 @@ play. Try another one, or play a long note in the middle of the keyboard.
 
 **Checkpoint:** your loop has a bass, chords, a pad and a lead, and each one sits in its
 own lane: bottom, middle or top. You chose each preset in three tries or fewer. Save it.
+
+## Course track
+
+So far your song borrows all its sounds. Now you make two of them yourself, give a third a
+twist, and add a new part: a **pad**, a long, soft sound that fills the background.
+
+The notes stay exactly as they are. *Reminder:* notes are only instructions, so you can swap
+the sound and keep the tune.
+
+Hear the plan first. This is a browser version of the song, so your Bitwig sounds will differ a
+little:
+
+:demo-track-sounds:
+
+### Build your own bass
+
+This bass has one job: a short, round push between the kicks.
+
+1. Open `My Track v04`. Choose **Save as...** straight away and name the copy `My Track v05`.
+2. Click the `Bass` header and show :bw-device-panel:. Click the preset's device and press
+   **Delete**. The notes stay on the track.
+3. Click :bw-add-device:, type `Polymer`, select **Polymer** itself (not a preset) and press
+   **Enter**.
+4. Press **Space** and let the loop play while you set these, one at a time:
+
+    | Section | Setting | What it does to the sound |
+    |---|---|---|
+    | Oscillator | **Sawtooth** | Gives the filter plenty to carve |
+    | Sub | Up to about halfway | Adds weight underneath |
+    | Filter cutoff | About a quarter of the way up | Rounds it off and keeps it dark |
+    | Amp ADSR | **A** 0, **D** short, **S** about half, **R** short | Starts at once and gets out of the way |
+
+![Polymer's sections, left to right: work through them in this order](images/01-polymer-sections.png)
+
+*Listen for:* "boom, *bup*, boom, *bup*". The bass should stop before the next kick arrives. If
+the notes smear together, turn **R** down.
+
+*If you cannot hear it on small speakers:* open the cutoff a little. The brighter part of the
+sound is what small speakers can play.
+
+### Build your own pluck
+
+The melody needs a sound that steps forward, then leaves a gap. That is a pluck.
+
+1. On the `Melody` track, delete the preset's device and add a plain **Polymer**, as you did
+   for the bass.
+2. Set the oscillator to **Sawtooth** and the cutoff to about halfway.
+3. In the amp **ADSR**, set **A** to 0, **D** short, **S** to 0 and **R** short.
+4. Turn up the filter envelope's *Cutoff Modulation Amount* a little. Each note now starts
+   bright and closes quickly, like a plucked string.
+
+*Listen for:* the long notes at the end of each phrase now fade by themselves. That is fine. The
+gap is where echoes will go in module 08.
+
+### Tweak the chords
+
+Not every sound needs building. Keep **Cosy Sofa Keys** and make it yours with two moves.
+
+1. Click the `Chords` header. Find the eight **Perform** knobs on the left of the preset.
+2. Turn each one slowly while the loop plays. Leave two of them somewhere new.
+3. Aim for *darker*. The melody is the star now, so the chords should sit behind it.
+
+### Add the pad
+
+The pad plays the same chords as the keys, one octave higher and much softer. You copy the
+notes, so there is nothing to draw.
+
+1. Press **Ctrl+T** to add an instrument track, then **Ctrl+R** to rename it `Pad`. Drag it
+   below `Melody` if it lands somewhere else.
+2. Add **Polymer** from the category **Pad**. Try the preset **Glass Pad**.
+3. Click the Chords clip in the Arranger and press **Ctrl+C**.
+4. Click the Pad track's empty lane at bar 1 and press **Ctrl+V**.
+5. Double-click the new clip to open it. Press **Ctrl+A**, then **Up** 12 times. That is one
+   octave.
+6. Lower the Pad's volume slider until you only *just* notice it.
+
+![The pad's notes: the same four chords, one octave higher](../10-genre-tracks/images/30-synthwave-pad.png)
+
+*Check:* the first chord is now A3, C4 and E4. Click a note and read **Key** in the Inspector.
+
+*Listen for:* mute the Pad with **M**, then bring it back. The song should feel bigger with it,
+as if the walls moved outward. If the melody gets harder to follow, the pad is too loud or too
+bright.
+
+![Your course track after module 05: five parts, with your own bass and pluck](images/03-course-track-pad.png)
+
+!!! flavor "Why five sounds do not fight"
+    The bass is *low and short*. The chords are *middle and soft*. The pluck is *high and
+    short*. The pad is *high and long*, but dark and quiet. Every pair differs in at least one
+    way, so your ear can tell them apart.
+
+### Save a version
+
+You named this copy `My Track v05` at the start, so press **Ctrl+S**.
+
+??? note "Catch-up: start the course track here"
+    Follow the catch-up box in module 04. Then:
+
+    - *Bass:* replace the preset with a plain Polymer. Sawtooth, Sub at half, cutoff at a
+      quarter, A 0, D short, S half, R short.
+    - *Melody:* replace the preset with a plain Polymer. Sawtooth, cutoff at half, A 0, D short,
+      S 0, R short, a little filter envelope.
+    - *Pad:* a new instrument track with Polymer's Glass Pad. Copy the chords clip to bar 1 and
+      move every note up 12 semitones.
+
+    In a hurry? Keep the module 04 presets and add only the pad. Every later module still works.
+    Choose **Save as...** and name it `My Track v05`.
 
 ## Common mistakes
 
