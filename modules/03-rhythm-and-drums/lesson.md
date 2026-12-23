@@ -1,7 +1,7 @@
 ---
 id: 03-rhythm-and-drums
 title: Rhythm and Drums
-duration_minutes: 75
+duration_minutes: 90
 prerequisites: [01-daw-basics, 02-sound-fundamentals]
 objectives:
   - Explain beats, bars, time signatures and note subdivisions
@@ -29,7 +29,8 @@ and learn the handful of words producers use to talk about rhythm.
 
 ### Beats, bars and time signatures
 
-You met beats and bars in module 01. A beat is one pulse. A bar is a group of beats.
+You met beats and bars in module 01. Quick reminder: the **pulse** is the steady heartbeat you
+nod to. A beat is one count of it. A bar is a group of beats.
 
 A **time signature** says how many beats are in each bar. It is written like a fraction.
 **4/4** means four beats per bar, and it is by far the most common in pop, rock, hip hop and
@@ -48,6 +49,12 @@ Beats can be split into smaller, equal steps. These are called **subdivisions**.
 
 Bitwig writes these as fractions of a bar: 1/4, 1/8 and 1/16. Most drum patterns are built on
 a **grid** of sixteenth notes: 16 equal steps per bar. Each step can hold a hit or stay empty.
+
+Hear each row of the table. Say the counts out loud with it. It feels silly, and it works.
+
+:demo-count:
+
+The beat stays exactly as fast. Only the slices get thinner. That is the whole idea.
 
 ### The drum kit
 
@@ -70,6 +77,26 @@ the time:
     - *More space:* take a hit away. A missing kick before a big moment hits harder than
       any extra one.
 
+### Understanding the beat grid
+
+A beat grid is 16 boxes. Time runs from left to right, then jumps back to the start. Here is one
+you can play with. Press Play and go through the four steps while it runs.
+
+:demo-beat-layers:
+
+What you just heard, step by step:
+
+1. *Kick on 1 and 3.* Two low thumps per bar. The first beat of the bar feels like landing, so
+   many styles put weight there.
+2. *Snare on 2 and 4.* It answers the kick: "boom, *crack*, boom, *crack*". The kick pulls down
+   and the snare pushes back up. That see-saw is why you nod.
+3. *Hi-hats in between.* They fill the gaps with eighth notes. The tempo has not changed, but
+   the beat feels faster, because more is happening.
+4. *Move one kick.* One hit slides two boxes to the right. Same sounds, same number of hits,
+   and a completely new bounce.
+
+Remember step 4. Moving a hit costs nothing, and it is the biggest change you can make.
+
 ### Two patterns to know
 
 The **backbeat** is a snare or clap on beats 2 and 4. It is the backbone of most popular
@@ -91,6 +118,10 @@ is a hit, `o` is an open hi-hat and `.` is silence.
 A hit that lands between the beats, where you would not expect it, is called
 **syncopation**. It makes a beat feel bouncy instead of square. Compare where the kicks fall
 in each chart.
+
+Hear them all here first. Switch genre while it plays, and watch the kick row:
+
+:demo-beat-genres:
 
 Under each chart you will see the same beat in Bitwig's drum editor, so you know what to
 aim for. Three things to look for:
@@ -237,6 +268,8 @@ strength. On drums, a higher velocity usually means a louder, punchier hit.
 
 Real drummers never hit every note at exactly the same strength. Varying velocity, for
 example making off-beat hi-hats softer, makes a programmed beat feel more human.
+
+:demo-velocity:
 
 ## Walkthrough
 
