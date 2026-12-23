@@ -1,0 +1,81 @@
+module: 00-absolute-zero
+questions:
+  - id: q1
+    type: multiple_choice
+    objective: 1
+    question: What is a DAW?
+    options:
+      - A program for writing, recording, arranging and mixing music
+      - A type of microphone for recording vocals
+      - A style of electronic music
+      - A file format for finished songs
+    answer: 0
+    explanation: >
+      DAW stands for digital audio workstation. It is a studio inside your computer, with
+      instruments, a recorder and a mixing desk in one program. Bitwig Studio is one.
+    difficulty: easy
+  - id: q2
+    type: ordering
+    objective: 1
+    question: Put these production jobs in the order this course does them.
+    options:
+      - Mix the parts so each one can be heard
+      - Write short parts
+      - Export the finished file
+      - Arrange the parts into a whole song
+    answer: [1, 3, 0, 2]
+    explanation: >
+      You write short parts first, arrange them into a song, then balance them in the mix.
+      Exporting comes last because it freezes everything into one finished file.
+    difficulty: medium
+  - id: q3
+    type: multiple_choice
+    objective: 2
+    question: Which part of a song is the one you usually hum afterwards?
+    options:
+      - The melody
+      - The bass
+      - The hi-hats
+      - The kick
+    answer: 0
+    explanation: >
+      The melody is the tune: one note after another, usually on top. The bass gives weight,
+      the chords set the mood and the drums keep time underneath it.
+    difficulty: easy
+  - id: q4
+    type: multiple_choice
+    objective: 3
+    question: You want the same notes to sound like a flute instead of a piano. Why is that easy with MIDI?
+    options:
+      - MIDI is only instructions, so you can swap the instrument that plays them
+      - MIDI stores every instrument's sound at once
+      - MIDI recordings can be stretched without losing quality
+      - MIDI always uses a synthesizer
+    answer: 0
+    explanation: >
+      MIDI says which notes to play, when and how hard, but holds no sound. Change the
+      instrument and the same instructions come out with a new sound.
+    difficulty: medium
+  - id: q5
+    type: true_false
+    objective: 3
+    question: A recording of your voice is audio, not MIDI.
+    answer: true
+    explanation: >
+      A recording captures the sound itself, so it is audio. MIDI would only hold
+      instructions such as "play this note now", and it needs an instrument to be heard.
+    difficulty: easy
+  - id: q6
+    type: multiple_choice
+    objective: 4
+    question: You want your one-bar clip to repeat until bar 5. What do you drag?
+    options:
+      - The clip's bottom right corner
+      - The clip's top right corner
+      - The tempo value
+      - The track's volume slider
+    answer: 0
+    explanation: >
+      The bottom right corner loops the clip, so its notes repeat. The top right corner makes
+      the clip longer instead, which leaves empty space after your notes.
+    difficulty: easy

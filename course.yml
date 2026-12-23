@@ -9,15 +9,19 @@ bitwig_version: "5.2.7"
 edition: 8-Track
 capstone: >
   Write and export one complete 2 to 3 minute track using only skills
-  from modules 01 to 10.
+  from modules 00 to 10.
 modules:
+  - id: 00-absolute-zero
+    title: Music Production From Absolute Zero
+    outcome: Hear what a song is made of, and make your first loop
+    status: draft
   - id: 01-daw-basics
     title: Finding Your Way Around Bitwig
     outcome: Navigate Bitwig, create tracks, use the transport
     status: draft
   - id: 02-sound-fundamentals
     title: Sound and Audio Fundamentals
-    outcome: Understand volume, frequency, stereo and sample rate in plain terms
+    outcome: Understand volume, frequency, pitch and stereo by ear
     status: draft
   - id: 03-rhythm-and-drums
     title: Rhythm and Drums

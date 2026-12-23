@@ -1,0 +1,17 @@
+module: 00-absolute-zero
+shots:
+  - file: 01-song-tour.png
+    status: captured
+    setup: >
+      Made from 06-clips-and-arranging/images/02-arrangement.png by scripts/annotate_shots.py.
+      No new capture needed.
+    frame: The whole source image
+    annotate: Outline and label the Drums, Bass, Chords and Melody rows
+  - file: 02-first-loop.png
+    status: todo
+    setup: >
+      The finished walkthrough loop, project "First Loop" at 110 BPM: a drum kit, an Electric
+      Piano preset and a Synth Bass preset on three instrument tracks, each clip looped to
+      bar 5. The bass clip is open in the Detail Editor (A1 on steps 3, 7, 11 and 15).
+      Transport Loop on.
+    frame: Full Bitwig window, zoomed so bars 1 to 5 fill the Arranger
