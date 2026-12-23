@@ -1,7 +1,7 @@
 ---
 id: 09-mixing-and-export
 title: Mixing and Export
-duration_minutes: 90
+duration_minutes: 120
 prerequisites: [08-effects-and-modulation]
 objectives:
   - Balance track levels with the Mixer's faders
@@ -273,6 +273,112 @@ the next mix.
       different away from home.
     - **Fresh ears.** Take a break of at least ten minutes before your final listen. Your ears
       adapt fast.
+
+## Course track
+
+This is the last stop. You started with four empty tracks in module 01. Now you mix the song and
+turn it into a file you can send to a friend.
+
+Hear what a mix does. These are the same notes and the same sounds. Only levels, panning and a
+little EQ change:
+
+:demo-track-mix:
+
+### Decide who stands where
+
+Decide before you touch a fader. This is the stage plan for your song:
+
+| Track | Front or back | Left or right | Clean up |
+|---|---|---|---|
+| Drums | Front | Centre | Nothing |
+| Bass | Front | Centre | Nothing |
+| Melody | Front | Centre | Nothing |
+| Vocal Chop | Middle | A little right | Cut the lows |
+| Chords | Middle | A little left | Cut the lows |
+| Ear Candy | Middle | Centre | Nothing |
+| Pad | Back | Centre | Cut the lows |
+
+*Reminder:* panning places a sound between the left and right speakers.
+
+### Set the levels
+
+Leave at least one night between module 08 and this step if you can. Fresh ears do half the work.
+
+1. Open `My Track v08`. Choose **Save as...** and name the copy `My Track v09`.
+2. Play the drop, from bar 33. It is the fullest part, so if it fits there, it fits everywhere.
+3. Click :bw-mixer-panel: and pull every track fader down.
+4. Bring the tracks up in this order: Drums, Bass, Melody, Chords, Pad.
+5. Now play from bar 17 and bring up the Vocal Chop. Play from bar 31 and set the Ear Candy.
+6. Watch the master meter in the drop. Leave a clear gap at the top.
+
+![The Mixer with faders and pan knobs](images/02-mixer.png)
+
+*Listen for:* can you hum the melody while everything plays? If not, turn the chords and pad down
+before you turn the melody up.
+
+### Place and clean
+
+1. Turn the Chords pan knob a little left and the Vocal Chop a little right.
+2. Add **EQ-5** at the end of the chain on Chords, Pad and Vocal Chop. On each one, pull down the lowest
+   band.
+3. Play the drop and switch all three EQs off and on.
+
+![EQ-5: five numbered points, from low on the left to high on the right](../08-effects-and-modulation/images/06-eq5.png)
+
+*Listen for:* with the EQs on, the kick and bass sound clearer. You did not touch them. You only
+moved other sounds out of their way.
+
+### Compare and check
+
+Three quick tests. After each one, fix *one* thing.
+
+1. *Quiet test.* Turn your speakers down until you can only just hear the song. You should still
+   catch the kick, the bass and the melody.
+2. *Reference test.* Play ten seconds of a finished song you love, at the same loudness. Is yours
+   much darker, or much more boomy?
+3. *Whole song test.* Play from bar 1 to the end without stopping. Does any section jump out too
+   loud?
+
+### Protect and export
+
+1. Add **Peak Limiter** last on the master track. Raise **Input** until it catches only the biggest
+   hits in the drop.
+2. Zoom out and check that nothing is left after the last chord at bar 65.
+3. Press **Ctrl+S** to save.
+4. Choose **File > Export Audio...**. Pick **WAVE**, keep **Project Master** and set **Time Range** to
+   **Arrangement**.
+5. Export, then play the file from start to end. It should last about 2 minutes and 10 seconds.
+
+![The Export Audio dialog](images/01-export-audio.png)
+
+*If the last chord is cut off:* drag the **top** right edge of the Pad clip at bar 65 to the right.
+The empty space gives the reverb time to fade. Then export again.
+
+![Your finished course track in the Mixer](images/05-course-track-mix.png)
+
+### Look back
+
+Open `My Track v04` for a moment and press play. Then play your exported file. The four-bar loop and
+the finished song use the same chords, the same bass line and the same melody. Everything else is
+what you learned.
+
+!!! flavor "You finished a song"
+    Most people who open a music program never get this far. Send it to one person today. Do not
+    explain it or say sorry for it. Just send it.
+
+### Save a version
+
+Your project is already saved as `My Track v09`. Keep all nine versions. They are a diary of how the
+song grew.
+
+Next, module 10 takes the same skills into house, lo-fi and synthwave, and then you write a song that
+is all yours.
+
+??? note "Catch-up: start the course track here"
+    Follow the catch-up box in module 08. Then set the faders in the drop: drums first, then bass,
+    melody, chords and pad. Pan Chords a little left and Vocal Chop a little right. Add EQ-5 to
+    Chords, Pad and Vocal Chop and pull down the lowest band. Put Peak Limiter last on the master.
+    Choose **Save as...** and name it `My Track v09`, then export the arrangement as a WAVE file.
 
 ## Common mistakes
 

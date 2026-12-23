@@ -1077,6 +1077,34 @@
     });
   };
 
+  // Two mixes of the course track: [level in dB, pan, low cut in Hz] for each part.
+  var MIXES = {
+    before: { Drums: [-9, 0, 20], Bass: [1, 0, 20], Chords: [5, 0, 20], Melody: [-9, 0, 20], Pad: [7, 0, 20], Chop: [-10, 0, 20], Candy: [0, 0, 20] },
+    after: { Drums: [0, 0, 20], Bass: [-2, 0, 20], Chords: [-3, -0.35, 180], Melody: [1, 0, 20], Pad: [-3, 0, 260], Chop: [-4, 0.35, 180], Candy: [-5, 0, 20] }
+  };
+  DEMOS["track-mix"] = function (root) {
+    var mix = "before", strips = {};
+    songPlayer(root, [["Drop", 33, 8], ["Verse", 17, 8]], function (s) {
+      var out = {};
+      TRACKS.forEach(function (p) {
+        var m = MIXES[mix][p], c = { cut: band("highpass", m[2]), gain: gainNode(db(m[0])), pan: ctx.createStereoPanner() };
+        c.pan.pan.value = m[1];
+        chain([c.cut, c.gain, c.pan, s.bus]);
+        strips[p] = c; out[p] = c.cut;
+      });
+      return { out: out };
+    });
+    root.appendChild(pick([["Before the mix", "before"], ["After the mix", "after"]], function (k) {
+      mix = k;
+      Object.keys(strips).forEach(function (p) {
+        var m = MIXES[k][p], now = ctx.currentTime;
+        strips[p].gain.gain.setTargetAtTime(db(m[0]), now, 0.03);
+        strips[p].pan.pan.setTargetAtTime(m[1], now, 0.03);
+        strips[p].cut.frequency.setTargetAtTime(m[2], now, 0.03);
+      });
+    }, 0));
+  };
+
   /* ---------------- Start ---------------- */
 
   function init() {
