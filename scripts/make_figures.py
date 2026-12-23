@@ -803,6 +803,36 @@ def fig_course_track_plan():
     return svg.done()
 
 
+def song_plan(title, rows, sub):
+    """Lanes over 65 bars. rows: (track, colour, [(first bar, bar after the last), ...])."""
+    x0, w, top, lane = 130, 740, 112, 38
+    svg = Svg(900, top + lane * len(rows) + 48, title)
+    heading(svg, title, sub)
+    bar = lambda b: x0 + w * (b - 1) / 65
+    sections = [("Intro", 1, 9), ("Verse", 9, 25), ("Build", 25, 33), ("Drop", 33, 49),
+                ("Breakdown", 49, 57), ("Outro", 57, 65)]
+    bottom = top + lane * len(rows)
+    for name, a, b in sections:
+        svg.text((bar(a) + bar(b)) / 2, top - 14, name, 14, TEXT, "middle", 700)
+    for i, (name, col, blocks) in enumerate(rows):
+        y = top + i * lane
+        svg.rect(x0, y + 2, w, lane - 6, PANEL, 4)
+        svg.text(x0 - 14, y + 23, name, 15, TEXT, "end", 700)
+        for a, b in blocks:
+            svg.rect(bar(a) + 1, y + 4, bar(b) - bar(a) - 2, lane - 10, col, 4, opacity=0.9)
+    for b in (1, 9, 25, 33, 49, 57, 65):
+        svg.line(bar(b), top - 4, bar(b), bottom + 6, GRID, 1.5)
+        svg.text(bar(b), bottom + 24, str(b), 13, MUTED)
+    return svg.done()
+
+
+SONG_ROWS = [("Drums", ORANGE, [(9, 32), (32, 33), (33, 49), (57, 65)]),
+             ("Bass", PINK, [(9, 25), (33, 49), (57, 65)]),
+             ("Chords", TEAL, [(9, 49)]),
+             ("Melody", "#8f86ff", [(33, 57)]),
+             ("Pad", TEAL, [(1, 9), (25, 57), (65, 66)])]
+
+
 FIGURES = {
     "01-daw-basics": {
         "course-track-plan": fig_course_track_plan,
@@ -846,6 +876,8 @@ FIGURES = {
     "06-clips-and-arranging": {
         "energy-curve": fig_energy_curve,
         "workflow": fig_workflow,
+        "course-track-song": lambda: song_plan("The plan for your song", SONG_ROWS,
+                                               "Each block shows where a track plays. The numbers are bars"),
     },
     "07-audio-and-sampling": {
         "slices": fig_slices,

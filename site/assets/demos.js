@@ -370,6 +370,61 @@
     root.appendChild(pick([["Module 04 sounds", 0], ["Your own sounds", 1], ["Your own sounds + pad", 2]], function (m) { mode = m; }, 0));
   };
 
+  /* The arrangement from module 06: [name, first bar, parts], then the last chord at bar 65. */
+  var SONG = [
+    ["Intro", 1, ["Pad"]], ["Verse", 9, ["Drums", "Bass", "Chords"]], ["Build", 25, ["Drums", "Chords", "Pad"]],
+    ["Drop", 33, ["Drums", "Bass", "Chords", "Melody", "Pad"]], ["Breakdown", 49, ["Melody", "Pad"]],
+    ["Outro", 57, ["Drums", "Bass"]]
+  ];
+  function sectionAt(bar) {
+    var i = SONG.length - 1;
+    while (SONG[i][1] > bar) i--;
+    return i;
+  }
+  /* Schedule one sixteenth of the full song. pos counts from the start; out has one output per part. */
+  function arrangement(out, pos, t, len) {
+    var bar = Math.floor(pos / 16) + 1, q = pos % 16;
+    if (bar > 64) {
+      if (bar === 65 && q === 0) CHORDS[0].forEach(function (n) { tone(out.Pad, midi(n) + 12, t, len * 14, OWN.Pad); });
+      return;
+    }
+    var sec = SONG[sectionAt(bar)], live = {}, open = bar < 25 ? 0 : bar < 33 ? (pos - 384) / 128 : 1;
+    sec[2].forEach(function (p) { if (!(p === "Drums" && bar === 32)) live[p] = out[p]; });
+    songStep(live, pos, t, len, Object.assign({}, OWN, { Chords: Object.assign({}, OWN.Chords, { cutoff: 700 * Math.pow(4, open) }) }));
+    if (bar === 32) {
+      if (q === 0 || q === 4) DRUM.kick(out.Drums, t, 0.9);
+      if ([4, 8, 10, 12, 13, 14, 15].indexOf(q) >= 0) DRUM.clap(out.Drums, t, 0.45 + q / 40);
+    }
+    if (sec[0] === "Drop" && q % 4 === 3) DRUM.hat(out.Drums, t, 0.35);
+  }
+
+  DEMOS["track-song"] = function (root) {
+    var pos = 0, lit = -1, playing = false, buttons;
+    function light(i) {
+      lit = i;
+      Array.prototype.forEach.call(buttons.children, function (b, j) { b.setAttribute("aria-pressed", String(j === i)); });
+    }
+    var play = playButton(function (done) {
+      var s = begin(function () { playing = false; if (pos >= 1040) pos = 0; done(); }), out = {};
+      playing = true;
+      PARTS.concat("Pad").forEach(function (p) { out[p] = s.bus; });
+      loop(s, function () { return 120; }, 16, function (step, t, len) {
+        if (pos >= 1040) return; // 65 bars: the song is over
+        var i = sectionAt(Math.floor(pos / 16) + 1);
+        if (pos % 16 === 0 && i !== lit) visual(s, t, function () { light(i); });
+        arrangement(out, pos, t, len);
+        pos++;
+        if (pos === 1040) visual(s, t + 0.6, stopAll);
+      });
+    }, "Play the song");
+    root.appendChild(row([play]));
+    buttons = pick(SONG.map(function (x) { return [x[0] + " (bar " + x[1] + ")", x[1]]; }), function (bar) {
+      pos = (bar - 1) * 16; lit = sectionAt(bar);
+      if (!playing) play.click();
+    }, 0);
+    root.appendChild(buttons);
+  };
+
   DEMOS["mix-desk"] = function (root) {
     var start = { Drums: [-14, 0], Bass: [2, 0], Chords: [6, 0], Melody: [-16, 0] };
     var nodes = {}, vals = {}, faders = {};
