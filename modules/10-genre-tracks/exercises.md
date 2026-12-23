@@ -8,6 +8,8 @@ tracks. Save often.
 
 ## Exercise 1: Name that genre
 
+*Type: Follow along*
+
 1. Make one new project with a Drum Machine kit and a Polymer bass.
 2. Program the drum and bass patterns for house, synthwave and drum and bass from the lesson
    and module 03, each in its own clip. Set the tempo for each one before you play it.
@@ -20,6 +22,8 @@ tracks. Save often.
 
 ## Exercise 2: Same chords, three ways
 
+*Type: Experiment*
+
 1. Take the chords A minor, F, C and G, one per bar.
 2. Play them as a long pad, then as short off-beat stabs, then through the Arpeggiator.
 3. Listen to how the same notes feel calm, bouncy or driving.
@@ -30,6 +34,8 @@ tracks. Save often.
 
 ## Exercise 3: Call and response
 
+*Type: Follow along*
+
 1. In the synthwave project, write a new two-bar lead: bar 1 "asks" and ends on C, bar 2
    "answers" and ends on A.
 2. Copy it and change only the answer, so bars 3 and 4 end somewhere new.
@@ -39,6 +45,8 @@ tracks. Save often.
 - [ ] Someone listening could hum the question and the answer back to you.
 
 ## Exercise 4: Your own vocal chop kit
+
+*Type: Independent challenge*
 
 1. Record at least four different wordless sounds: "ooh", "ah", "mm" and a short click or
    breath.
@@ -53,6 +61,8 @@ tracks. Save often.
 
 ## Exercise 5: Genre flip
 
+*Type: Independent challenge*
+
 1. Open `Module 10 Lofi` and save a copy as `Module 10 Flip`.
 2. Turn it into house: raise the tempo to 124, swap the drums for four on the floor and move
    the bass to the off-beats. Keep the keys and the chops.
@@ -64,6 +74,8 @@ tracks. Save often.
 - [ ] You can explain which three changes made the biggest difference.
 
 ## Exercise 6: One rhythm, three hooks
+
+*Type: Experiment*
 
 1. Over your own four chords, write a one-bar rhythm on a single note.
 2. Copy it to four bars and turn it into a hook, using the three rules from section 5e.
@@ -77,6 +89,8 @@ tracks. Save often.
 
 ## Exercise 7: The second track
 
+*Type: Independent challenge*
+
 1. Write another track with the steps in section 5. Pick a different mood from last time.
 2. Do not look at any of my examples.
 3. Export it, even if you are not happy with it.
@@ -88,7 +102,15 @@ tracks. Save often.
 
 ## Challenge (optional)
 
+*Type: Independent challenge*
+
 Pick a genre that is not in this module, such as trap, drum and bass or reggaeton. Use the
 drum chart from module 03 and the bass and lead patterns from this lesson to build a 32-bar
 instrumental track. Write down your five genre answers (tempo, drums, bass, chords and
 melody, typical sounds) before you start.
+
+**Done when:**
+
+- [ ] I wrote down five genre answers before I started.
+- [ ] The track is 32 bars long and stays within 8 tracks.
+- [ ] Someone else can name the genre, or get close.
