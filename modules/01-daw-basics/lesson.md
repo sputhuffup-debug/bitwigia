@@ -1,12 +1,13 @@
 ---
 id: 01-daw-basics
 title: Finding Your Way Around Bitwig
-duration_minutes: 50
-prerequisites: []
+duration_minutes: 65
+prerequisites: [00-absolute-zero]
 objectives:
   - Name the main areas of the Bitwig window
   - Create, name and delete a track
   - Play back and stop a project using the transport
+  - Play an instrument from your computer keyboard and drag in a sample
   - Save a project and open it again
 bitwig_version: "5.2.7"
 edition: 8-Track
@@ -19,8 +20,8 @@ edition: 8-Track
 
 Every song you make in this course starts in the same window. If you know where things
 live, you can spend your energy on music instead of hunting for buttons. This lesson is a
-guided tour. You will not make music yet, but by the end you will move around Bitwig with
-confidence.
+guided tour of the program you already made a loop in. By the end you will move around Bitwig
+with confidence, and you will have played it like an instrument.
 
 ## Concepts
 
@@ -43,7 +44,8 @@ such as recordings, goes into that folder too.
 A **track** is a lane that holds one part of your song, such as the drums or the bass.
 Tracks are stacked on top of each other, so all the parts can play at the same time.
 
-There are two kinds of track you will use most:
+There are two kinds of track you will use most. They match the two kinds of material from
+module 00: **MIDI** (instructions) and **audio** (the sound itself).
 
 - An **instrument track** plays notes through a virtual instrument. A note here is an
   instruction such as "play this pitch, now, for this long". The track turns it into sound.
@@ -83,6 +85,12 @@ whole window with every area outlined. The pictures below show one area at a tim
 
     ![The track headers outlined on the left of the Arranger](images/12-area-tracks.png)
 
+    Up close, the buttons are *arm* (get ready to record), *solo* (hear only this track) and
+    *mute* (silence this track). The thin strip on the right is the meter. It moves when the
+    track makes sound.
+
+    ![One track header up close: arm, solo, mute, volume and meter](images/14-track-header.png)
+
 - The **Clip Launcher** is a grid of slots where you can start clips in any order. It is
   useful for trying out ideas. You can show it next to the Arranger. You will use it
   properly in module 06.
@@ -115,10 +123,31 @@ and hide the panels.
 
 ![The footer outlined along the bottom edge](images/12-area-footer.png)
 
+### A tour of a finished song
+
+An empty window is hard to understand, so here is a full one. Each track is one part of the
+song, and you can read the whole story from left to right.
+
+![A finished song, with the drums, bass, chords and melody outlined](../00-absolute-zero/images/01-song-tour.png)
+
+- *Drums* (yellow) hold a Drum Machine. The tiny marks inside each block are drum hits.
+- *Bass* (red) plays one low note at a time, so its marks sit in a single line.
+- *Chords* (green) play several notes at once. You can see them stacked as thick bars.
+- *Lead* (purple) is the melody. It waits until bar 33, so its entry feels special.
+- The blue line under the chords is a knob moving by itself. You will draw one in module 06.
+
+*Look for the gaps.* The drums and bass disappear at bar 49. A silent part is a choice, and
+often a good one.
+
 ### Time: tempo, bars and beats
 
 The **tempo** is the speed of the music. It is measured in **BPM** (beats per minute). A
 higher number is faster.
+
+Hear the difference between a plain pulse, beats grouped into bars, and beats split into
+smaller steps:
+
+:demo-count:
 
 A **beat** is one steady pulse, the thing you tap your foot to. A **bar** (also called a
 measure) is a small group of beats, usually four. Bitwig numbers the bars along the top of
@@ -141,9 +170,9 @@ The **metronome** is a click that sounds on every beat. It helps you hear the te
 
 ## Walkthrough
 
-**What you will build:** an empty project with one named track, a tempo you chose and a saved
-file you can reopen. No music yet: this is about getting comfortable enough that the window
-stops feeling like an aeroplane cockpit.
+**What you will build:** a project with a named track, a tempo you chose, an instrument you can
+play from your computer keyboard and one sample. Most of it is about getting comfortable, so
+the window stops feeling like an aeroplane cockpit.
 
 Take it slowly. Every later module assumes you can find these panels without thinking, so it
 is worth doing this tour twice if the first time feels shaky.
@@ -307,7 +336,39 @@ on every beat. That gut feeling is what you will use to pick tempos later.
     - *Undo spree.* Make five changes, then press Ctrl+Z five times. Nothing you do here is
       permanent.
 
-### 8. Save and reopen
+### 8. Play something
+
+Before you save, put some sound in here. First you *play notes* into an instrument (MIDI).
+Then you drop in a *recording* (audio). Feel how different they are.
+
+**Play an instrument:**
+
+1. Add an instrument track with **Ctrl+T**. Rename it `Keys`.
+2. Click :bw-add-device: in the Device panel and type `Polymer`. In the list on the left,
+   click **Electric Piano**. Pick a preset and press **Enter**.
+3. Press **Caps Lock**. Your computer keyboard is now a piano. The keys **A S D F G H J K**
+   are the white keys.
+4. It starts very low. Press **X** twice to go two octaves up. (**Z** goes down.)
+5. Play. Try **A**, **D** and **G** together. Then try only **H**, **G**, **D** and **S**, in
+   any order.
+6. Press **Caps Lock** again when you finish. While it is on, most shortcuts do not work.
+
+**Drop in a sample:**
+
+1. Show the Browser with :bw-browser-panel:. Type `kick` in its search box.
+2. Click a result to hear it. Click a few.
+3. Drag one onto the audio track's row in the Arranger. An audio clip appears, with the shape
+   of the sound drawn inside it.
+
+![A kick sample dropped on the audio track](images/15-sample-on-track.png)
+
+*You should notice:* the keys track changes its sound if you pick another preset. The kick
+sample does not. It is a recording, so it is always that kick.
+
+*If the keys are silent:* click the `Keys` track's name to select it, and check that Caps Lock
+is on. Still nothing? See [troubleshooting](../../pages/troubleshooting.md).
+
+### 9. Save and reopen
 
 Bitwig does not save for you. Saving often, and checking you can reopen your work, is the
 habit that saves you from losing an evening of ideas.
@@ -342,7 +403,7 @@ to your course track, so nothing you learn stays a one-off.
 **The song's starting choices** are made for you, so you can focus on learning:
 
 - *Tempo:* 120 BPM. Fast enough to move, slow enough to hear every hit.
-- *Key:* A minor. Slightly moody, and it uses only the white keys. Module 04 explains keys.
+- *Key:* A minor. Slightly moody, and it is easy to find on the keyboard. Module 04 explains keys.
 - *Shape:* a four-bar loop first, then a full song in module 06.
 
 | Module | What it adds to your course track |
