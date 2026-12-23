@@ -29,6 +29,8 @@ MODULES_DIR = ROOT / "modules"
 MODULE_ID = r"^\d{2}-[a-z0-9]+(-[a-z0-9]+)*$"
 STATUSES = ["planned", "draft", "review", "done"]
 LESSON_SECTIONS = ["Why this matters", "Concepts", "Walkthrough", "Common mistakes", "Recap"]
+# Optional sections: name -> the required section it must follow directly.
+OPTIONAL_SECTIONS = {"Course track": "Walkthrough"}
 DEFAULT_VERSION = "5.2.7"
 DEFAULT_EDITION = "8-Track"
 
@@ -354,13 +356,17 @@ def check_lesson(mod: dict, course, glossary: dict[str, str], report: Report):
 
     # Section order
     secs = sections(body)
-    found = [h for h in secs if h in LESSON_SECTIONS]
+    expected = list(LESSON_SECTIONS)
+    for opt, after in OPTIONAL_SECTIONS.items():
+        if opt in secs:
+            expected.insert(expected.index(after) + 1, opt)
+    found = [h for h in secs if h in expected]
     missing = [s for s in LESSON_SECTIONS if s not in secs]
     if missing:
         report.error(where, f"missing sections: {', '.join(missing)}")
-    elif found != LESSON_SECTIONS:
-        report.error(where, f"sections must be in this order: {', '.join(LESSON_SECTIONS)}")
-    extra = [h for h in secs if h not in LESSON_SECTIONS]
+    elif found != expected:
+        report.error(where, f"sections must be in this order: {', '.join(expected)}")
+    extra = [h for h in secs if h not in expected]
     if extra:
         report.error(where, f"unexpected H2 sections (use ### inside a section): {', '.join(extra)}")
 
@@ -374,6 +380,13 @@ def check_lesson(mod: dict, course, glossary: dict[str, str], report: Report):
         for term in BOLD.findall(strip_comments(secs["Concepts"])):
             if term.lower() not in glossary:
                 report.error(where, f"term '{term}' is bold in Concepts but not in glossary.yml")
+
+    if "Course track" in secs:
+        track = strip_comments(secs["Course track"])
+        if not re.search(r"^\s*[?!]{3}\+? \w+ \"Catch-up", track, re.M):
+            report.error(where, "Course track needs a '??? note \"Catch-up ...\"' box")
+        if "save as" not in track.lower():
+            report.error(where, "Course track should end by saving a new version with Save As")
 
     if "Recap" in secs:
         bullets = re.findall(r"^\s*[-*] +", strip_comments(secs["Recap"]), re.M)
