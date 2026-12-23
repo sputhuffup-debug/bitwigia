@@ -1,6 +1,6 @@
 # Screenshot to-do
 
-Everything that still needs Bitwig itself: **9 screenshots, 7 quick checks and 9 project files**.
+Everything that still needs Bitwig itself: **10 screenshots, 7 quick checks and 10 project files**.
 Do them in this order and you open each project only once.
 
 The lessons already work without these. The site shows a dashed "Screenshot coming" box in each
@@ -73,6 +73,9 @@ Build the Course track sections in order, saving each version. Take each shot be
     - *Set up:* `My Track v07`, seven tracks. Vocal Chop track selected so Sampler shows.
     - *Frame:* full window, bars 1 to 65 filling the Arranger.
 - [ ] **Check G:** does the Knife (**5**) cut an audio clip in the *Arranger* into separate clips?
+- [ ] **Shot 10:** `modules/08-effects-and-modulation/images/13-course-track-fx.png`
+    - *Set up:* `My Track v08`, drop playing, Melody track selected so Polymer, its LFO and Delay+ show.
+    - *Frame:* full window.
 
 ## Round 6: two leftover checks
 
@@ -96,6 +99,7 @@ own sounds, and none of your own recordings or private files.
 - [ ] `My Track v06` → `modules/06-clips-and-arranging/projects/My Track v06.zip`
 - [ ] `My Track v07` → `modules/07-audio-and-sampling/projects/My Track v07.zip` (use a Bitwig vocal
       sample instead of your own voice)
+- [ ] `My Track v08` → `modules/08-effects-and-modulation/projects/My Track v08.zip`
 - [ ] `Module 06 Song` → `modules/06-clips-and-arranging/projects/Module 06 Song.zip`
 
 ## When a shot is done

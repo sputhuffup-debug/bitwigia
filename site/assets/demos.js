@@ -916,27 +916,41 @@
       n.connect(f); f.connect(g); g.connect(out.Candy); n.start(t); n.stop(t + len * 16);
     }
   }
-  DEMOS["track-chop"] = function (root) {
-    var places = [["Verse (bars 17 to 24)", 17, 8], ["Into the drop (bars 31 to 34)", 31, 4], ["Breakdown (bars 49 to 52)", 49, 4]];
-    var place = places[0], on = { Chop: true, Candy: true }, gains = {};
+  /* Loop a few bars of the finished song. places: [[label, first bar, bars], ...].
+   * connect(session) returns { out: one output per part, step: optional fn(bar, sixteenth, time, len) }. */
+  function songPlayer(root, places, connect) {
+    var place = places[0];
     root.appendChild(playButton(function (done) {
-      var s = begin(done), out = {}, pos = 0, was = null;
-      PARTS.concat("Pad").forEach(function (p) { out[p] = s.bus; });
-      ["Chop", "Candy"].forEach(function (p) { gains[p] = gainNode(on[p] ? 1 : 0); gains[p].connect(s.bus); out[p] = gains[p]; });
+      var s = begin(done), wires = connect(s), pos = 0, was = null;
       loop(s, function () { return 120; }, 16, function (step, t, len) {
         if (was !== place) { was = place; pos = 0; }
         var at = (place[1] - 1) * 16 + pos;
-        arrangement(out, at, t, len); extras(out, at, t, len);
+        if (wires.step) wires.step(Math.floor(at / 16) + 1, at % 16, t, len);
+        arrangement(wires.out, at, t, len);
+        extras(wires.out, at, t, len);
         pos = (pos + 1) % (place[2] * 16);
       });
     }));
-    root.appendChild(pick(places.map(function (p) { return [p[0], p]; }), function (p) { place = p; }, 0));
-    root.appendChild(row([["Vocal chop", "Chop"], ["Ear candy", "Candy"]].map(function (x) {
-      return toggle(x[0], true, function (v) {
-        on[x[1]] = v;
-        if (gains[x[1]]) gains[x[1]].gain.setTargetAtTime(v ? 1 : 0, ctx.currentTime, 0.02);
-      });
+    if (places.length > 1) root.appendChild(pick(places.map(function (p) { return [p[0], p]; }), function (p) { place = p; }, 0));
+  }
+  /* A row of on/off switches: onSwitch(key, on). items: [[label, key], ...] */
+  function switches(root, items, on, onSwitch) {
+    root.appendChild(row(items.map(function (x) {
+      return toggle(x[0], on[x[1]], function (v) { on[x[1]] = v; onSwitch(x[1], v); });
     })));
+  }
+  var TRACKS = PARTS.concat("Pad", "Chop", "Candy");
+  function glideTo(node, v) { if (node) node.gain.setTargetAtTime(v, ctx.currentTime, 0.02); }
+
+  DEMOS["track-chop"] = function (root) {
+    var on = { Chop: true, Candy: true }, gains = {};
+    songPlayer(root, [["Verse (bars 17 to 24)", 17, 8], ["Into the drop (bars 31 to 34)", 31, 4], ["Breakdown (bars 49 to 52)", 49, 4]], function (s) {
+      var out = {};
+      TRACKS.forEach(function (p) { out[p] = s.bus; });
+      ["Chop", "Candy"].forEach(function (p) { gains[p] = gainNode(on[p] ? 1 : 0); gains[p].connect(s.bus); out[p] = gains[p]; });
+      return { out: out };
+    });
+    switches(root, [["Vocal chop", "Chop"], ["Ear candy", "Candy"]], on, function (k, v) { glideTo(gains[k], v ? 1 : 0); });
   };
 
   DEMOS["fades"] = function (root) {
@@ -1037,6 +1051,30 @@
     root.appendChild(row([play, power]));
     root.appendChild(kind);
     describe();
+  };
+
+  DEMOS["track-fx"] = function (root) {
+    var on = { grit: false, echo: false, room: false, pump: false }, wet = {}, dry = null;
+    songPlayer(root, [["Drop", 33, 8], ["Verse with the voice", 17, 8], ["Breakdown", 49, 8]], function (s) {
+      var out = {}, duck = gainNode(1), room = EFFECTS.reverb[3](), echo = EFFECTS.delay[3](), grit = EFFECTS.distortion[3]();
+      TRACKS.forEach(function (p) { out[p] = gainNode(1); if (p !== "Pad" && p !== "Bass") out[p].connect(s.bus); });
+      Object.keys(on).forEach(function (k) { wet[k] = gainNode(on[k] ? 1 : 0); wet[k].connect(s.bus); });
+      out.Melody.connect(echo.in); echo.out.connect(wet.echo);
+      dry = gainNode(on.grit ? 0.3 : 1); out.Bass.connect(dry); dry.connect(s.bus);
+      out.Bass.connect(grit.in); grit.out.connect(wet.grit);
+      out.Pad.connect(duck); duck.connect(s.bus); duck.connect(room.in); out.Chop.connect(room.in); room.out.connect(wet.room);
+      return { out: out, step: function (bar, q, t, len) {
+        // The kick pushes the pad down, but only where the drums play.
+        var drums = SONG[sectionAt(bar)][2].indexOf("Drums") >= 0 && !(bar === 32 && q > 4);
+        if (q % 4) return;
+        if (on.pump && drums) { duck.gain.setValueAtTime(0.08, t); duck.gain.linearRampToValueAtTime(1, t + len * 3.4); }
+        else duck.gain.setValueAtTime(1, t);
+      } };
+    });
+    switches(root, [["Warm bass", "grit"], ["Melody echo", "echo"], ["Shared room", "room"], ["Pad pump", "pump"]], on, function (k, v) {
+      glideTo(wet[k], v ? 1 : 0);
+      if (k === "grit") glideTo(dry, v ? 0.3 : 1);
+    });
   };
 
   /* ---------------- Start ---------------- */

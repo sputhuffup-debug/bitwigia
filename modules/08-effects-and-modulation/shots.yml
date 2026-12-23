@@ -57,3 +57,9 @@ shots:
       amount is set (it settles the VERIFY marker in step 7).
     frame: Crop to the Tool device with its modulator column open
     annotate: Outline the modulator's source menu and the ring around Gain
+  - file: 13-course-track-fx.png
+    status: todo
+    setup: >
+      "My Track v08", drop playing. Melody track selected, so the Device panel shows Polymer
+      with its LFO and Delay+ after it.
+    frame: Full Bitwig window
