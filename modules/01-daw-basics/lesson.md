@@ -356,9 +356,11 @@ Then you drop in a *recording* (audio). Feel how different they are.
 **Drop in a sample:**
 
 1. Show the Browser with :bw-browser-panel:. Type `kick` in its search box.
-2. Click a result to hear it. Click a few.
-3. Drag one onto the audio track's row in the Arranger. An audio clip appears, with the shape
-   of the sound drawn inside it.
+2. The first results are presets, not recordings. Click **File Kind** under the search box and
+   pick **Samples**. Now the list holds only recorded sounds.
+3. Click a result to hear it. Click a few.
+4. Drag one onto the audio track's row in the Arranger. An audio clip appears, with the shape
+   of the sound drawn inside it. The track takes the sample's name. Rename it if you like.
 
 ![A kick sample dropped on the audio track](images/15-sample-on-track.png)
 

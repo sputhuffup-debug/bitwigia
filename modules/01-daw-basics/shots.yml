@@ -141,7 +141,7 @@ shots:
     frame: One track header, enlarged
     annotate: Outline and label Arm, Solo, Mute, Volume and Meter
   - file: 15-sample-on-track.png
-    status: todo
+    status: captured
     setup: >
       The "Module 01 Tour" project after step 8: tracks Drums, Keys (Polymer, Electric Piano
       preset) and an audio track with one kick sample dragged to bar 1. Browser open on the
