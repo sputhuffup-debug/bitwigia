@@ -174,7 +174,9 @@ clicking.
 2. Press **5** for :bw-knife-tool:. Click at the start of each sound to cut it into pieces.
    Press **1** for :bw-pointer: when you are done.
 3. Select all the events, right-click and choose **Auto-Fade** (**Ctrl+F**). Bitwig adds a
-   short fade to each edge. **Reset Fades** (**Ctrl+Alt+F**) removes them.
+   short fade to each edge. **Reset Fades** (**Ctrl+Alt+F**) removes them. The **Create
+   auto-fades** box at the bottom left of the editor is ticked from the start, so new cuts may
+   already have tiny fades.
 4. Drag events left and right to rearrange them. Delete the ones you do not like.
 
 ![One recording cut into pieces, with a short fade on every edge](images/04-cut-and-fade.png)
@@ -278,8 +280,10 @@ between sections are where a small surprise does the most good.
 
 *Nothing plays this far along,* so the microphone hears only you.
 
-*No microphone?* Search the Browser for `vocal`, `noise` and `perc`, and drag one of each to bar 70
-instead.
+*No microphone?* Search the Browser for `choir` or `vox`, then `noise` and `perc`, and drag one
+of each to bar 70 instead. Set **File Kind** to **Samples** first, so presets stay out of the
+list. A noise that grows louder, such as *WA FX2 Noisetools Buildit*, makes a ready-made
+"shhhh".
 
 ### Cut them clean
 
@@ -287,8 +291,8 @@ This time you cut the clip in the *Arranger*, not in the Detail Editor. Each sou
 clip, so you can move it anywhere in the song.
 
 1. Zoom in on the recording. Press **5** for :bw-knife-tool: and click the clip just before and just
-   after each of the three sounds. Press **1** when you are done.
-   <!-- VERIFY: the Knife tool splits an audio clip in the Arranger into separate clips -->
+   after each of the three sounds. Each click splits the clip in two. Press **1** when you are
+   done.
 2. Click each quiet piece in between and press **Delete**.
 3. Double-click each clip that is left to open it in :bw-detail-editor:. Press **Ctrl+A**, then
    **Ctrl+F** to add short fades.
@@ -335,7 +339,8 @@ Now go back to the `Ear Candy` track.
 2. **The splash.** Search the Browser for `crash`. Drag one cymbal to bar 9 and another to bar 33.
    No crash in the list? Try `cymbal`.
 3. **The tap.** Put your tap on beat 4 of bars 49, 51, 53 and 55. The breakdown has no drums, so one
-   small knock keeps time.
+   small knock keeps time. A dropped clip can land one beat late, so click each tap and check
+   **Position** in the Inspector: `49.4.1.00` is beat 4 of bar 49. Double-click it to type.
 4. Play from bar 29. If a sound jumps out, click it and lower its **Gain** in the Inspector.
 5. Delete everything still sitting after bar 66, or it will end up in your export.
 

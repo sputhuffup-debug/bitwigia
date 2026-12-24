@@ -15,7 +15,7 @@ shots:
     frame: Crop to the Device panel with the Sampler
     annotate: Highlight the sample name, ROOT C3 and Repitch
   - file: 03-recording.png
-    status: todo
+    status: captured
     setup: >
       One audio track, selected and armed, with a short recording on it (three or four claps
       or taps, or drag in a percussion loop if there is no mic). Inspector open so the
@@ -23,7 +23,7 @@ shots:
     frame: Full Bitwig window, zoomed so the recording fills most of the Arranger
     annotate: Outline the input in the Inspector and the red arm button in the track header
   - file: 04-cut-and-fade.png
-    status: todo
+    status: captured
     setup: >
       The same recording open in the Detail Editor, cut before each hit with the Knife tool
       (key 5), all events selected and Auto-Fade applied (Ctrl+F). Zoom in until the fades
@@ -31,7 +31,7 @@ shots:
     frame: Crop to the Detail Editor
     annotate: Point out one cut and one fade
   - file: 05-course-track-audio.png
-    status: todo
+    status: captured
     setup: >
       "My Track v07": seven tracks over 65 bars. Vocal Chop clips at bars 17 and 57, Ear Candy
       with crashes at 9 and 33, a "shhhh" ending at 33 and four taps in the breakdown. Vocal
