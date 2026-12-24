@@ -132,7 +132,9 @@ adjusts the paths. Lessons link here with `../../pages/NAME.md`.
 ### Checkpoint projects (`projects/`)
 
 Put `.zip` or `.bwproject` files in a module's `projects/` folder and the lesson page offers them
-as downloads. Check that they hold no personal samples or file paths.
+as downloads. Check that they hold no personal samples or file paths. Bitwig also writes the
+account e-mail and the user folder into every `.bwproject`, so save course projects from a
+login that is used only for the course.
 
 ### Reusing screenshots
 
