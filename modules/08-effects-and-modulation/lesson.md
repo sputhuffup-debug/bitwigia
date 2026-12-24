@@ -233,8 +233,8 @@ feel far away. A mix needs both, so the near parts stand out against the far one
 2. On Delay+, click a value in the **Beats of delay** grid to choose how far apart the echoes
    are. Lower its **Mix**.
 3. Now try a shared reverb: put a Reverb on the **FX 1** track at full Mix. On the drum
-   track, open :bw-inspector: and turn up its **Sends** knob for FX 1. The drums join the same
-   room.
+   track, open :bw-inspector: and turn up its **Sends** knob for FX 1 (the track may now be
+   called `Reverb`, after its device). The drums join the same room.
 
 ![Reverb: Room and Hall at the top left, reverb time on the big knob, Mix at the bottom right](images/10-reverb.png)
 
@@ -291,10 +291,12 @@ and you get the famous pumping sound of house and EDM.
    **Width**. Click the modulator toggle at the bottom of Tool's left edge, then the **+** in
    a slot, and add an **Audio Sidechain** modulator.
 2. Click the menu at the top of the modulator (it says **Device Input**). Under **TRACKS**,
-   pick the drum track, so the kick drives it.
+   point at the drum track and pick **Drums (POST)** from the small menu that opens, so the
+   kick drives it.
 3. Map the modulator to Tool's **Gain** with a negative amount, so the kick turns the bass
-   down.
-   <!-- VERIFY: how to set a negative modulation amount (drag the knob down while mapping?) -->
+   down. Click the arrow at the bottom of the modulator, then drag the **Gain** knob
+   *downwards*: dragging down gives a negative amount. Click the arrow again to finish. The
+   Inspector lists the mapping with a number such as `-20.9`, and you can type a new one there.
 4. Play: the bass ducks on every kick and swells back. Adjust the amount to taste.
 
 ![Tool on the bass track, with an Audio Sidechain modulator listening to the drums](images/12-sidechain.png)
@@ -349,7 +351,8 @@ out.*
 ### Snap for the drums
 
 1. On `Drums`, add **Compressor** after the Drum Machine.
-2. Set **Ratio** to about 4:1 and turn **Attack** up a little.
+2. Set **Ratio** to about 4:1 and turn **Attack** up a little. *Typing it?* Hold **Ctrl**, click
+   the knob and type `4.00:1`. A bare `4` sets the ratio to infinity.
 3. Lower **Thresh** until the meter dips by a few decibels on each kick.
 4. Turn on **Makeup** and compare it off and on.
 
@@ -387,7 +390,9 @@ Instead of two reverbs, use one and send both parts to it. They will sound as if
 same place.
 
 1. On the **FX 1** track, add **Reverb**. Choose **Hall** and turn its **Mix** all the way up.
-2. Click the `Pad` header. In :bw-inspector:, turn up its **Sends** knob for FX 1 to about halfway.
+   The FX track now takes the device's name, so it is called `Reverb` from here on.
+2. Click the `Pad` header. In :bw-inspector:, turn up its **Sends** knob for the reverb track to
+   about halfway.
 3. Do the same on `Vocal Chop`, but a little less.
 4. Leave the drums and bass dry, so they stay close and strong.
 

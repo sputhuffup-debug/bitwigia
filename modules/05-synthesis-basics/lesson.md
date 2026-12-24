@@ -402,12 +402,17 @@ This bass has one job: a short, round push between the kicks.
 
     | Section | Setting | What it does to the sound |
     |---|---|---|
-    | Oscillator | **Sawtooth** | Gives the filter plenty to carve |
+    | Oscillator | **Sawtooth** (click the name **Union** to change it) | Gives the filter plenty to carve |
     | Sub | Up to about halfway | Adds weight underneath |
     | Filter cutoff | About a quarter of the way up | Rounds it off and keeps it dark |
     | Amp ADSR | **A** 0, **D** short, **S** about half, **R** short | Starts at once and gets out of the way |
 
 ![Polymer's sections, left to right: work through them in this order](images/01-polymer-sections.png)
+
+*Exact values, if you want them:* hold **Ctrl** and click a knob to type a value. The envelope
+times are in seconds, so type the unit: `150 ms`, not `150`. Typing a bare `150` asks for 150
+seconds and the knob jumps to its maximum. For this bass, try cutoff `200 Hz`, D `150 ms`, S
+`50 %` and R `60 ms`.
 
 *Listen for:* "boom, *bup*, boom, *bup*". The bass should stop before the next kick arrives. If
 the notes smear together, turn **R** down.
@@ -423,7 +428,8 @@ The melody needs a sound that steps forward, then leaves a gap. That is a pluck.
    for the bass.
 2. Set the oscillator to **Sawtooth** and the cutoff to about halfway.
 3. In the amp **ADSR**, set **A** to 0, **D** short, **S** to 0 and **R** short.
-4. Turn up the filter envelope's *Cutoff Modulation Amount* a little. Each note now starts
+4. Turn up the filter envelope's *Cutoff Modulation Amount* a little. It is the lowest of the
+   three small knobs left of the big cutoff knob, and it already starts a little way up. Each note now starts
    bright and closes quickly, like a plucked string.
 
 *Listen for:* the long notes at the end of each phrase now fade by themselves. That is fine. The

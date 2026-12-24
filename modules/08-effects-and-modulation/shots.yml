@@ -49,17 +49,18 @@ shots:
     frame: The bottom of the Inspector, enlarged
     annotate: Outline the Sends knob for FX 1
   - file: 12-sidechain.png
-    status: todo
+    status: captured
     setup: >
-      A bass track with a Tool device after the instrument. Audio Sidechain modulator added
-      to Tool, its source set to the Drums track, mapped to Gain with a negative amount so
-      the modulation ring shows on the Gain knob. While there, note exactly how the negative
-      amount is set (it settles the VERIFY marker in step 7).
+      Captured from "My Track v08": Tool after the pad instrument, with an Audio Sidechain
+      modulator added to Tool, its source set to Drums (POST) and mapped to Gain with a
+      negative amount (-20.9). The track name is not in the crop, so it also serves the bass
+      example in step 7. The modulation ring only shows while the modulator is hovered.
     frame: Crop to the Tool device with its modulator column open
     annotate: Outline the modulator's source menu and the ring around Gain
   - file: 13-course-track-fx.png
-    status: todo
+    status: captured
     setup: >
-      "My Track v08", drop playing. Melody track selected, so the Device panel shows Polymer
-      with its LFO and Delay+ after it.
+      "My Track v08". Pad track selected, so the Device panel shows the pad's Polymer and the
+      Tool with its Audio Sidechain modulator. A Melody view (Polymer, LFO, Delay+) would
+      also work.
     frame: Full Bitwig window
