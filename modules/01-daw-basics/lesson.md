@@ -244,7 +244,9 @@ one. Instrument tracks play notes; you will fill this one with a drum kit in mod
    **track header**.
 
 You can also right-click the empty space below the track headers and choose
-**Add Instrument Track** from the menu that appears.
+**Add Instrument Track** from the menu that appears. Or click :bw-add-track:, the small plus
+just below the last track header.
+<!-- VERIFY: the + below the last track header offers Add Instrument Track (icon captured, menu not checked) -->
 
 ![The menu for adding a track](images/03-add-track-menu.png)
 
@@ -280,7 +282,8 @@ keep room for the parts that matter.
 3. Press **Delete** or **Backspace**. You can also right-click the header and click the
    **DELETE** button in the row of icons at the top of the menu.
 4. Made a mistake? Click :bw-undo:, the curved arrow just right of the **Edit**
-   button at the top of the window. Or press **Ctrl+Z**. To redo, press **Ctrl+Shift+Z**.
+   button at the top of the window. Or press **Ctrl+Z**. To redo, click :bw-redo: just right of
+   it, or press **Ctrl+Shift+Z**.
    <!-- VERIFY: macOS equivalents of Ctrl+Z / Ctrl+Shift+Z (only checked on Windows) -->
 
 *Try it:* delete the track, undo, redo. Undo is your safety net for everything in this

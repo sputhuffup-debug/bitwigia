@@ -2,7 +2,7 @@
 id: 10-genre-tracks
 title: Building Tracks in Three Genres
 duration_minutes: 240
-prerequisites: [01-daw-basics, 02-sound-fundamentals, 03-rhythm-and-drums]
+prerequisites: [04-notes-scales-chords, 05-synthesis-basics, 06-clips-and-arranging, 07-audio-and-sampling, 08-effects-and-modulation, 09-mixing-and-export]
 objectives:
   - Describe the tempo, drums, bass and lead parts that define a genre
   - Recognise common bass and lead patterns in different genres
@@ -23,10 +23,10 @@ edition: 8-Track
 
 ## Why this matters
 
-Up to now you have learned one skill at a time, and this module puts them together. You will
-build three short instrumental tracks from an empty project, each in a different genre. Along
-the way you will learn what makes a genre sound like itself. Then you will put the recipes
-away and write a track of your own.
+In modules 01 to 09 you built one song, My Track, one skill at a time. Now you take those
+skills into three new genres and build a short instrumental track in each, from an empty
+project. Along the way you will learn what makes a genre sound like itself. Then you will put
+the recipes away and write a track of your own.
 
 ## Concepts
 
@@ -43,7 +43,16 @@ genres with the same five questions:
 | What plays the chords and melody? | Short piano or synth stabs |
 | What sounds are typical? | Bright, punchy, a little roomy |
 
-You learned the drum side of this in module 03. This module adds the bass and the lead.
+You learned the drums in module 03, and the bass, chords and melody in modules 04 and 05.
+This module shows how each genre changes them.
+
+!!! flavor "What makes a genre feel like itself"
+    - *House* feels bright and bouncy: open hats on the off-beat, bass between the kicks.
+    - *Lo-fi* feels warm and lazy: slow tempo, swung drums, muffled keys, a little dust.
+    - *Synthwave* feels big and nostalgic: roomy snares, octave basses, wide pads.
+
+    Change one of those ingredients and the genre starts to drift. That is how new styles
+    are born.
 
 ### Bass
 
@@ -87,15 +96,8 @@ oldest tricks in music.
 
 A **vocal chop** is a tiny slice of a recorded voice, used like an instrument. You record a
 syllable such as "ooh" or "ah", cut it into short pieces, and play the pieces back at new
-pitches and rhythms. Chops add a human sound without any lyrics.
-
-!!! flavor "What makes a genre feel like itself"
-    - *House* feels bright and bouncy: open hats on the off-beat, bass between the kicks.
-    - *Lo-fi* feels warm and lazy: slow tempo, swung drums, muffled keys, a little dust.
-    - *Synthwave* feels big and nostalgic: roomy snares, octave basses, wide pads.
-
-    Change one of those ingredients and the genre starts to drift. That is how new styles
-    are born.
+pitches and rhythms. Chops add a human sound without any lyrics. You made one for My Track in
+module 07; here you make a new set for the house track.
 
 In Bitwig you play chops with **Sampler**, an instrument that plays back a piece of audio. A
 key in the middle of the keyboard plays the sound at its original pitch. Higher keys play it
@@ -310,7 +312,8 @@ not fix it.
     sitting. One track is a great evening. Stop at any checkpoint, save, and come back.
 
 All three tracks are in A minor and use only the white keys, so it is hard to play a wrong
-note.
+note. That is the same key as My Track, so the notes will look familiar. What changes is the
+tempo, the beat and the sounds.
 
 ### Five moves you will use in every track
 
@@ -873,8 +876,9 @@ instrument that sounds like a voice but plays like a synth, which is why chops a
 house and lo-fi.
 
 You need a microphone for this section. A headset or laptop microphone is fine. If you have
-none, use one of Bitwig's **Vocal Drum-Percussion** samples instead: search for `vocal` in the
-Browser, and in section 4c drag that sample in instead of your own recording.
+none, use a sample instead, as in module 07: search the Browser for `vox` or `choir` with
+**File Kind** set to **Samples**. Bitwig's *Vocal Drum-Percussion* samples work well too. In
+section 4c, drag that sample in instead of your own recording.
 
 Open `Module 10 House` first. You will add the chops there.
 

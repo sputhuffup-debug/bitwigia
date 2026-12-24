@@ -167,7 +167,7 @@ an hour in the Launcher before arranging anything. Both are fine. The steps are 
       if the loop is not perfect.
     - *Keep a reference track.* A finished song you love in the same style. Flip back to
       it to check your energy, length and sound.
-    - *Save versions.* Use Save As with a number (`My Track v2`, `v3`) before big
+    - *Save versions.* Use Save As with a number (`My Track v06`, `v07`) before big
       changes, so you can always go back.
     - *Finish, then improve.* A finished rough track teaches you more than a perfect loop.
 

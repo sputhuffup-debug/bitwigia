@@ -896,7 +896,6 @@ FIGURES = {
         "reverb-delay": fig_reverb_delay,
         "distortion": fig_distortion,
         "sidechain": fig_sidechain,
-        "lfo-wobble": fig_lfo,
     },
     "09-mixing-and-export": {
         "mix-stage": fig_mix_stage,

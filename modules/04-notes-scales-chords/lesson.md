@@ -107,7 +107,7 @@ mood. You never need to memorise it: the white keys from C or from A do the work
 
 The **pentatonic scale** keeps only five notes and drops the two that clash most easily. A
 minor pentatonic is A, C, D, E and G. It is almost impossible to play a wrong note with it,
-which makes it perfect for basslines, hooks and improvising.
+which makes it perfect for **basslines**, **hooks** and improvising.
 
 ![A minor pentatonic](figures/a-minor-pentatonic.svg)
 
@@ -283,7 +283,7 @@ tight and machine-like, part of the way keeps a human feel.
 How long a note lasts changes its feel as much as which note it is.
 
 - **Staccato** means short and detached. Short notes leave gaps, so the part bounces and
-  feels light. Think funky bass, plucked chords and house stabs.
+  feels light. Think funky bass, plucked chords and house **stabs**.
 - **Legato** means long and joined up. Each note runs into the next, so the part flows and
   feels smooth. Think pads, soulful chords and singing leads.
 

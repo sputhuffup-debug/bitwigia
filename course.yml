@@ -14,7 +14,7 @@ modules:
   - id: 00-absolute-zero
     title: Music Production From Absolute Zero
     outcome: Hear what a song is made of, and make your first loop
-    status: draft
+    status: review
   - id: 01-daw-basics
     title: Finding Your Way Around Bitwig
     outcome: Navigate Bitwig, create tracks, use the transport
@@ -22,39 +22,39 @@ modules:
   - id: 02-sound-fundamentals
     title: Sound and Audio Fundamentals
     outcome: Understand volume, frequency, pitch and stereo by ear
-    status: draft
+    status: review
   - id: 03-rhythm-and-drums
     title: Rhythm and Drums
     outcome: Program a drum pattern with the Drum Machine and piano roll
-    status: draft
+    status: review
   - id: 04-notes-scales-chords
     title: Notes, Scales and Chords
     outcome: Enough theory to write a bassline and chord progression
-    status: draft
+    status: review
   - id: 05-synthesis-basics
     title: Synthesis Basics
     outcome: Shape a sound with oscillator, filter and envelope
-    status: draft
+    status: review
   - id: 06-clips-and-arranging
     title: Clip Launcher and Arranging
     outcome: Sketch in clips, then arrange into a full song structure
-    status: draft
+    status: review
   - id: 07-audio-and-sampling
     title: Audio and Sampling
     outcome: Record or import audio, edit it, and use Sampler
-    status: draft
+    status: review
   - id: 08-effects-and-modulation
     title: Effects and Modulation
     outcome: Use EQ, compression, reverb, delay and Bitwig modulators
-    status: draft
+    status: review
   - id: 09-mixing-and-export
     title: Mixing and Export
     outcome: Balance a mix within 8 tracks and export a finished track
-    status: draft
+    status: review
   - id: 10-genre-tracks
     title: Building Tracks in Three Genres
     outcome: Build instrumental house, lo-fi and synthwave tracks from scratch, with vocal chops
-    status: draft
+    status: review
   - id: 11-moving-to-bitwig-6
     title: (Optional) Moving to Bitwig 6
     outcome: Automation Mode, automation clips, Clip Aliases, key signature
