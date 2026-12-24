@@ -8,7 +8,7 @@ shots:
     frame: The whole source image
     annotate: Outline and label the Drums, Bass, Chords and Melody rows
   - file: 02-first-loop.png
-    status: todo
+    status: captured
     setup: >
       The finished walkthrough loop, project "First Loop" at 110 BPM: a drum kit, an Electric
       Piano preset and a Synth Bass preset on three instrument tracks, each clip looped to

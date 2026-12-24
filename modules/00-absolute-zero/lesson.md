@@ -215,21 +215,27 @@ press **Ctrl+Z** to undo.
    cursor turns into a loop shape.
 3. Drag right to bar 5. The beat now repeats four times.
 
+*If it stops a hair past bar 5:* that is easy to miss. Click the clip, find **Length** in the
+Inspector on the left, double-click it and type `4.0.0.00`. Press **Enter**.
+
 ### 6. Add one chord
 
 You do not need to know what a chord is yet. Copy these three notes and listen.
 
-1. Press **Ctrl+T**. A new instrument track appears.
-2. Click :bw-add-device:, type `Polymer`, then click **Electric Piano** in the list on the
-   left. Pick any preset and press **Enter**.
+1. Click the drum track's name, then press **Ctrl+T**. A new instrument track appears below
+   it. *Nothing happens?* Ctrl+T needs a selected track, so click a track name first.
+2. If the Device panel at the bottom is empty or gone, press **D**. Click :bw-add-device:, type
+   `Polymer`, then click **Electric Piano** in the list on the left. Pick any preset and press
+   **Enter**.
 3. Double-click in the new track's row at bar 1. Double-click the clip that appears.
-4. The editor now shows a piano on its side. Low notes are at the bottom. Scroll until you see
+4. Every new clip starts on the **Adaptive** grid again. Set it to **1/16**, as in step 4.
+5. The editor now shows a piano on its side. Low notes are at the bottom. Scroll until you see
    **C3**.
-5. In the first column, double-click **A2**, **C3** and **E3**. Hover the piano keys to read
+6. In the first column, double-click **A2**, **C3** and **E3**. Hover the piano keys to read
    their names.
-6. Press **Ctrl+A** to select all three. Press **Ctrl+Right** 15 times. Each press makes them
+7. Press **Ctrl+A** to select all three. Press **Ctrl+Right** 15 times. Each press makes them
    a little longer, until they fill the bar.
-7. Drag the clip's **bottom** right corner to bar 5, as in step 5.
+8. Drag the clip's **bottom** right corner to bar 5, as in step 5.
 
 The first bar of this picture shows the same shape: three long notes, stacked.
 
@@ -239,9 +245,9 @@ The first bar of this picture shows the same shape: three long notes, stacked.
 
 ### 7. Add a bass
 
-1. Press **Ctrl+T** again. Click :bw-add-device:, type `Polymer`, click **Synth Bass** and pick
-   any preset. Press **Enter**.
-2. Double-click in the new row at bar 1, then double-click the clip.
+1. Click the chord track's name and press **Ctrl+T** again. Click :bw-add-device:, type
+   `Polymer`, click **Synth Bass** and pick any preset. Press **Enter**.
+2. Double-click in the new row at bar 1, then double-click the clip. Set the grid to **1/16**.
 3. Scroll down until you see **C1** and **C2**. Double-click **A1** in boxes 3, 7, 11 and 15.
 
     ![Four short bass notes, between the beats](../10-genre-tracks/images/06-bass-house.png)
@@ -252,7 +258,7 @@ The first bar of this picture shows the same shape: three long notes, stacked.
 
 1. Click :bw-stop: twice to go back to the start. Press **Space**.
 2. To hear it go round, click :bw-loop: in the transport at the top.
-   <!-- VERIFY: with a new project, Transport Loop repeats the default region (bars 1 and 2) -->
+   In a new project it repeats bars 1 and 2. That is enough to hear the beat go round.
 3. Press **Ctrl+S**. Name it `First Loop`.
 
 ![Your first loop: drums, one chord and a bass](images/02-first-loop.png)
