@@ -347,7 +347,8 @@ The melody waits until bar 33, so the drop has something new to give.
 You will use three moves again and again:
 
 - *Move a clip:* drag it by its middle.
-- *Repeat a clip:* drag its **bottom** right edge.
+- *Repeat a clip:* drag its **bottom** right edge. Do not type a longer **Length** in the
+  Inspector instead: the clips you drew in module 04 would play once and then go silent.
 - *Copy a clip:* click it, press **Ctrl+C**, click an empty spot on the same track, press
   **Ctrl+V**, then drag the copy into place.
 
@@ -417,10 +418,11 @@ Here is the same idea drawn with a snare, plus two hats:
 The chords start a little dark and get brighter through the build.
 
 1. On the Chords track, click :bw-automation-lanes:.
-2. Click the lane's name (*Mixer Volume*). Choose **Polymer > Modules**, then the filter, then
-   **Cutoff Frequency**.
-   <!-- VERIFY: the filter's name in this menu for the Cosy Sofa Keys preset (plain Polymer shows Low-pass MG) -->
-3. Double-click in the lane at bar 25, about a third of the way up.
+2. Click the lane's name. It may say *Mixer Volume*, or the last knob you turned. Choose
+   **Polymer > Modules > Sallen-Key > Cutoff/Center Frequency**. Sallen-Key is the filter that
+   Cosy Sofa Keys uses. A plain Polymer shows **Low-pass MG** in its place.
+3. Double-click in the lane at bar 25, about a third of the way up. *No point appears?*
+   Double-click once more.
 4. Double-click again at bar 33, near the top.
 
 *Why the verse changes too:* before the first point, the line stays flat at that point's height.
@@ -435,7 +437,8 @@ still get a lift into the drop.
 
 Your loop's last chord is G, which leaves the song hanging. One last A minor takes it home.
 
-1. Double-click the Pad track's empty lane at bar 65 to make a one-bar clip.
+1. Double-click the Pad track's empty lane at bar 65 to make a one-bar clip. Check that
+   **Position** in the Inspector says `65.1.1.00`. If not, double-click it and type that.
 2. Draw A3, C4 and E4 on step 1. Drag each one to the end of the bar.
 
 *Listen for:* the feeling of a door closing softly.

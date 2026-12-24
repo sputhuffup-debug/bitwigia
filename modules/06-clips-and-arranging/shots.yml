@@ -23,7 +23,7 @@ shots:
     frame: The Arranger part of the source image, enlarged
     annotate: Outline and label Intro, Verse, Build, Drop, Break and Outro
   - file: 04-course-track-song.png
-    status: todo
+    status: captured
     setup: >
       "My Track v06" laid out over 64 bars plus the last chord at bar 65, with the cutoff
       automation lane open on Chords. Nothing selected in the Detail Editor.
