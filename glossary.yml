@@ -383,11 +383,11 @@ terms:
       synthwave. Mostly defined by tempo, drum pattern, bass pattern and typical sounds.
     module: 10-genre-tracks
   - term: Bassline
-    aliases: [bass]
+    aliases: [bass, basslines, bass line]
     definition: >
       The low part of a song that connects the drums to the harmony. It usually plays the
       root note of each chord.
-    module: 10-genre-tracks
+    module: 04-notes-scales-chords
   - term: Root note
     aliases: [root]
     definition: >
@@ -401,20 +401,21 @@ terms:
     definition: >
       A soft, sustained sound that holds chords for a long time and fills the background of
       a track.
-    module: 10-genre-tracks
+    module: 05-synthesis-basics
   - term: Stab
     aliases: [stabs, chord stab]
     definition: >
       A chord played as one short, punchy hit. Stabs add rhythm, especially in house.
-    module: 10-genre-tracks
+    module: 04-notes-scales-chords
   - term: Lead
     definition: >
       The main melody of a track, the part a listener would hum.
-    module: 10-genre-tracks
+    module: 05-synthesis-basics
   - term: Hook
+    aliases: [hooks]
     definition: >
       A short, catchy musical idea that repeats, often only one or two bars long.
-    module: 10-genre-tracks
+    module: 04-notes-scales-chords
   - term: Riff
     definition: >
       A short pattern of notes that repeats, under or around the lead.

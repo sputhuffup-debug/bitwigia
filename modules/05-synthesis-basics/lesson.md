@@ -179,9 +179,9 @@ bottom, in the middle or on top.
 That is why a bass, a pad, a pluck and a lead are built so differently:
 
 - A *bass* carries weight, so it is low, dark and tight. Nothing fancy gets in the kick's way.
-- A *pad* fills the background, so it fades in slowly, holds on and stays soft.
+- A **pad** fills the background, so it fades in slowly, holds on and stays soft.
 - A *pluck* adds rhythm, so it starts at once and disappears, leaving gaps.
-- A *lead* must be noticed, so it is bright, high and often slides between notes.
+- A **lead** must be noticed, so it is bright, high and often slides between notes.
 
 Hear all four: they are the ready-made shapes under the little synth above.
 
