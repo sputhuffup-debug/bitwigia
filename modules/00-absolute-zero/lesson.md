@@ -120,15 +120,18 @@ which is a lot of fun, and module 07 is all about that.
 
 ### What you will make
 
+From module 01 to module 09 you build one song, called *My Track*, a little more in each
+module. Every module ends by saving a new version of it.
+
 | You will have | After module |
 |---|---|
 | Your first loop | 00, today |
-| A beat you programmed | 03 |
-| Chords, a bass line and a melody that belong together | 04 |
-| Sounds you shaped yourself | 05 |
-| A full song with a beginning, a big moment and an end | 06 |
-| A finished song, mixed and exported | 09 |
-| A track of your own, with no instructions | 10 |
+| My Track: a beat you programmed | 03 |
+| My Track: chords, a bass line and a melody that belong together | 04 |
+| My Track: sounds you shaped yourself | 05 |
+| My Track: a full song with a beginning, a big moment and an end | 06 |
+| My Track: finished, mixed and exported | 09 |
+| Three genre tracks, then a track of your own with no instructions | 10 |
 
 The [milestones page](../../pages/milestones.md) turns this into a checklist.
 
