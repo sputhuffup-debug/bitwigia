@@ -554,7 +554,12 @@ least one part where you changed the note lengths on purpose. Save the project.
     8-Track includes **Note Transpose**, which shifts every note on a track up or down, and
     **Key Filter**, which keeps notes inside a set of keys. Put them before the instrument to
     try a progression in a new key or to keep a jam in scale.
-    <!-- VERIFY: Key Filter and Note Transpose controls (names of the key/scale and transpose settings) -->
+
+    - *Note Transpose:* the **Oct** buttons move every note whole octaves (from +3 to -3).
+      **Semi** moves them in semitones (one key at a time). **Fine** detunes by tiny amounts.
+    - *Key Filter:* click the home note (**C** to **B**) and a scale such as **Major** or
+      **Minor**. **Foreign Notes** are the notes outside that scale. Switch between
+      **Constrain** and **Filter** while you play, and listen to what each does with them.
 
 ## Course track
 
