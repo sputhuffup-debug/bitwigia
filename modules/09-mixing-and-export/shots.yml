@@ -13,7 +13,7 @@ shots:
       The 64-bar song from module 06 in the Mix view, faders balanced, Chords panned slightly
       left and Lead slightly right, and Peak Limiter on the master. The empty space between
       the track strips and the Master strip is cut out.
-    frame: Crop to the mixer strips
+    frame: Full Bitwig window at 1600 x 870, so the Reverb and Master strips show
     annotate: Label a fader, a pan knob, the master track and its meter
   - file: 03-peak-limiter.png
     status: captured
@@ -21,15 +21,15 @@ shots:
     frame: The master strip, enlarged
     annotate: Outline the Peak Limiter in the device list
   - file: 04-peak-limiter-device.png
-    status: todo
+    status: captured
     setup: >
-      The module 06 song playing its drop. Master track selected, Peak Limiter last in its
-      chain, Input raised until the loudest hits are just being caught.
+      Captured from "My Track v09" (the module 06 song is not on the capture PC). Master
+      track selected, Peak Limiter last in its chain, Input raised to +3 dB.
     frame: Crop to the Peak Limiter device
     annotate: Outline Input and Ceiling
   - file: 05-course-track-mix.png
-    status: todo
+    status: captured
     setup: >
       "My Track v09" in the Mixer with the drop playing: seven named tracks with balanced
       faders, Chords panned a little left, Vocal Chop a little right, Peak Limiter on the master.
-    frame: Crop to the mixer strips
+    frame: Full Bitwig window at 1600 x 870, so the Reverb and Master strips show
